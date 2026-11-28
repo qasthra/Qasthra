@@ -3951,3 +3951,49 @@
     -> Appended to style.css
 [2026-11-28 10:44:13] DONE /auto(1)
     -> 10/10 applied
+[2026-11-28 22:11:00] RUN  /auto(1)
+    -> 11 planner command(s)
+[2026-11-28 22:11:00] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261128_221100.js
+[2026-11-28 22:11:01] OK   /replace(script.js|const card = (o) => { let s = o.querySelector(':scope > .sc'); Array.from(o.children).forEach((c) => { if (c !== s) c.remove(); }); if (s) return s; s = document.createElement('div');|let was = 0; const card = (o) => { let s = o.querySelector(':scope > .sc'); Array.from(o.children).forEach((c) => { if (c !== s) c.remove(); }); if (s) { was = 1; return s; } s = document.createElement('div');)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-28 22:11:01] OK   /replace(script.js|o.appendChild(s); requestAnimationFrame(() => requestAnimationFrame(() => { const c = s.querySelector('.sc-card'); if (c) c.classList.add('on'); })); rs(s); return s; };|o.appendChild(s); rs(s); const c0 = s.querySelector('.sc-card'); if (was && c0) { c0.style.transition = 'none'; c0.classList.add('on'); void c0.offsetWidth; c0.style.transition = ''; } else requestAnimationFrame(() => requestAnimationFrame(() => { const c = s.querySelector('.sc-card'); if (c) c.classList.add('on'); })); was = 1; rs(s); return s; };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-28 22:11:02] OK   /replace(script.js|const body = (o, fresh) => { const s = card(o);|const body = (o, fresh) => { const had = !!o.querySelector(':scope > .sc') || was; const s = card(o);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-28 22:11:02] OK   /replace(script.js|b.style.animationDelay = fresh ? '' : '0s';|b.style.animationDelay = fresh && !had ? '' : '0s';)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-28 22:11:02] OK   /replace(script.js|_keep: 0 }|_keep: 0, reset: () => { was = 0; } })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-28 22:11:03] OK   /replace(script.js|qTok++; qSeen = ''; window.QST = null; $('.qb-ov', s).innerHTML = ''; return; }|qTok++; qSeen = ''; window.QST = null; if (window.QCARD) window.QCARD.reset(); $('.qb-ov', s).innerHTML = ''; return; })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-28 22:11:03] OK   /replace(script.js|hd.append(pv,lb,nx,tot);wrap.append(cv);box.append(hd,wrap,tip);|hd.append(pv,lb,nx);wrap.append(cv);box.append(hd,wrap,tot,tip);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-28 22:11:04] OK   /replace(script.js|tot.textContent=s.toLocaleString()+' in '+year;|tot.textContent=s.toLocaleString();tot.setAttribute('aria-label',s.toLocaleString()+' contributions in '+year);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-28 22:11:04] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261128_221104.css
+[2026-11-28 22:11:04] OK   /replace(style.css|.cg-h{display:flex;align-items:center;gap:8px}|.cg-h{display:flex;align-items:center;justify-content:center;gap:8px})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-28 22:11:05] OK   /replace(style.css|.cg-c{position:absolute;left:38px;top:0;width:calc(100% - 38px);height:100%;|.cg-c{position:absolute;left:0;top:0;width:100%;height:100%;)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-28 22:11:05] OK   /replace(style.css|.cg-t{margin-left:auto;color:var(--gray);font:500 12px/1 var(--font)}|.cg-t{display:block;margin:6px 0 0;text-align:center;color:var(--gray);font:600 13px/1 var(--font)})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-28 22:11:05] DONE /auto(1)
+    -> 11/11 applied
+[2026-11-28 22:24:14] RUN  /auto(1)
+    -> 1 planner command(s)
+[2026-11-28 22:24:15] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261128_222415.js
+[2026-11-28 22:24:17] OK   /replace(script.js|new MutationObserver(() => { const b = document.querySelector('.sc-body'); void b; }).observe(document.body, { childList: true, subtree: true }); })();|new MutationObserver(() => { const b = document.querySelector('.sc-body'); void b; }).observe(document.body, { childList: true, subtree: true }); let ft = 0; const inOmni = (e) => !!(e.target && e.target.closest && e.target.closest('.qb-omni')); document.addEventListener('focusin', (e) => { if (!inOmni(e)) return; clearTimeout(ft); const c = document.querySelector('.sc-card'); if (!c || c.dataset.fz) return; const r = c.getBoundingClientRect(); c.dataset.fz = '1'; c.style.width = r.width + 'px'; c.style.height = r.height + 'px'; }); document.addEventListener('focusout', (e) => { if (!inOmni(e)) return; clearTimeout(ft); ft = setTimeout(() => { const c = document.querySelector('.sc-card'); if (!c) return; delete c.dataset.fz; c.style.width = ''; c.style.height = ''; }, 900); }); })();)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-28 22:24:17] DONE /auto(1)
+    -> 1/1 applied
+[2026-11-28 22:28:05] RUN  /auto(1)
+    -> 1 planner command(s)
+[2026-11-28 22:28:07] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261128_222807.css
+[2026-11-28 22:28:08] OK   /append(style.css|.sc-body>.qb-pfv:has(.pfx-ld){flex:1 1 auto})
+    -> Appended to style.css
+[2026-11-28 22:28:08] DONE /auto(1)
+    -> 1/1 applied

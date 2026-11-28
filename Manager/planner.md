@@ -1,11 +1,2 @@
-# Privacy wipe + hide sync for guests
-/replace(script.js|['hist', 'saved', 'worlds', 'outbox'].forEach((k) => { try { localStorage.removeItem('qb:' + k); } catch (e) {} });|try { Object.keys(localStorage).filter((k) => k.indexOf('qb:') === 0 && k !== 'qb:sync').forEach((k) => localStorage.removeItem(k)); } catch (e) {} ['hist', 'saved', 'worlds', 'outbox'].forEach((k) => { try { localStorage.removeItem('qb:' + k); } catch (e) {} });)
-/replace(script.js|const ownChk = async () => {|window.QWIPE = wipeLocal; const ownChk = async () => {)
-/replace(script.js|try { localStorage.setItem('qs:guest', '1'); } catch (e) {} sP = null;|if (window.QGUEST) window.QGUEST.enter(); sP = null;)
-/replace(script.js|try { localStorage.removeItem('qs:guest'); } catch (e) {}|try { localStorage.removeItem('qs:guest'); document.documentElement.classList.remove('qguest'); } catch (e) {})
-/replace(script.js|const upgrade = () => { try { localStorage.removeItem(K); } catch (e) {}|const upgrade = () => { try { if (window.QWIPE) window.QWIPE(); localStorage.removeItem('qs:owner'); document.documentElement.classList.remove('qguest'); } catch (e) {} try { localStorage.removeItem(K); } catch (e) {})
-/replace(script.js|toggleSync = async () => { st.sync = !st.sync;|toggleSync = async () => { if (window.QGUEST && window.QGUEST.on()) return; st.sync = !st.sync;)
-/replace(script.js|tog('sync', (B ? B.syncOn() : false) ? 'Synced' : 'Unsynced', 'sync', B ? B.syncOn() : false)|(window.QGUEST && window.QGUEST.on() ? '' : tog('sync', (B ? B.syncOn() : false) ? 'Synced' : 'Unsynced', 'sync', B ? B.syncOn() : false)))
-/replace(script.js|shortcuts: K.map((x) =>|shortcuts: K.filter((x) => !(window.QGUEST && window.QGUEST.on() && x[0] === 'Sync')).map((x) =>)
-/append(script.js|(() => { const G = window.QGUEST; if (!G) return; G.enter = () => { try { if (window.QWIPE) window.QWIPE(); localStorage.removeItem('qb:sync'); localStorage.setItem('qs:owner', 'guest'); localStorage.setItem('qs:guest', '1'); } catch (e) {} document.documentElement.classList.add('qguest'); }; document.documentElement.classList.toggle('qguest', G.on()); })();)
-/append(style.css|html.qguest [data-sw]{display:none!important})
+# Qasthra polish 3: center the profile loader gif in the card while an @username loads
+/append(style.css|.sc-body>.qb-pfv:has(.pfx-ld){flex:1 1 auto})
