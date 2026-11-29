@@ -4512,3 +4512,27 @@
     -> Replaced 1 occurrence(s) in script.js
 [2026-11-29 19:12:50] DONE /auto(1)
     -> 13/13 applied
+[2026-11-29 19:14:02] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-11-29 19:14:03] OK   [auto] /backup(sw.js)
+    -> Backup saved: Materials/Backups/JS/sw_20261129_191403.js
+[2026-11-29 19:14:04] OK   /replace(sw.js|'qasthra-offline-v5'|'qasthra-offline-v6')
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-11-29 19:14:05] OK   /replace(sw.js|'style.css', 'script.js', 'manifest.webmanifest',|'style.css', 'crypt.js', 'script.js', 'manifest.webmanifest',)
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-11-29 19:14:05] DONE /auto(1)
+    -> 2/2 applied
+[2026-11-29 19:15:57] RUN  /auto(1)
+    -> 4 planner command(s)
+[2026-11-29 19:15:58] OK   [auto] /backup(crypt.js)
+    -> Backup saved: Materials/Backups/JS/crypt_20261129_191558.js
+[2026-11-29 19:15:58] OK   /replace(crypt.js|let on = false, kp = null;|let on = false, kp = null, lost = 0;)
+    -> Replaced 1 occurrence(s) in crypt.js
+[2026-11-29 19:15:59] OK   /replace(crypt.js|  const start = () => { const s = document.createElement('script');|  const note = () => { try { const d = document.createElement('div'); d.setAttribute('role', 'status'); d.textContent = 'Encryption key was lost. A new one was created, and unreadable data was cleared.'; d.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);max-width:90vw;padding:10px 16px;border-radius:12px;font:500 14px/1.4 system-ui,sans-serif;background:#222;color:#fff;z-index:2147483647;text-align:center;box-shadow:0 4px 20px rgba(0,0,0,.35)'; d.onclick = () => d.remove(); document.body.appendChild(d); setTimeout(() => d.remove(), 6000); } catch (e) {} };\n  const start = () => { const s = document.createElement('script');)
+    -> Replaced 1 occurrence(s) in crypt.js
+[2026-11-29 19:15:59] OK   /replace(crypt.js|if (isE(raw)) { try { mem[k] = await dec(raw); } catch (e) {} } else if (raw != null) mem[k] = raw;|if (isE(raw)) { try { mem[k] = await dec(raw); } catch (e) { if (e && (e.message === 'no key' || e.name === 'OperationError')) { lost = 1; try { localStorage.removeItem(P + k); } catch (e2) {} } } } else if (raw != null) mem[k] = raw;)
+    -> Replaced 1 occurrence(s) in crypt.js
+[2026-11-29 19:16:00] OK   /replace(crypt.js|    start();|    start();\n    if (lost) note();)
+    -> Replaced 1 occurrence(s) in crypt.js
+[2026-11-29 19:16:00] DONE /auto(1)
+    -> 4/4 applied
