@@ -1194,7 +1194,6 @@ var INF=[['full_name','Full name'],['birthday','Birthday'],['recovery_email','Em
 function shown(d,k){var v=(d.info&&d.info[k])||(d.um&&d.um[k])||'';return !!v&&v!=='Prefer not to say'}function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function cln(s,n){return String(s||'').replace(/[\u0000-\u001f\u007f<>{}\[\]`]/g,' ').replace(/\s+/g,' ').trim().slice(0,n)}
 function ok(u){return u&&u.indexOf(ROOT)===0&&!/["'()\s]/.test(u)?u:''}
-function ini(n){return String(n).trim().split(/\s+/).slice(0,2).map(function(w){return w.charAt(0).toUpperCase()}).join('')||'?'}
 function crop(f,w,h){return new Promise(function(res,rej){var u=URL.createObjectURL(f),i=new Image();i.onload=function(){var c=document.createElement('canvas'),x=c.getContext('2d'),s=Math.max(w/i.width,h/i.height),dw=i.width*s,dh=i.height*s;c.width=w;c.height=h;x.fillStyle='#fff';x.fillRect(0,0,w,h);x.drawImage(i,(w-dw)/2,(h-dh)/2,dw,dh);URL.revokeObjectURL(u);c.toBlob(function(b){b?res(b):rej()},'image/jpeg',0.85)};i.onerror=function(){URL.revokeObjectURL(u);rej()};i.src=u})}
 async function put(bk,uid,blob){var p=uid+'/'+bk+'.jpg',r=await DB().storage.from(bk).upload(p,blob,{upsert:true,contentType:'image/jpeg'});if(r.error)throw r.error;return DB().storage.from(bk).getPublicUrl(p).data.publicUrl+'?v='+Date.now()}
 var CAM='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>';
