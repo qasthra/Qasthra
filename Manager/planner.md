@@ -1,2 +1,3 @@
-# Worlds: fix YouTube Error 153 (send a referrer), allow the player on other domains, allow fullscreen
-/replace(script.js|f.setAttribute('sandbox', 'allow-scripts allow-forms allow-popups'); f.referrerPolicy = 'no-referrer';|f.setAttribute('sandbox', 'allow-scripts allow-forms allow-popups' + (new URL(x.url).hostname === location.hostname ? '' : ' allow-same-origin')); f.referrerPolicy = 'strict-origin-when-cross-origin'; f.setAttribute('allow', 'fullscreen; autoplay; encrypted-media; picture-in-picture'); f.allowFullscreen = true;)
+/replace(style.css|html:has(.wc:not(.out))|html[data-screen="dashboard"]:has(.wc:not(.out)))
+/replace(style.css|html:has(.sc)|html[data-screen="dashboard"]:has(.sc))
+/replace(style.css|html:has(.qb-stage)|html[data-screen="dashboard"]:has(.qb-stage))

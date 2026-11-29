@@ -4267,3 +4267,206 @@
     -> Replaced 1 occurrence(s) in script.js
 [2026-11-29 16:08:32] DONE /auto(1)
     -> 1/1 applied
+[2026-11-29 18:04:03] RUN  /auto(1)
+    -> 31 planner command(s)
+[2026-11-29 18:04:04] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261129_180404.js
+[2026-11-29 18:04:04] OK   /replace(script.js|'<' + '!-- SPIRIT (soon): the Kirby strip is where a talker will live, an AI model or a human model, as a support system while browsing. For now it only holds the 3D control. --' + '>' + '<div class="qb-kirby"|'<div class="qb-kirby")
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:04:04] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261129_180404.css
+[2026-11-29 18:04:04] OK   /delete(style.css|/* password: simple + mobile */)
+    -> Deleted 1 line(s) from style.css
+[2026-11-29 18:04:05] OK   /delete(style.css|/* password actions: equal buttons */)
+    -> Deleted 1 line(s) from style.css
+[2026-11-29 18:04:05] OK   /delete(style.css|/* password: note + show/hide */)
+    -> Deleted 1 line(s) from style.css
+[2026-11-29 18:04:06] OK   /delete(style.css|/* Shrink = Card-screen mode, Expanded = Full-screen mode */)
+    -> Deleted 1 line(s) from style.css
+[2026-11-29 18:04:06] OK   /delete(style.css|/* Accent */)
+    -> Deleted 1 line(s) from style.css
+[2026-11-29 18:04:07] OK   /replace(script.js|e.k === 'coord' ? siteTitle(e.c) : e.q; };|e.k === 'coord' ? (ctext(e.c) === QZ ? 'Qasthra' : e.q) : e.q; };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:04:07] OK   /replace(script.js|title: title(w), q: e.q|title: e.k === 'coord' ? siteTitle(e.c) : title(w), q: e.q)
+    -> Replaced 2 occurrence(s) in script.js
+[2026-11-29 18:04:07] FAIL /replace(script.js|'Contribute') + '</button></div></div>';|'Contribute') + '</button>' + (window.QGUEST && window.QGUEST.on() ? '' : '<div class="wc-x"><button class="wc-lk" type="button" data-wc="tpl">Template</button><button class="wc-lk" type="button" data-wc="code">Access code</button></div><input class="wc-code" type="password" maxlength="64" autocomplete="off" placeholder="Access code, or - to remove" aria-label="Access code" hidden><div class="wc-st" aria-live="polite"></div>') + '</div></div>';)
+    -> The old text was not found in script.js.
+    -> fix: Run /find(file|part of the old text) and copy the exact text, or run /status because it may already be applied.
+[2026-11-29 18:04:07] ROLL /auto(1)
+    -> 2 file(s) restored, 2 helper file(s) removed
+[2026-11-29 18:04:08] STOP /auto(1)
+    -> stopped at step 9/31, nothing was applied
+[2026-11-29 18:04:44] RUN  /auto(1)
+    -> 31 planner command(s)
+[2026-11-29 18:04:44] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261129_180444.js
+[2026-11-29 18:04:45] OK   /replace(script.js|'<' + '!-- SPIRIT (soon): the Kirby strip is where a talker will live, an AI model or a human model, as a support system while browsing. For now it only holds the 3D control. --' + '>' + '<div class="qb-kirby"|'<div class="qb-kirby")
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:04:45] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261129_180445.css
+[2026-11-29 18:04:45] OK   /delete(style.css|/* password: simple + mobile */)
+    -> Deleted 1 line(s) from style.css
+[2026-11-29 18:04:46] OK   /delete(style.css|/* password actions: equal buttons */)
+    -> Deleted 1 line(s) from style.css
+[2026-11-29 18:04:46] OK   /delete(style.css|/* password: note + show/hide */)
+    -> Deleted 1 line(s) from style.css
+[2026-11-29 18:04:46] OK   /delete(style.css|/* Shrink = Card-screen mode, Expanded = Full-screen mode */)
+    -> Deleted 1 line(s) from style.css
+[2026-11-29 18:04:47] OK   /delete(style.css|/* Accent */)
+    -> Deleted 1 line(s) from style.css
+[2026-11-29 18:04:47] OK   /replace(script.js|e.k === 'coord' ? siteTitle(e.c) : e.q; };|e.k === 'coord' ? (ctext(e.c) === QZ ? 'Qasthra' : e.q) : e.q; };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:04:48] OK   /replace(script.js|title: title(w), q: e.q|title: e.k === 'coord' ? siteTitle(e.c) : title(w), q: e.q)
+    -> Replaced 2 occurrence(s) in script.js
+[2026-11-29 18:04:48] OK   /replace(script.js|'Contribute') + '</button></div>';|'Contribute') + '</button>' + (window.QGUEST && window.QGUEST.on() ? '' : '<div class="wc-x"><button class="wc-lk" type="button" data-wc="tpl">Template</button><button class="wc-lk" type="button" data-wc="code">Access code</button></div><input class="wc-code" type="password" maxlength="64" autocomplete="off" placeholder="Access code, or - to remove" aria-label="Access code" hidden><div class="wc-st" aria-live="polite"></div>') + '</div>';)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:04:49] OK   /replace(script.js|const p = a.play(); if (p && p.then) p.then(off).catch(() => {}); };|if (window.QEMBED) return; const p = a.play(); if (p && p.then) p.then(off).catch(() => {}); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:04:49] OK   /replace(script.js|if (window.QSET.get('music') === '0') a.pause(); else go();|if (window.QSET.get('music') === '0' || window.QEMBED) a.pause(); else go();)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:04:50] OK   /delete(script.js|window.QWORLD = { draw: draw })
+    -> Deleted 1 line(s) from script.js
+[2026-11-29 18:04:50] OK   /append(script.js|(() => {)
+    -> Appended to script.js
+[2026-11-29 18:04:51] OK   /append(script.js|const SBU = 'https://hwffsxhonbymzwomhoyd.supabase.co', SBK = 'sb_publishable_Rqtyo62gG01MIWkF5Jz8Qw_Xe-UoXCZ', TSK = '0x4AAAAAAGLGlnJ2L6nuIdEP'; const mk = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }; const say = (m, a, b) => { m.textContent = ''; m.appendChild(mk('span', '', a)); if (b) m.appendChild(mk('small', '', b)); };)
+    -> Appended to script.js
+[2026-11-29 18:04:51] OK   /append(script.js|const call = async (body, auth) => { const h = { 'Content-Type': 'application/json', apikey: SBK }; if (auth) h.Authorization = 'Bearer ' + auth; try { const q = await fetch(SBU + '/functions/v1/search-sites', { method: 'POST', headers: h, body: JSON.stringify(body) }); const j = await q.json().catch(() => ({})); return { ok: q.ok, j: j }; } catch (e) { return { ok: false, j: { message: 'No connection.', fix: 'Check your internet and try again.' } }; } };)
+    -> Appended to script.js
+[2026-11-29 18:04:52] OK   /append(script.js|const draw = (b, x) => { if (x.url && /^https:\/\//i.test(x.url)) { const f = mk('iframe', 'qw-frame'); f.setAttribute('sandbox', 'allow-scripts allow-forms allow-popups' + (new URL(x.url).hostname === location.hostname ? '' : ' allow-same-origin')); f.referrerPolicy = 'strict-origin-when-cross-origin'; f.setAttribute('allow', 'fullscreen; autoplay; encrypted-media; picture-in-picture'); f.allowFullscreen = true; f.loading = 'lazy'; f.title = x.name || 'World'; f.src = x.url; b.appendChild(f); return true; } if (x.locked) { lock(b, x); return true; } return false; };)
+    -> Appended to script.js
+[2026-11-29 18:04:52] OK   /append(script.js|const lock = (b, x) => { const w = mk('form', 'qw-lock'), i = mk('input', 'qw-in'), s = mk('button', 'btn btn-mono qw-go', 'Unlock'), m = mk('p', 'qw-msg'); i.type = 'password'; i.maxLength = 64; i.autocomplete = 'off'; i.placeholder = 'Access code'; i.setAttribute('aria-label', 'Access code'); s.type = 'submit'; m.setAttribute('role', 'status'); w.append(mk('h3', 'qw-t', 'This World is locked'), mk('p', 'qw-d', 'Enter the access code to open it.'), i, s, m); b.appendChild(w); w.addEventListener('submit', async (e) => { e.preventDefault(); if (i.value.length < 4) { say(m, 'The code has at least 4 characters.'); return; } s.disabled = true; say(m, 'Checking...'); const r = await call({ op: 'unlock', coord: x.k, code: i.value }); if (r.ok && r.j && r.j.r) { const y = r.j.r; b.textContent = ''; if (!draw(b, { url: y.url, name: y.name || x.name, locked: false })) b.appendChild(mk('div', y.qst ? 'qb-qtext' : 'sc-err', y.qst || 'This World is empty.')); return; } s.disabled = false; say(m, (r.j && r.j.message) || 'Could not unlock.', r.j && r.j.fix); }); }; window.QWORLD={draw:draw};)
+    -> Appended to script.js
+[2026-11-29 18:04:52] OK   /append(script.js|const ready = async () => { for (let k = 0; k < 40 && !window.turnstile; k++) await new Promise((z) => setTimeout(z, 250)); return window.turnstile; }; const token = async (box) => { const t = await ready(); if (!t) return ''; return new Promise((res) => { let wid = null, done = false; const fin = (v) => { if (done) return; done = true; try { if (wid !== null) t.remove(wid); } catch (e) {} res(v); }; try { wid = t.render(box, { sitekey: TSK, action: 'upload', theme: document.documentElement.dataset.theme || 'auto', size: 'flexible', appearance: 'interaction-only', retry: 'never', callback: (v) => fin(v), 'expired-callback': () => fin(''), 'error-callback': () => fin(''), 'timeout-callback': () => fin('') }); } catch (e) { fin(''); return; } setTimeout(() => fin(''), 40000); }); };)
+    -> Appended to script.js
+[2026-11-29 18:04:53] OK   /append(script.js|const send = async (file, code, box) => { if (file.size > 10240) return { ok: false, desc: 'The file is too large. Keep qasthra.json under 10 KB.' }; let text = ''; try { text = await file.text(); } catch (e) { return { ok: false, desc: 'Could not read the file. Pick it again.' }; } let sess = null; try { const s = await window.db.auth.getSession(); sess = s.data.session; } catch (e) {} if (!sess) return { ok: false, desc: 'You are not signed in. Sign in, then try again.' }; const tok = await token(box); const body = { op: 'upload', manifest: text, turnstile: tok }; if (code === '-') body.remove_code = true; else if (code) body.code = code; const r = await call(body, sess.access_token); if (r.ok && r.j && r.j.ok) return { ok: true, desc: (r.j.updated ? 'World updated at ' : 'World created at ') + r.j.coord + '.' + (r.j.updated ? '' : ' ' + r.j.left + ' contribution(s) left today.') }; return { ok: false, desc: ((r.j && r.j.message) || 'Upload failed.') + (r.j && r.j.fix ? ' ' + r.j.fix : '') }; };)
+    -> Appended to script.js
+[2026-11-29 18:04:53] OK   /append(script.js|const ICO = { ok: '<svg viewBox="0 0 64 64" width="72" height="72" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="wc-ring" pathLength="1" cx="32" cy="32" r="28"/><path class="wc-mark" pathLength="1" d="M20 33l8 8 16-17"/></svg>', bad: '<svg viewBox="0 0 64 64" width="72" height="72" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="wc-ring" pathLength="1" cx="32" cy="32" r="28"/><path class="wc-mark" pathLength="1" d="M23 23l18 18M41 23L23 41"/></svg>' };)
+    -> Appended to script.js
+[2026-11-29 18:04:54] OK   /append(script.js|let busy = false; const run = async (card, file) => { const st = card.querySelector('.wc-st'); if (!st || busy) return; busy = true; const cd = card.querySelector('.wc-code'), code = cd ? cd.value.trim() : ''; const img = mk('img', 'wc-gif'), box = mk('div', 'wc-ts'); img.alt = 'Loading'; img.src = window.QGIF ? window.QGIF.url('Sources/Videos/Qasthra.gif') : 'Sources/Videos/Qasthra.gif'; st.replaceChildren(img, box); card.classList.add('busy'); const r = (await Promise.all([send(file, code, box).catch(() => ({ ok: false, desc: 'Something went wrong. Try again.' })), new Promise((z) => setTimeout(z, 900))]))[0]; const ic = mk('div', 'wc-ic ' + (r.ok ? 'ok' : 'bad')); ic.innerHTML = r.ok ? ICO.ok : ICO.bad; st.replaceChildren(ic, mk('h3', 'wc-rt', r.ok ? 'Success' : 'Failed'), mk('p', 'wc-rd', r.desc)); setTimeout(() => { card.classList.remove('busy'); if (cd) { cd.value = ''; cd.hidden = true; } const d = card.querySelector('.wc-d'); if (d) d.hidden = false; busy = false; setTimeout(() => { if (!card.classList.contains('busy')) st.replaceChildren(); }, 400); }, 2000); };)
+    -> Appended to script.js
+[2026-11-29 18:04:54] OK   /append(script.js|const choose = (card) => { const i = mk('input'); i.type = 'file'; i.accept = '.json,application/json'; i.style.cssText = 'position:fixed;left:-9999px;opacity:0'; i.addEventListener('cancel', () => i.remove()); i.addEventListener('change', () => { const f = i.files && i.files[0]; i.remove(); if (f) run(card, f); }); document.body.appendChild(i); i.click(); }; const toggleCode = (card) => { const c = card.querySelector('.wc-code'), d = card.querySelector('.wc-d'); if (!c || !d) return; const on = c.hidden; c.hidden = !on; d.hidden = on; if (on) c.focus(); else c.value = ''; };)
+    -> Appended to script.js
+[2026-11-29 18:04:55] OK   /append(script.js|const tpl = async () => { let u = ''; try { const s = await window.db.auth.getSession(); const n = s.data.session.user.user_metadata.username; if (n) u = '@' + n; } catch (e) {} const t = JSON.stringify({ qst: 'qasthra', version: '1.0', url: 'https://yourname.github.io/yourrepo/', properties: { name: 'My World', description: 'What this World is about.', logo: 'https://yourname.github.io/yourrepo/logo.png', coordinates: { x: 1, y: 1, z: 1 }, contributors: [{ user: u || '@yourname', level: 'owner' }] }, updated: new Date().toISOString().slice(0, 10) }, null, 2); const a = mk('a'); a.href = URL.createObjectURL(new Blob([t], { type: 'application/json' })); a.download = 'qasthra.json'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); };)
+    -> Appended to script.js
+[2026-11-29 18:04:55] OK   /append(script.js|document.addEventListener('click', (e) => { const t = e.target; if (!t || !t.closest) return; const lk = t.closest('[data-wc]'); if (lk) { e.preventDefault(); const card = lk.closest('.wc-card'); if (lk.dataset.wc === 'tpl') tpl(); else if (card) toggleCode(card); return; } const b = t.closest('.wc-go'); if (!b) return; e.preventDefault(); const card = b.closest('.wc-card'); if (card && !busy) choose(card); }); const track = () => { const on = !!document.querySelector('.qw-frame'); if (on === !!window.QEMBED) return; window.QEMBED = on; window.dispatchEvent(new Event('qsetchange')); }; let tq = 0; new MutationObserver(() => { if (tq) return; tq = 1; requestAnimationFrame(() => { tq = 0; track(); }); }).observe(document.body, { childList: true, subtree: true });)
+    -> Appended to script.js
+[2026-11-29 18:04:56] OK   /append(script.js|})();)
+    -> Appended to script.js
+[2026-11-29 18:04:56] OK   /delete(style.css|.qw-ov{position:fixed;inset:0;z-index:2000)
+    -> Deleted 1 line(s) from style.css
+[2026-11-29 18:04:57] OK   /append(style.css|.qw-t{margin:0 0 8px;font:700 clamp(18px,5vw,22px)/1.2 var(--font);letter-spacing:-.02em;color:var(--mono)} .qw-d{margin:0 0 18px;color:var(--gray);font:500 14px/1.6 var(--font)} .qw-in{display:block;width:100%;box-sizing:border-box;margin:0 0 12px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--mono);font:500 16px/1.4 var(--font)} .qw-msg{min-height:1.4em;margin:0 0 14px;color:var(--mono);font:500 13px/1.5 var(--font);overflow-wrap:anywhere} .qw-msg small{display:block;color:var(--gray)} .qw-lock{width:100%;max-width:320px;text-align:center} .qw-lock .qw-go{width:100%;margin-bottom:12px})
+    -> Appended to style.css
+[2026-11-29 18:04:57] OK   /append(style.css|.sc:has(.qw-frame) .sc-card{width:100%;height:100%;border:0;border-radius:0;box-shadow:none} .sc-body:has(>.qw-frame){padding:0;overflow:hidden} .sc-body>.qw-frame{flex:1 1 auto;width:100%;min-height:0;margin:0;border:0;background:var(--bg)})
+    -> Appended to style.css
+[2026-11-29 18:04:58] OK   /append(style.css|.wc-card{position:relative;overflow:hidden} .wc-card>:not(.wc-st){transition:opacity .3s ease,visibility .3s ease} .wc-card.busy>:not(.wc-st){opacity:0;visibility:hidden;pointer-events:none} .wc-x{display:flex;justify-content:center;gap:18px;margin-top:16px} .wc-lk{padding:6px 2px;border:0;background:none;color:var(--gray);font:600 13px/1 var(--font);text-decoration:underline;text-underline-offset:3px;cursor:pointer} .wc-lk:hover{color:var(--mono)} .wc-code{display:block;box-sizing:border-box;width:100%;margin:12px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--mono);font:500 16px/1.4 var(--font)})
+    -> Appended to style.css
+[2026-11-29 18:04:58] OK   /append(style.css|.wc-st{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;opacity:0;pointer-events:none;transition:opacity .3s ease} .wc-card.busy .wc-st{opacity:1;pointer-events:auto;transition-delay:.15s} .wc-gif{display:block;width:min(40vw,140px);height:auto;border-radius:12px} .wc-ts:empty{display:none})
+    -> Appended to style.css
+[2026-11-29 18:04:58] OK   /append(style.css|.wc-ic{width:72px;height:72px;color:var(--accent)} .wc-ic.bad{color:#e5484d} .wc-ic svg{display:block;width:100%;height:100%} .wc-ring{transform:rotate(-90deg);transform-box:fill-box;transform-origin:center} .wc-ring,.wc-mark{stroke-dasharray:1;stroke-dashoffset:1.05;animation:wcDraw .55s cubic-bezier(.2,.8,.2,1) forwards} .wc-mark{animation-delay:.45s} @keyframes wcDraw{to{stroke-dashoffset:0}} .wc-rt{margin:0;font:700 20px/1.2 var(--font);letter-spacing:-.02em;color:var(--mono)} .wc-rd{margin:0;max-width:28em;color:var(--gray);font:500 14px/1.5 var(--font);overflow-wrap:anywhere})
+    -> Appended to style.css
+[2026-11-29 18:04:58] DONE /auto(1)
+    -> 31/31 applied
+[2026-11-29 18:07:21] RUN  /auto(1)
+    -> 3 planner command(s)
+[2026-11-29 18:07:22] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261129_180722.css
+[2026-11-29 18:07:22] OK   /delete(style.css|.sc:has(.qw-frame) .sc-card{width:100%)
+    -> Deleted 1 line(s) from style.css
+[2026-11-29 18:07:23] OK   /append(style.css|.sc-body:has(>.qw-frame){padding:0;overflow:hidden} .sc-body>.qw-frame{flex:1 1 auto;width:100%;min-height:0;margin:0;border:0;background:var(--bg)})
+    -> Appended to style.css
+[2026-11-29 18:07:24] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261129_180724.js
+[2026-11-29 18:07:24] OK   /replace(script.js|}, 400); }, 2000); };|}, 400); }, 3500); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:07:24] DONE /auto(1)
+    -> 3/3 applied
+[2026-11-29 18:16:15] RUN  /auto(1)
+    -> 4 planner command(s)
+[2026-11-29 18:16:16] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261129_181616.css
+[2026-11-29 18:16:16] OK   /replace(style.css|.wc-ts:empty{display:none}|.wc-ts{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-29 18:16:17] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261129_181617.js
+[2026-11-29 18:16:17] OK   /replace(script.js|data-wc="code">Access code</button>|data-wc="code">Access</button>)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:16:18] OK   /replace(script.js|placeholder="Access code, or - to remove" aria-label="Access code"|placeholder="Access, or - to remove" aria-label="Access")
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:16:19] OK   /replace(script.js|i.placeholder = 'Access code'; i.setAttribute('aria-label', 'Access code');|i.placeholder = 'Access'; i.setAttribute('aria-label', 'Access');)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:16:19] DONE /auto(1)
+    -> 4/4 applied
+[2026-11-29 18:18:48] RUN  /auto(1)
+    -> 12 planner command(s)
+[2026-11-29 18:18:49] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261129_181849.js
+[2026-11-29 18:18:49] OK   /replace(script.js|<div class="wc-x"><button class="wc-lk" type="button" data-wc="tpl">Template</button><button class="wc-lk" type="button" data-wc="code">Access</button></div><input class="wc-code" type="password" maxlength="64" autocomplete="off" placeholder="Access, or - to remove" aria-label="Access" hidden>|)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:18:49] OK   /delete(script.js|const choose = (card) => { const i = mk('input'))
+    -> Deleted 1 line(s) from script.js
+[2026-11-29 18:18:50] OK   /delete(script.js|const tpl = async () =>)
+    -> Deleted 1 line(s) from script.js
+[2026-11-29 18:18:50] OK   /replace(script.js|const ICO = { ok:|const choose = (card) => { const i = mk('input'); i.type = 'file'; i.multiple = true; i.accept = '.json,.txt,application/json,text/plain'; i.style.cssText = 'position:fixed;left:-9999px;opacity:0'; i.addEventListener('cancel', () => i.remove()); i.addEventListener('change', () => { const fs = Array.from(i.files || []); i.remove(); if (fs.length) run(card, fs); }); document.body.appendChild(i); i.click(); }; const readAccess = async (f) => { if (f.size > 128) return { err: 'access.txt is too large.' }; let t = ''; try { t = (await f.text()).trim(); } catch (e) { return { err: 'Could not read access.txt.' }; } if (t === '-') return { v: t }; if (!/^[\x21-\x7e]{4,64}$/.test(t)) return { err: 'access.txt must hold 4 to 64 visible characters with no spaces, or a single -.' }; return { v: t }; }; const ICO = { ok:)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:18:51] OK   /replace(script.js|const lk = t.closest('[data-wc]'); if (lk) { e.preventDefault(); const card = lk.closest('.wc-card'); if (lk.dataset.wc === 'tpl') tpl(); else if (card) toggleCode(card); return; } |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:18:51] OK   /replace(script.js|const run = async (card, file) =>|const run = async (card, files) =>)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:18:52] OK   /replace(script.js|const cd = card.querySelector('.wc-code'), code = cd ? cd.value.trim() : '';|const file = files.find((f) => /\.json$/i.test(f.name)), code = files.find((f) => f.name.toLowerCase() === 'access.txt'), bad = files.length > 2 || files.some((f) => f !== file && f !== code);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:18:52] OK   /replace(script.js|send(file, code, box).catch(|(bad ? Promise.resolve({ ok: false, desc: 'Select only qasthra.json, and optionally access.txt.' }) : send(file, code, box)).catch()
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:18:53] OK   /replace(script.js|if (cd) { cd.value = ''; cd.hidden = true; } const d = card.querySelector('.wc-d'); if (d) d.hidden = false; busy = false;|busy = false;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:18:53] OK   /replace(script.js|const send = async (file, code, box) => { if (file.size > 10240)|const send = async (file, code, box) => { if (!file) return { ok: false, desc: 'Choose your qasthra.json file.' }; if (file.size > 10240))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:18:54] OK   /replace(script.js|if (code === '-') body.remove_code = true; else if (code) body.code = code;|if (code) { const c = await readAccess(code); if (c.err) return { ok: false, desc: c.err }; if (c.v === '-') body.remove_code = true; else body.code = c.v; })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:18:54] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261129_181854.css
+[2026-11-29 18:18:54] OK   /replace(style.css| .wc-x{display:flex;justify-content:center;gap:18px;margin-top:16px} .wc-lk{padding:6px 2px;border:0;background:none;color:var(--gray);font:600 13px/1 var(--font);text-decoration:underline;text-underline-offset:3px;cursor:pointer} .wc-lk:hover{color:var(--mono)} .wc-code{display:block;box-sizing:border-box;width:100%;margin:12px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--mono);font:500 16px/1.4 var(--font)}|)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-29 18:18:54] DONE /auto(1)
+    -> 12/12 applied
+[2026-11-29 18:23:16] RUN  /auto(1)
+    -> 11 planner command(s)
+[2026-11-29 18:23:16] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261129_182316.css
+[2026-11-29 18:23:16] OK   /replace(style.css|.wc-ic.bad{color:#e5484d} |)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-29 18:23:17] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261129_182317.js
+[2026-11-29 18:23:17] OK   /replace(script.js|}, 400); }, 3500); };|}, 400); }, 5000); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:23:17] OK   /replace(script.js| + (r.j && r.j.fix ? ' ' + r.j.fix : '') }; };| }; };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:23:18] OK   /replace(script.js|'The file is too large. Keep qasthra.json under 10 KB.'|'The file is too large.')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:23:18] OK   /replace(script.js|'Could not read the file. Pick it again.'|'Could not read the file.')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:23:19] OK   /replace(script.js|'You are not signed in. Sign in, then try again.'|'You are not signed in.')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:23:19] OK   /replace(script.js|desc: 'Something went wrong. Try again.'|desc: 'Something went wrong.')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:23:20] OK   /replace(script.js|'Select only qasthra.json, and optionally access.txt.'|'Invalid file selection.')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:23:20] OK   /replace(script.js|'Choose your qasthra.json file.'|'No qasthra.json selected.')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:23:21] OK   /replace(script.js|'access.txt must hold 4 to 64 visible characters with no spaces, or a single -.'|'access.txt is not valid.')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:23:21] OK   /replace(script.js|'Could not unlock.', r.j && r.j.fix);|'Could not unlock.');)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:23:21] DONE /auto(1)
+    -> 11/11 applied
+[2026-11-29 18:27:47] RUN  /auto(1)
+    -> 3 planner command(s)
+[2026-11-29 18:27:48] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261129_182748.css
+[2026-11-29 18:27:49] OK   /replace(style.css|html:has(.wc:not(.out))|html[data-screen="dashboard"]:has(.wc:not(.out)))
+    -> Replaced 3 occurrence(s) in style.css
+[2026-11-29 18:27:50] OK   /replace(style.css|html:has(.sc)|html[data-screen="dashboard"]:has(.sc))
+    -> Replaced 3 occurrence(s) in style.css
+[2026-11-29 18:27:50] OK   /replace(style.css|html:has(.qb-stage)|html[data-screen="dashboard"]:has(.qb-stage))
+    -> Replaced 3 occurrence(s) in style.css
+[2026-11-29 18:27:50] DONE /auto(1)
+    -> 3/3 applied
