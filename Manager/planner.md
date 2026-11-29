@@ -1,5 +1,7 @@
-# Key recovery: if encrypted data can no longer be decrypted, clear it, show a notice, and let a new key be created
-/replace(crypt.js|let on = false, kp = null;|let on = false, kp = null, lost = 0;)
-/replace(crypt.js|  const start = () => { const s = document.createElement('script');|  const note = () => { try { const d = document.createElement('div'); d.setAttribute('role', 'status'); d.textContent = 'Encryption key was lost. A new one was created, and unreadable data was cleared.'; d.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);max-width:90vw;padding:10px 16px;border-radius:12px;font:500 14px/1.4 system-ui,sans-serif;background:#222;color:#fff;z-index:2147483647;text-align:center;box-shadow:0 4px 20px rgba(0,0,0,.35)'; d.onclick = () => d.remove(); document.body.appendChild(d); setTimeout(() => d.remove(), 6000); } catch (e) {} };\n  const start = () => { const s = document.createElement('script');)
-/replace(crypt.js|if (isE(raw)) { try { mem[k] = await dec(raw); } catch (e) {} } else if (raw != null) mem[k] = raw;|if (isE(raw)) { try { mem[k] = await dec(raw); } catch (e) { if (e && (e.message === 'no key' || e.name === 'OperationError')) { lost = 1; try { localStorage.removeItem(P + k); } catch (e2) {} } } } else if (raw != null) mem[k] = raw;)
-/replace(crypt.js|    start();|    start();\n    if (lost) note();)
+# Key-lost banner removed: the notice is now a temporary (in-memory, not saved) item in the notifications panel
+/delete(crypt.js|const note = () => { try {)
+/replace(crypt.js|    start();\n    if (lost) note();|    window.QCRYPT.lost = lost;\n    start();)
+/replace(script.js|let rows = [], uid = null, ch = null, busy = false;|let rows = [], TMP = [], uid = null, ch = null, busy = false;)
+/replace(script.js|busy = false; draw(); };|busy = false; mix(); draw(); };)
+/replace(script.js|rows = rows.filter((x) => x.id !== n0.id); draw();|rows = rows.filter((x) => x.id !== n0.id); TMP = TMP.filter((x) => x.id !== n0.id); draw();)
+/replace(script.js|window.QNOTIF = { html: html, reload: load };|const mix = () => { rows = TMP.concat(rows.filter((x) => !x.tmp)); }; const add = (t, b) => { TMP.unshift({ id: crypto.randomUUID ? crypto.randomUUID() : String(Date.now()), kind: 'local', title: t, body: b, read: false, created_at: new Date().toISOString(), tmp: 1 }); mix(); draw(); }; window.QNOTIF = { html: html, reload: load, add: add }; if (window.QCRYPT && window.QCRYPT.lost) { window.QCRYPT.lost = 0; add('Encryption key lost', 'A new key was created and unreadable data was cleared.'); })

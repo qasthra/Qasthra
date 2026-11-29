@@ -4536,3 +4536,23 @@
     -> Replaced 1 occurrence(s) in crypt.js
 [2026-11-29 19:16:00] DONE /auto(1)
     -> 4/4 applied
+[2026-11-29 19:18:50] RUN  /auto(1)
+    -> 6 planner command(s)
+[2026-11-29 19:18:50] OK   [auto] /backup(crypt.js)
+    -> Backup saved: Materials/Backups/JS/crypt_20261129_191850.js
+[2026-11-29 19:18:50] OK   /delete(crypt.js|const note = () => { try {)
+    -> Deleted 1 line(s) from crypt.js
+[2026-11-29 19:18:51] OK   /replace(crypt.js|    start();\n    if (lost) note();|    window.QCRYPT.lost = lost;\n    start();)
+    -> Replaced 1 occurrence(s) in crypt.js
+[2026-11-29 19:18:51] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261129_191851.js
+[2026-11-29 19:18:51] OK   /replace(script.js|let rows = [], uid = null, ch = null, busy = false;|let rows = [], TMP = [], uid = null, ch = null, busy = false;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 19:18:52] OK   /replace(script.js|busy = false; draw(); };|busy = false; mix(); draw(); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 19:18:53] OK   /replace(script.js|rows = rows.filter((x) => x.id !== n0.id); draw();|rows = rows.filter((x) => x.id !== n0.id); TMP = TMP.filter((x) => x.id !== n0.id); draw();)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 19:18:53] OK   /replace(script.js|window.QNOTIF = { html: html, reload: load };|const mix = () => { rows = TMP.concat(rows.filter((x) => !x.tmp)); }; const add = (t, b) => { TMP.unshift({ id: crypto.randomUUID ? crypto.randomUUID() : String(Date.now()), kind: 'local', title: t, body: b, read: false, created_at: new Date().toISOString(), tmp: 1 }); mix(); draw(); }; window.QNOTIF = { html: html, reload: load, add: add }; if (window.QCRYPT && window.QCRYPT.lost) { window.QCRYPT.lost = 0; add('Encryption key lost', 'A new key was created and unreadable data was cleared.'); })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 19:18:53] DONE /auto(1)
+    -> 6/6 applied
