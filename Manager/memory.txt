@@ -4175,3 +4175,59 @@
     -> Replaced 1 occurrence(s) in style.css
 [2026-11-29 12:29:06] DONE /auto(1)
     -> 6/6 applied
+[2026-11-29 12:41:11] RUN  /auto(1)
+    -> 10 planner command(s)
+[2026-11-29 12:41:12] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261129_124112.css
+[2026-11-29 12:41:12] OK   /replace(style.css|grid-template-columns:repeat(5,28px);justify-content:start;|grid-template-columns:repeat(5,28px);justify-content:center;)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-29 12:41:12] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261129_124112.js
+[2026-11-29 12:41:12] OK   /replace(script.js|[['Local','Files on this device'],['Cloud','Drive, Dropbox and other cloud apps']].forEach(function(o){var x=mk('button','btn btn-second pfx-b pfx-src',o[0]);x.type='button';x.onclick=function(){sh();f.click()};x.appendChild(mk('small','',o[1]));bd.appendChild(x)});|var x=mk('button','btn btn-second pfx-b pfx-rm','Replace');x.type='button';x.onclick=function(){sh();f.click()};bd.appendChild(x);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 12:41:13] OK   /replace(script.js|sh=sheet('Choose from',bd)|sh=sheet('Photo',bd))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 12:41:13] OK   /delete(style.css|.pfx-src)
+    -> Deleted 2 line(s) from style.css
+[2026-11-29 12:41:14] OK   /replace(script.js|tip=mk('p','cg-tip');|;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 12:41:14] OK   /replace(script.js|box.append(hd,wrap,tot,tip);|box.append(hd,wrap,tot);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 12:41:15] OK   /replace(script.js|max=1,sel=-1,pts=[],ready=false|max=1,sel=-1,ytot='',pts=[],ready=false)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 12:41:15] OK   /replace(script.js|sel=best;if(best>=0){const p=pts[best];tip.textContent=MON[p.m]+' '+p.d+', '+year+' · '+p.n.toLocaleString()+(p.n===1?' contribution':' contributions')}else tip.textContent='';apply()|sel=best;if(best>=0){const p=pts[best];tot.textContent=p.n.toLocaleString();tot.setAttribute('aria-label',MON[p.m]+' '+p.d+', '+year+': '+p.n.toLocaleString()+(p.n===1?' contribution':' contributions'))}else{tot.textContent=ytot;tot.setAttribute('aria-label',ytot+' contributions in '+year)}apply())
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 12:41:16] OK   /replace(script.js|tot.textContent=s.toLocaleString();tot.setAttribute('aria-label',s.toLocaleString()+' contributions in '+year);sel=-1;tip.textContent='';if(ready)apply()|tot.textContent=s.toLocaleString();ytot=tot.textContent;tot.setAttribute('aria-label',s.toLocaleString()+' contributions in '+year);sel=-1;if(ready)apply())
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 12:41:16] OK   /replace(style.css|.cg-tip{margin:4px 0 0;text-align:center;color:var(--gray);font:500 12px/1.3 var(--font)}.cg-tip:empty{display:none}|)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-29 12:41:16] DONE /auto(1)
+    -> 10/10 applied
+[2026-11-29 12:47:58] RUN  /auto(1)
+    -> 5 planner command(s)
+[2026-11-29 12:47:58] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261129_124758.js
+[2026-11-29 12:47:59] OK   /replace(script.js|tier: s.tier, at: s.at })), { onConflict: 'id' }|tier: s.tier, at: s.at })), { onConflict: 'user_id,id' })
+    -> Replaced 2 occurrence(s) in script.js
+[2026-11-29 12:47:59] OK   /replace(script.js|kind: h.k, q: h.q, at: h.at })), { onConflict: 'id' }|kind: h.k, q: h.q, at: h.at })), { onConflict: 'user_id,id' })
+    -> Replaced 2 occurrence(s) in script.js
+[2026-11-29 12:48:00] OK   /replace(script.js|const uid = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), (x) => (x % 36).toString(36)).join('');|const uid = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), (x) => (x % 36).toString(36)).join(''); const uidL = () => Array.from(crypto.getRandomValues(new Uint8Array(16)), (x) => (x % 36).toString(36)).join('');)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 12:48:00] OK   /replace(script.js|st.hist.unshift({ id: uid(),|st.hist.unshift({ id: uidL(),)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 12:48:01] OK   /replace(script.js|st.saved.unshift({ id: uid(),|st.saved.unshift({ id: uidL(),)
+    -> Replaced 2 occurrence(s) in script.js
+[2026-11-29 12:48:01] DONE /auto(1)
+    -> 5/5 applied
+[2026-11-29 12:49:20] RUN  /auto(1)
+    -> 3 planner command(s)
+[2026-11-29 12:49:20] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261129_124920.js
+[2026-11-29 12:49:21] OK   /replace(script.js|await window.db.from('worlds_open').upsert(rows, { onConflict: 'id' });|await window.db.from('worlds_open').upsert(rows, { onConflict: 'user_id,id' });)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 12:49:22] OK   /replace(script.js|const nw = () => ({ id: uid(),|const nw = () => ({ id: uidL(),)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 12:49:23] OK   /replace(script.js|const uid = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), (x) => (x % 36).toString(36)).join(''); const uidL|const uidL)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 12:49:23] DONE /auto(1)
+    -> 3/3 applied
