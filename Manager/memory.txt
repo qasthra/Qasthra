@@ -4470,3 +4470,45 @@
     -> Replaced 3 occurrence(s) in style.css
 [2026-11-29 18:27:50] DONE /auto(1)
     -> 3/3 applied
+[2026-11-29 18:47:56] RUN  /auto(1)
+    -> 1 planner command(s)
+[2026-11-29 18:47:57] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261129_184757.js
+[2026-11-29 18:47:59] OK   /replace(script.js|desc: (r.j.updated ? 'World updated at '|desc: r.j.deleted ? 'World deleted at ' + r.j.coord + '.' : (r.j.updated ? 'World updated at ')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 18:47:59] DONE /auto(1)
+    -> 1/1 applied
+[2026-11-29 19:12:44] RUN  /auto(1)
+    -> 13 planner command(s)
+[2026-11-29 19:12:45] OK   [auto] /backup(index.html)
+    -> Backup saved: Materials/Backups/HTML/index_20261129_191245.html
+[2026-11-29 19:12:45] OK   /replace(index.html|<script src="script.js"></script>|<script src="crypt.js"></script>)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-11-29 19:12:45] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261129_191245.js
+[2026-11-29 19:12:45] OK   /replace(script.js|const ld = (k, d) => { try { const v = localStorage.getItem('qb:' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };|const ld = (k, d) => { try { const v = window.QCRYPT ? window.QCRYPT.get(k) : localStorage.getItem('qb:' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 19:12:46] OK   /replace(script.js|const sv = (k, v) => { try { localStorage.setItem('qb:' + k, JSON.stringify(v)); } catch (e) {} };|const sv = (k, v) => { try { if (window.QCRYPT) window.QCRYPT.set(k, JSON.stringify(v)); else localStorage.setItem('qb:' + k, JSON.stringify(v)); } catch (e) {} };\nconst QENC = (t) => (window.QCRYPT ? window.QCRYPT.e(t) : t), QROWS = (r) => (window.QCRYPT ? window.QCRYPT.rows(r) : Promise.resolve());)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 19:12:46] OK   /replace(script.js|const flip = () => { st.priv = !st.priv; sv('acstatus', st.priv ? 'Encrypted' : 'Decrypted'); st.panel = ''; draw(); };|const flip = () => { st.priv = !st.priv; sv('acstatus', st.priv ? 'Encrypted' : 'Decrypted'); if (window.QCRYPT) window.QCRYPT.mode(st.priv); if (st.sync) push(); st.panel = ''; draw(); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 19:12:47] OK   /replace(script.js|const wipeLocal = () => { try { Object.keys(localStorage)|const wipeLocal = () => { try { if (window.QCRYPT) window.QCRYPT.wipe(); } catch (e) {} try { Object.keys(localStorage))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 19:12:47] OK   /replace(script.js|st.saved.map((s) => ({ id: s.id, user_id: u, title: s.title, q: s.q, tier: s.tier, at: s.at }))|await Promise.all(st.saved.map(async (s) => ({ id: s.id, user_id: u, title: await QENC(s.title), q: await QENC(s.q), tier: s.tier, at: s.at }))))
+    -> Replaced 2 occurrence(s) in script.js
+[2026-11-29 19:12:48] OK   /replace(script.js|st.hist.map((h) => ({ id: h.id, user_id: u, kind: h.k, q: h.q, at: h.at }))|await Promise.all(st.hist.map(async (h) => ({ id: h.id, user_id: u, kind: h.k, q: await QENC(h.q), at: h.at }))))
+    -> Replaced 2 occurrence(s) in script.js
+[2026-11-29 19:12:48] OK   /replace(script.js|from('worlds_history').select('*').eq('user_id', u).order('at', { ascending: false }).limit(200);|from('worlds_history').select('*').eq('user_id', u).order('at', { ascending: false }).limit(200); await QROWS(a.data); await QROWS(b.data);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 19:12:49] OK   /replace(script.js|if (!st.saved.some((s) => s.id === r.id)) st.saved.push(|if (!r.bad && !st.saved.some((s) => s.id === r.id)) st.saved.push()
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 19:12:49] OK   /replace(script.js|if (r.kind !== 'world' && !st.hist.some(|if (!r.bad && r.kind !== 'world' && !st.hist.some()
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 19:12:50] OK   /replace(script.js|const rows = st.worlds.map((w, n) => { const e = ent(w); return { id: w.id, user_id: u, pos: n, k: e.k, q: e.q, at: Date.now() }; });|const rows = await Promise.all(st.worlds.map(async (w, n) => { const e = ent(w); return { id: w.id, user_id: u, pos: n, k: e.k, q: await QENC(e.q), at: Date.now() }; }));)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 19:12:50] OK   /replace(script.js|.order('pos', { ascending: true });|.order('pos', { ascending: true }); await QROWS(r.data);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 19:12:50] OK   /replace(script.js|rows.forEach((x) => { if (x.k === 'universe'|rows.forEach((x) => { if (x.bad) return; if (x.k === 'universe')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-29 19:12:50] DONE /auto(1)
+    -> 13/13 applied
