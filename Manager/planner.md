@@ -1,9 +1,8 @@
-# Drip cards one at a time (120ms), no 15-card wait, no media wait, scroll speed limit while loading
-/replace(script.js|const flush = (all) => { if (!alive()) return; if (!primed && !all && ready.length < 15) return; primed = true; if (lo) lo.remove(); const c = cols(), dom = w.querySelectorAll('.rs-c').length, n = all ? ready.length : Math.max(0, Math.floor((dom + ready.length) / c) * c - dom); ready.splice(0, n).forEach((s) => w.insertBefore(card(o, s), ld.parentNode === w ? ld : null)); };|const STEP = 120; let drip = 0; const place = () => { drip = 0; if (!alive()) return; const s = ready.shift(); if (!s) return; primed = true; if (lo) lo.remove(); const c = card(o, s); c.classList.add('rs-in'); w.insertBefore(c, ld.parentNode === w ? ld : null); if (ready.length) drip = setTimeout(place, STEP); else pump(); }; const flush = () => { if (!alive() || drip) return; if (ready.length) place(); else if (ended && lo) lo.remove(); };)
-/replace(script.js|const cols = () => { const g = getComputedStyle(w).gridTemplateColumns; return g && g !== 'none' ? g.split(' ').length : 1; };|)
-/replace(script.js|if (!r) { busy = false; ld.remove(); cool|if (!r) { busy = false; ld.remove(); if (lo) lo.remove(); cool)
-/replace(script.js|await Promise.all(add.map(pre)); busy = false;|add.forEach(pre); busy = false;)
-/replace(script.js|Promise.all(first.map(pre)).then(() => { if (!alive()) return; ready.push(...first); pump(); });|first.forEach(pre); ready.push(...first); pump();)
-/replace(script.js|bd.addEventListener('scroll', () => { if (tick) return; tick = true;|let ly = bd.scrollTop, lt = performance.now(), frz = 0; bd.addEventListener('scroll', () => { const nt = performance.now(), y = bd.scrollTop, v = Math.abs(y - ly) / Math.max(1, nt - lt); ly = y; lt = nt; if (v > 2.2 && !frz && (busy || ready.length || drip)) { bd.style.overflowY = 'hidden'; frz = setTimeout(() => { bd.style.overflowY = ''; frz = 0; }, 160); } if (tick) return; tick = true;)
-/replace(style.css|@keyframes rsPulse{50%{opacity:.45}}|@keyframes rsPulse{50%{opacity:.45}}\n@keyframes rsIn{from{opacity:0;transform:translateY(10px)}}\n.rs-in{animation:rsIn .28s ease both})
-/replace(style.css|.rs-s .rs-fav,.rs-sl{animation:none}}|.rs-s .rs-fav,.rs-sl,.rs-in{animation:none}})
+# Drift: limit only fast downward flings near the loaded end; upward is free. End loader after card 1.
+/replace(script.js|v = Math.abs(y - ly) / Math.max(1, nt - lt); ly = y; lt = nt;|v = (y - ly) / Math.max(1, nt - lt); ly = y; lt = nt;)
+/replace(script.js|if (v > 2.2 && !frz && (busy|if (v > 3 && bd.scrollHeight - y - bd.clientHeight < bd.clientHeight && !frz && (busy)
+/replace(script.js|frz = 0; }, 160);|frz = 0; }, 120);)
+/replace(script.js|const STEP = 120;|const STEP = 90;)
+/replace(script.js|w.insertBefore(c, ld.parentNode === w ? ld : null); if (ready.length) drip = setTimeout(place, STEP);|w.insertBefore(c, ld.parentNode === w ? ld : null); if (!ended) w.appendChild(ld); if (ready.length) drip = setTimeout(place, w.children.length < 3 ? 40 : STEP);)
+/replace(script.js|more(); else ld.remove();|more(); else if (!drip) ld.remove();)
+/replace(script.js|cool = Date.now() + 1500;|cool = Date.now() + 500;)
