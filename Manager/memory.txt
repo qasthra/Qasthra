@@ -5831,3 +5831,91 @@
     -> Replaced 1 occurrence(s) in script.js
 [2026-11-30 19:57:51] DONE /auto(1)
     -> 2/2 applied
+[2026-11-30 20:00:14] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-11-30 20:00:15] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_200015.css
+[2026-11-30 20:00:15] OK   /replace(style.css|.qm-t{position:relative;aspect-ratio:4/3;border-radius:12px;overflow:hidden;|.qm-t{position:relative;aspect-ratio:4/3;border-radius:12px;overflow:hidden;content-visibility:auto;contain-intrinsic-size:auto 120px;)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 20:00:16] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_200016.js
+[2026-11-30 20:00:17] OK   /replace(script.js|i.alt = ''; i.decoding = 'async'; i.onerror = () => { if (t !== 'videos'|i.alt = ''; i.loading = 'lazy'; i.decoding = 'async'; i.onerror = () => { if (t !== 'videos')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 20:00:17] DONE /auto(1)
+    -> 2/2 applied
+[2026-11-30 20:04:23] RUN  /auto(1)
+    -> 1 planner command(s)
+[2026-11-30 20:04:24] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_200424.css
+[2026-11-30 20:04:26] OK   /replace(style.css|overflow:hidden;content-visibility:auto;contain-intrinsic-size:auto 120px;|overflow:hidden;)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 20:04:26] DONE /auto(1)
+    -> 1/1 applied
+[2026-11-30 20:18:11] RUN  /auto(1)
+    -> 6 planner command(s)
+[2026-11-30 20:18:12] OK   [auto] /backup(index.html)
+    -> Backup saved: Materials/Backups/HTML/index_20261130_201812.html
+[2026-11-30 20:18:12] OK   /replace(index.html|<link rel="preconnect" href="https://challenges.cloudflare.com">|<link rel="preconnect" href="https://challenges.cloudflare.com">\n<link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-11-30 20:18:12] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_201812.js
+[2026-11-30 20:18:13] OK   /replace(script.js|{ root: box, rootMargin: '300px' }|{ root: box, rootMargin: '1500px' })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 20:18:13] OK   /replace(script.js|i.alt = x.title ?? ''; i.src = ok(x.u) ? x.u : (x.th ?? '');|i.alt = x.title ?? ''; const th = ok(x.th) ? x.th : '', full = ok(x.u) ? x.u : th, big = th ? th.replace(/\/(\d+)px-/, '/960px-') : ''; i.onerror = () => { i.onerror = null; i.src = full; }; i.src = th ? th : full; if (big && big !== th) { const g = new Image(); g.onload = () => { i.src = big; }; g.src = big; })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 20:18:13] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_201813.css
+[2026-11-30 20:18:14] OK   /replace(style.css|.qm-t{position:relative;aspect-ratio:4/3;border-radius:12px;overflow:hidden;|.qm-t{position:relative;aspect-ratio:4/3;border-radius:12px;overflow:hidden;contain:layout paint style;)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 20:18:14] OK   /replace(script.js|if (!S.act && now - last < 66) return;|if (!S.act && now - last < 120) return;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 20:18:15] OK   /replace(script.js|r.setPixelRatio(Math.min(window.devicePixelRatio, 2)); r.setSize(112, 112, false)|r.setPixelRatio(Math.min(window.devicePixelRatio, 1.5)); r.setSize(112, 112, false))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 20:18:15] DONE /auto(1)
+    -> 6/6 applied
+[2026-11-30 20:22:50] RUN  /auto(1)
+    -> 4 planner command(s)
+[2026-11-30 20:22:50] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_202250.js
+[2026-11-30 20:22:51] OK   /replace(script.js|i.src = src; b.appendChild(i);|const sz = (u, n) => (/\/thumb\/.+\/\d+px-/.test(u) ? u.replace(/\/(\d+)px-/, '/' + n + 'px-') : ''), lo = sz(src, 120), mid = sz(src, 330); let lq = null; if (lo) { lq = mk('img', 'qm-lq'); lq.alt = ''; lq.decoding = 'async'; lq.onerror = () => { lq.remove(); }; lq.src = lo; b.appendChild(lq); } i.classList.add('qm-hi'); i.onload = () => { i.classList.add('on'); }; const tries = [mid, src, t !== 'videos' && ok(x.u) ? x.u : ''].filter((u, k, a) => u && a.indexOf(u) === k); let n = 0; i.onerror = () => { n++; if (n < tries.length) i.src = tries[n]; else i.remove(); }; i.src = tries[0]; b.appendChild(i);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 20:22:51] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_202251.css
+[2026-11-30 20:22:52] OK   /replace(style.css|.qm-ob img,.qm-t video{display:block;width:100%;height:100%;object-fit:cover}|.qm-ob img,.qm-t video{display:block;width:100%;height:100%;object-fit:cover} .qm-ob img{position:absolute;left:0;top:0} .qm-ob img.qm-hi{opacity:0;transition:opacity .2s ease} .qm-ob img.qm-hi.on{opacity:1} html[data-motion="reduce"] .qm-ob img.qm-hi{transition:none})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 20:22:52] OK   /replace(script.js|let page = 0, busy = false, end = false, io = null;|let page = 0, busy = false, end = false, io = null, vo = null; if ('IntersectionObserver' in window) vo = new IntersectionObserver((en) => { en.forEach((e) => { e.target.querySelectorAll('.qm-ob img.qm-hi').forEach((m) => { if (e.isIntersecting) { if (m.dataset.s) { m.src = m.dataset.s; delete m.dataset.s; } } else if (m.getAttribute('src')) { m.dataset.s = m.getAttribute('src'); m.removeAttribute('src'); } }); }); }, { root: box, rootMargin: '2400px 0px' });)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 20:22:53] OK   /replace(script.js|list.appendChild(t === 'accounts' ? acc(x) : t === 'audios' ? aud(x) : tile(x, t));|const el = t === 'accounts' ? acc(x) : t === 'audios' ? aud(x) : tile(x, t); list.appendChild(el); if (vo && t !== 'accounts' && t !== 'audios') vo.observe(el); if (page === 1 && list.children.length <= 6) el.querySelectorAll('img').forEach((m) => { m.loading = 'eager'; });)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 20:22:53] DONE /auto(1)
+    -> 4/4 applied
+[2026-11-30 20:25:40] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-11-30 20:25:41] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_202541.js
+[2026-11-30 20:25:42] OK   /replace(script.js|const C = new Map();|const C = new Map(); const QL = 2, QQ = []; let qa = 0; const qpump = () => { while (qa < QL && QQ.length) { const f = QQ.shift(); qa++; f(); } }; const qadd = (f) => { QQ.push(f); setTimeout(qpump, 0); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 20:25:43] OK   /replace(script.js|i.src = tries[0]; b.appendChild(i);|qadd(() => { let fin = false; const end = () => { if (fin) return; fin = true; qa--; qpump(); }; const r = d.getBoundingClientRect(); if (!i.isConnected || r.top > 2400 || r.bottom < -2400) { if (i.isConnected) i.dataset.s = tries[0]; end(); return; } i.addEventListener('load', end, { once: true }); i.addEventListener('error', end, { once: true }); setTimeout(end, 4000); i.loading = 'eager'; i.src = tries[0]; }); b.appendChild(i);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 20:25:43] DONE /auto(1)
+    -> 2/2 applied
+[2026-11-30 20:25:58] OK   /replace(script.js|const QL = 2,|const QL = 1,)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 20:28:32] RUN  /auto(1)
+    -> 1 planner command(s)
+[2026-11-30 20:28:34] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_202834.js
+[2026-11-30 20:28:35] OK   /replace(script.js|mid = sz(src, 330);|mid = sz(src, 250);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 20:28:35] DONE /auto(1)
+    -> 1/1 applied
+[2026-11-30 20:30:11] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-11-30 20:30:12] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_203012.js
+[2026-11-30 20:30:13] OK   /replace(script.js|if (!r.length ? true : page >= 20) end = true;|if (!r.length ? true : page >= 20) end = true; if (!end) get(t, term, page);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 20:30:14] OK   /replace(script.js|i.onload = () => { i.classList.add('on'); };|i.onload = () => { (i.decode ? i.decode() : Promise.resolve()).catch(() => {}).then(() => { i.classList.add('on'); }); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 20:30:14] DONE /auto(1)
+    -> 2/2 applied

@@ -1,2 +1,4 @@
-/replace(script.js|i.decoding = 'async'; i.referrerPolicy = 'no-referrer'; i.onerror|i.decoding = 'async'; i.onerror)
-/replace(script.js|i.alt = x.title ?? ''; i.referrerPolicy = 'no-referrer'; i.src = ok(x.u)|i.alt = x.title ?? ''; i.src = ok(x.u))
+# Prefetch the next page's list (data only) so scrolling never waits on the network
+/replace(script.js|if (!r.length ? true : page >= 20) end = true;|if (!r.length ? true : page >= 20) end = true; if (!end) get(t, term, page);)
+# Decode each image before fading it in
+/replace(script.js|i.onload = () => { i.classList.add('on'); };|i.onload = () => { (i.decode ? i.decode() : Promise.resolve()).catch(() => {}).then(() => { i.classList.add('on'); }); };)
