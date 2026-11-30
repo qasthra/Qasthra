@@ -1,2 +1,6 @@
-/replace(style.css|html.qrev .qb-stage{bottom:calc(60px + env(safe-area-inset-bottom,0px))} html.qrev .sc-body:has(>.sb){padding-bottom:80px}|html.qrev .qb-stage{bottom:calc(134px + env(safe-area-inset-bottom,0px))} html.qrev-f .qb-stage{bottom:calc(60px + env(safe-area-inset-bottom,0px))} html.qrev-f .sc-body:has(>.sb){padding-bottom:80px})
-/replace(script.js|const nav = document.querySelector('.sc-nav'), on = !!nav && mob() && !!document.querySelector('.sc.full'); document.documentElement.classList.toggle('qrev', on);|const nav = document.querySelector('.sc-nav'), on = !!nav && mob(), f = on && !!document.querySelector('.sc.full'); document.documentElement.classList.toggle('qrev', on); document.documentElement.classList.toggle('qrev-f', f);)
+# Restore the revolver ring CSS that was deleted by mistake
+/append(style.css|.qr{position:absolute;left:50%;bottom:calc(100% + 1px);z-index:1;width:140px;height:70px;margin-left:-70px;pointer-events:none;touch-action:none;overflow:hidden})
+/append(style.css|.qr-h{fill:color-mix(in srgb,var(--gray) 10%,var(--bg));stroke:var(--line);stroke-width:1;pointer-events:all;cursor:grab})
+/append(style.css|.qr-x{font:600 10.5px var(--font);letter-spacing:.01em;fill:var(--gray);text-anchor:middle;pointer-events:none})
+/append(style.css|.qr-x.on{fill:var(--mono);font-weight:700})
+/append(style.css|html.qrev .sc-nav{display:none})

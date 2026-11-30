@@ -1,11 +1,11 @@
 // Qasthra service worker: network-first so updates always arrive, cache only as an offline fallback.
-const CACHE = 'qasthra-offline-v6';
-const SHELL = ['./', 'index.html', 'style.css', 'crypt.js', 'script.js', 'manifest.webmanifest',
+const CACHE = 'qasthra-offline-v7';
+const SHELL = ['./', 'index.html', 'style.css', 'crypt.js', 'script.js', 'pwa.js', 'manifest.webmanifest',
                'Sources/Icons/Qasthra.svg', 'Sources/Icons/Qast.svg', 'Sources/Images/Qasthra-192.png'];
 
 self.addEventListener('install', e => {
   self.skipWaiting();
-  e.waitUntil(caches.open(CACHE).then(c => Promise.allSettled(SHELL.map(u => c.add(u)))));
+  e.waitUntil(caches.open(CACHE).then(c => Promise.allSettled(SHELL.map(u => c.add(new Request(u, { cache: 'reload' }))))));
 });
 
 self.addEventListener('activate', e => {
@@ -23,15 +23,15 @@ self.addEventListener('fetch', e => {
   e.respondWith((async () => {
     try {
       const media = u.pathname.indexOf('/Sources/') >= 0;
-      if (media) { const hit0 = await caches.match(r); if (hit0) return hit0; }
+      if (media) { const hit0 = await caches.match(r); if (hit0) { e.waitUntil(fetch(r, { cache: 'no-cache' }).then(x => x.status === 200 ? caches.open(CACHE).then(c => c.put(r, x)) : 0).catch(() => {})); return hit0; } }
       const res = await fetch(r, { cache: media ? 'default' : 'no-cache' });
       if (res.status === 200) {
         const c = await caches.open(CACHE);
-        c.put(r, res.clone()).catch(() => {});
+        c.put(r.mode === 'navigate' ? 'index.html' : r, res.clone()).catch(() => {});
       }
       return res;
     } catch (err) {
-      const hit = await caches.match(r);
+      const hit = await caches.match(r, { ignoreSearch: true });
       if (hit) return hit;
       if (r.mode === 'navigate') {
         const home = (await caches.match('index.html')) || (await caches.match('./'));

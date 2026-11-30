@@ -10,7 +10,7 @@ if ('serviceWorker' in navigator) {
     fresh = true;
   });
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('sw.js', { scope: './' }).then(reg => {
+    navigator.serviceWorker.register('sw.js', { scope: './', updateViaCache: 'none' }).then(reg => { window.addEventListener('online', () => { reg.update().catch(() => {}); });
       document.addEventListener('visibilitychange', () => {
         if (document.hidden) return;
         calm = true;

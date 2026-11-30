@@ -4844,3 +4844,335 @@
     -> Replaced 1 occurrence(s) in script.js
 [2026-11-29 22:22:45] DONE /auto(1)
     -> 2/2 applied
+[2026-11-30 09:27:10] RUN  /auto(1)
+    -> 42 planner command(s)
+[2026-11-30 09:27:11] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_092711.js
+[2026-11-30 09:27:11] OK   /delete(script.js|const skr = (k) => { const r = mk('div', 'sb-sr sb-' + k))
+    -> Deleted 1 line(s) from script.js
+[2026-11-30 09:27:11] OK   /replace(script.js|const c = card('activity', 'Activity'), m = {};|const c = mk('p', 'sb-ft'), m = {};)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 09:27:12] OK   /replace(script.js|const v = []; let tot = 0, max = 1;|let tot = 0;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 09:27:12] OK   /replace(script.js|v.push(n); tot += n; if (n > max) max = n; }|tot += n; })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 09:27:13] OK   /replace(script.js|const pts = v.map((n, i) => (i / 29 * 100).toFixed(1) + ',' + (30 - n / max * 28).toFixed(1)).join(' '); const g = mk('div', 'sb-sp'); g.innerHTML = '<svg viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true"><polyline points="' + pts + '" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>'; c.appendChild(g); |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 09:27:13] OK   /replace(script.js|list = mk('div', 'sb'), top = mk('div', 'sb-g'), wg = mk('div', 'sb-wg'); [[qast(r[2]), 't-d'], [act(r[3]), 't-c'], [people(r[1], guest), 't-a']].concat(window.matchMedia('(max-width:760px)').matches ? [] : [[media(), 't-b']]).forEach((x) => { x[0].classList.add(x[1]); top.appendChild(x[0]); });|list = mk('div', 'sb'), wg = mk('div', 'sb-wg'), qa = qast(r[2]), pe = people(r[1], guest), ac = act(r[3]);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 09:27:14] OK   /replace(script.js|list.append(top, wg);|list.append(ac, qa, pe, wg);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 09:27:14] OK   /replace(script.js|window.addEventListener('resize', () => { clearTimeout(tick); tick = setTimeout(sync, 120); });|{ const mq = window.matchMedia('(max-width:560px)'), H = document.documentElement; if (mq.addEventListener) mq.addEventListener('change', sync); else mq.addListener(sync); window.addEventListener('resize', () => { H.classList.add('qrz'); clearTimeout(tick); tick = setTimeout(() => { H.classList.remove('qrz'); sync(); }, 180); }, { passive: true }); })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 09:27:14] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_092714.css
+[2026-11-30 09:27:15] OK   /delete(style.css|.sb-g{display:grid;grid-template-columns:minmax(0,2fr))
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 09:27:15] OK   /delete(style.css|.sb-c{display:flex;flex-direction:column;gap:8px;min-width:0;min-height:0;padding:16px)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 09:27:16] OK   /delete(style.css|.sb-h{margin:0;color:var(--gray);font:600 12px/1.2 var(--font);letter-spacing:.02em} .sb-sl)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 09:27:16] OK   /delete(style.css|.sb-i{display:flex;align-items:center;gap:10px;width:100%)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 09:27:17] OK   /delete(style.css|.sb-wg{display:grid;grid-template-columns:repeat(5)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 09:27:17] OK   /delete(style.css|.sb-sk{position:relative;display:block;overflow:hidden)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 09:27:17] OK   /delete(style.css|@media (max-width:900px){.sb-wg{grid-template-columns:repeat(3)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 09:27:18] OK   /replace(style.css|.sc-body>.sb{flex:none;width:100%;max-width:none;margin:0;display:flex;flex-direction:column;gap:12px;text-align:left}|.sc-body>.sb{flex:none;width:100%;max-width:720px;margin:0;display:flex;flex-direction:column;gap:26px;text-align:left})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 09:27:18] OK   /replace(style.css| .sb-c{contain:layout paint style} .sb-wc{content-visibility:auto;contain-intrinsic-size:auto 176px} .sb-we{content-visibility:visible}| .sb-wc{content-visibility:auto;contain-intrinsic-size:auto 96px} .sb-we{content-visibility:visible})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 09:27:19] OK   /append(style.css|.sb-c{display:flex;flex-direction:column;gap:6px;min-width:0})
+    -> Appended to style.css
+[2026-11-30 09:27:19] OK   /append(style.css|.sb-h{margin:0;color:var(--gray);font:600 12px/1.2 var(--font);letter-spacing:.02em})
+    -> Appended to style.css
+[2026-11-30 09:27:20] OK   /append(style.css|.sb-tx{margin:0;font:400 15px/1.65 var(--font);overflow-wrap:anywhere} .sb-tx.sb-nil{color:var(--gray)})
+    -> Appended to style.css
+[2026-11-30 09:27:20] OK   /append(style.css|.sb-ft{margin:0} .sb-n{color:var(--gray);font-size:13px})
+    -> Appended to style.css
+[2026-11-30 09:27:20] OK   /append(style.css|.sb-i{display:flex;align-items:center;gap:12px;width:100%;min-width:0;padding:8px 0;border:0;border-radius:0;background:transparent;color:var(--mono);font:500 14px/1.3 var(--font);text-align:left;cursor:pointer} .sb-i:hover .sb-t b{text-decoration:underline} .sb-i:focus-visible,.sb-wc:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:6px} .sb-e{color:var(--gray);padding:0;cursor:default})
+    -> Appended to style.css
+[2026-11-30 09:27:21] OK   /append(style.css|.sb-t{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1} .sb-t b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600} .sb-t small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--gray);font-size:13px} .sb-t .sb-co{order:-1})
+    -> Appended to style.css
+[2026-11-30 09:27:21] OK   /append(style.css|.sb-av{flex:none;display:block;width:32px;height:32px;overflow:hidden;border-radius:50%;background:var(--line)} .sb-av img{display:block;width:100%;height:100%;object-fit:cover})
+    -> Appended to style.css
+[2026-11-30 09:27:22] OK   /append(style.css|.sb-wg{display:flex;flex-direction:column;gap:24px})
+    -> Appended to style.css
+[2026-11-30 09:27:22] OK   /append(style.css|.sb-wc{display:flex;flex-direction:column;gap:6px;min-width:0;color:var(--mono);cursor:pointer} .sb-wh{display:flex;align-items:center;gap:12px;min-width:0})
+    -> Appended to style.css
+[2026-11-30 09:27:23] OK   /append(style.css|.sb-ic{flex:none;width:28px;height:28px;border-radius:50%;object-fit:cover;background:var(--line)} .sb-ti{display:flex;align-items:center;gap:8px;min-width:0})
+    -> Appended to style.css
+[2026-11-30 09:27:23] OK   /append(style.css|.sb-ti b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:19px;font-weight:500;line-height:1.3} .sb-wc:hover .sb-ti b{text-decoration:underline})
+    -> Appended to style.css
+[2026-11-30 09:27:24] OK   /append(style.css|.sb-bd{flex:none;padding:3px 7px;border:1px solid var(--line);border-radius:999px;color:var(--gray);font:600 10.5px/1 var(--font);font-style:normal})
+    -> Appended to style.css
+[2026-11-30 09:27:24] OK   /append(style.css|.sb-co{color:var(--gray);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap})
+    -> Appended to style.css
+[2026-11-30 09:27:25] OK   /append(style.css|.sb-ds{margin:0;color:var(--gray);font-size:14px;line-height:1.55;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden})
+    -> Appended to style.css
+[2026-11-30 09:27:25] OK   /append(style.css|.sb-we{color:var(--gray);cursor:default} .sb-sent{flex:none;height:1px})
+    -> Appended to style.css
+[2026-11-30 09:27:25] OK   /append(style.css|@media (max-width:560px){.sc-body>.sb{gap:22px}.sb-ti b{font-size:17px}})
+    -> Appended to style.css
+[2026-11-30 09:27:26] OK   /append(style.css|.sc-card>.sc-body{order:1} .sc-card>.sc-nav{order:2;margin-top:auto})
+    -> Appended to style.css
+[2026-11-30 09:27:26] OK   /append(style.css|html.qrz .sc-card,html.qrz .qb-stage,html.qrz .sc-nav,html.qrz .qb-dock,html.qrz .qr{transition:none!important})
+    -> Appended to style.css
+[2026-11-30 09:27:27] OK   [auto] /backup(sw.js)
+    -> Backup saved: Materials/Backups/JS/sw_20261130_092727.js
+[2026-11-30 09:27:27] OK   /replace(sw.js|qasthra-offline-v6|qasthra-offline-v7)
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-11-30 09:27:27] OK   /replace(sw.js|'script.js', 'manifest.webmanifest',|'script.js', 'pwa.js', 'manifest.webmanifest',)
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-11-30 09:27:28] OK   /replace(sw.js|SHELL.map(u => c.add(u))|SHELL.map(u => c.add(new Request(u, { cache: 'reload' }))))
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-11-30 09:27:28] OK   /replace(sw.js|if (media) { const hit0 = await caches.match(r); if (hit0) return hit0; }|if (media) { const hit0 = await caches.match(r); if (hit0) { e.waitUntil(fetch(r, { cache: 'no-cache' }).then(x => x.status === 200 ? caches.open(CACHE).then(c => c.put(r, x)) : 0).catch(() => {})); return hit0; } })
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-11-30 09:27:29] OK   /replace(sw.js|c.put(r, res.clone()).catch(() => {});|c.put(r.mode === 'navigate' ? 'index.html' : r, res.clone()).catch(() => {});)
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-11-30 09:27:29] OK   /replace(sw.js|const hit = await caches.match(r);|const hit = await caches.match(r, { ignoreSearch: true });)
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-11-30 09:27:29] OK   [auto] /backup(pwa.js)
+    -> Backup saved: Materials/Backups/JS/pwa_20261130_092729.js
+[2026-11-30 09:27:29] OK   /replace(pwa.js|register('sw.js', { scope: './' }).then(reg => {|register('sw.js', { scope: './', updateViaCache: 'none' }).then(reg => { window.addEventListener('online', () => { reg.update().catch(() => {}); });)
+    -> Replaced 1 occurrence(s) in pwa.js
+[2026-11-30 09:27:29] DONE /auto(1)
+    -> 42/42 applied
+[2026-11-30 09:32:54] RUN  /auto(1)
+    -> 4 planner command(s)
+[2026-11-30 09:32:55] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_093255.css
+[2026-11-30 09:32:55] OK   /replace(style.css| @media (max-width:560px){.qb-stage:has(.sc-nav){bottom:calc(106px + env(safe-area-inset-bottom,0px))}}|)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 09:32:56] OK   /replace(style.css| html.qrev .qb-stage{bottom:calc(134px + env(safe-area-inset-bottom,0px))} html.qrev-f .qb-stage{bottom:calc(60px + env(safe-area-inset-bottom,0px))} html.qrev-f .sc-body:has(>.sb){padding-bottom:80px}| html.qrev .sc-body:has(>.sb){padding-bottom:88px})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 09:32:56] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_093256.js
+[2026-11-30 09:32:57] OK   /replace(script.js|, f = on && !!document.querySelector('.sc.full'); document.documentElement.classList.toggle('qrev', on); document.documentElement.classList.toggle('qrev-f', f);|; document.documentElement.classList.toggle('qrev', on);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 09:32:57] OK   /replace(script.js|document.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('.sc-ex')) sync(); }); |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 09:32:57] DONE /auto(1)
+    -> 4/4 applied
+[2026-11-30 10:02:59] RUN  /auto(1)
+    -> 20 planner command(s)
+[2026-11-30 10:02:59] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_100259.js
+[2026-11-30 10:03:00] OK   /replace(script.js|const card = (k, t) => { const c = mk('section', 'sb-c'); c.dataset.k = k; c.appendChild(mk('h3', 'sb-h', t)); return c; };|const ICO = { qastdat: '<path d="M3 5.5C5.5 4.5 9 4.5 12 6.5C15 4.5 18.5 4.5 21 5.5V18.5C18.5 17.5 15 17.5 12 19.5C9 17.5 5.5 17.5 3 18.5Z"/><path d="M12 6.5V19.5"/>', images: '<rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="1.7"/><path d="M4 18l5.5-5.5 3.5 3.5 3-3L21 17"/>', videos: '<path d="M7 4.5v15l12-7.5z"/>', articles: '<path d="M6 3.5h8l4.5 4.5v12.5H6z"/><path d="M14 3.5V8h4.5M9 12.5h6M9 16h6"/>', worlds: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.8 5.4 3.8 8.5s-1.3 5.9-3.8 8.5c-2.5-2.6-3.8-5.4-3.8-8.5S9.5 6.1 12 3.5z"/>', audios: '<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3.5" y="14" width="4" height="6" rx="1.5"/><rect x="16.5" y="14" width="4" height="6" rx="1.5"/>', market: '<path d="M3 4h2.5l2.2 10.5h9.6l2-7.5H6.5"/><circle cx="9" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/>', boards: '<circle cx="12" cy="8" r="3"/><circle cx="5.5" cy="10" r="2.2"/><circle cx="18.5" cy="10" r="2.2"/><path d="M6.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5M2.5 18c0-2.2 1.5-3.7 3.4-4M21.5 18c0-2.2-1.5-3.7-3.4-4"/>', news: '<rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7 9h6M7 12.5h10M7 16h10"/>', accounts: '<circle cx="12" cy="8.5" r="3.6"/><path d="M5 20c0-3.9 3.1-6.5 7-6.5s7 2.6 7 6.5"/>' }; const card = (k, t) => { const c = mk('section', 'sb-c'), h = mk('h3', 'sb-h'); c.dataset.k = k; h.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICO[k] ? ICO[k] : '') + '</svg>'; h.appendChild(mk('span', '', t)); c.appendChild(h); return c; };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:03:00] OK   /replace(script.js|const c = mk('p', 'sb-ft'), m = {};|const c = mk('div', 'sb-an'), m = {}, v = [];)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:03:00] OK   /replace(script.js|tot += n; }|v.push(n); tot += n; })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:03:01] OK   /replace(script.js|c.appendChild(mk('small', 'sb-n', tot ? tot.toLocaleString() + (tot === 1 ? ' search' : ' searches') + ' in 30 days' : 'No searches yet')); return c; };|const mx = Math.max(1, ...v), pts = v.map((n, i) => (i / 29 * 100).toFixed(1) + ',' + (30 - n / mx * 28).toFixed(1)).join(' '), g = mk('div', 'sb-sp'); g.innerHTML = '<svg viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true"><polyline points="' + pts + '" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>'; c.append(mk('h4', 'sb-ah', 'Analytics'), mk('b', 'sb-av2', tot.toLocaleString()), mk('small', 'sb-n', tot === 1 ? 'search in 30 days' : 'searches in 30 days'), g); return c; };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:03:01] OK   /replace(script.js|list = mk('div', 'sb'), wg = mk('div', 'sb-wg'), qa = qast(r[2]), pe = people(r[1], guest), ac = act(r[3]);|list = mk('div', 'sb'), wg = mk('div', 'sb-wg'), wc = card('worlds', 'Worlds'), ar = card('articles', 'Articles'); ar.classList.add('sb-split'); ar.appendChild(act(r[3])); wc.appendChild(wg);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:03:02] OK   /replace(script.js|list.append(ac, qa, pe, wg);|list.append(wc, people(r[1], guest), qast(r[2]), ar); [['images', 'Images'], ['videos', 'Videos'], ['audios', 'Audios'], ['market', 'Market'], ['boards', 'Boards'], ['news', 'News']].forEach((x) => { list.appendChild(card(x[0], x[1])); });)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:03:02] OK   /replace(script.js|list.appendChild(sent);|wc.appendChild(sent);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:03:03] OK   /replace(script.js|{ root: body, rootMargin: '400px' }|{ root: wc, rootMargin: '400px' })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:03:03] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_100303.css
+[2026-11-30 10:03:03] OK   /replace(style.css|.sc-body>.sb{flex:none;width:100%;max-width:720px;margin:0;display:flex;flex-direction:column;gap:26px;text-align:left}|.sc-body>.sb{flex:none;width:100%;max-width:none;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:left})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 10:03:04] OK   /replace(style.css|.sb-c{display:flex;flex-direction:column;gap:6px;min-width:0}|.sb-c{display:flex;flex-direction:column;gap:10px;min-width:0;min-height:96px;padding:14px;overflow-x:hidden;overflow-y:auto;scrollbar-width:none;border:1px solid var(--line);border-radius:20px} .sb-c::-webkit-scrollbar{display:none} .sb-c>*{flex:none})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 10:03:04] OK   /replace(style.css|.sb-h{margin:0;color:var(--gray);font:600 12px/1.2 var(--font);letter-spacing:.02em}|.sb-h{display:flex;align-items:center;gap:10px;margin:0;color:var(--mono);font:600 15px/1.2 var(--font)} .sb-h svg{flex:none;width:20px;height:20px})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 10:03:04] OK   /replace(style.css|.sb-ft{margin:0} |)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 10:03:05] OK   /replace(style.css|.sb-wg{display:flex;flex-direction:column;gap:24px}|.sb-wg{display:flex;flex-direction:column;gap:18px})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 10:03:05] OK   /replace(style.css|font-size:19px;font-weight:500;line-height:1.3|font-size:16px;font-weight:500;line-height:1.3)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 10:03:06] OK   /delete(style.css|@media (max-width:560px){.sc-body>.sb{gap:22px})
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:03:06] OK   /append(style.css|.sb-an{display:flex;flex-direction:column;gap:4px;min-width:0;min-height:120px;padding:12px;border:1px solid var(--line);border-radius:14px;overflow:hidden} .sb-ah{margin:0;color:var(--gray);font:600 12px/1.2 var(--font);letter-spacing:.02em} .sb-av2{font:700 22px/1.1 var(--font)})
+    -> Appended to style.css
+[2026-11-30 10:03:07] OK   /append(style.css|.sb-sp{margin-top:auto;color:var(--accent)} .sb-sp svg{display:block;width:100%;height:40px})
+    -> Appended to style.css
+[2026-11-30 10:03:07] OK   /append(style.css|.sb-split{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);column-gap:14px;overflow:hidden} .sb-split>.sb-h{grid-column:1;grid-row:1} .sb-split>.sb-an{grid-column:2;grid-row:1/3})
+    -> Appended to style.css
+[2026-11-30 10:03:08] OK   /append(style.css|@media (max-width:900px){.sb>[data-k="worlds"],.sb>[data-k="accounts"],.sb>[data-k="qastdat"],.sb>[data-k="articles"]{grid-column:1/-1} .sb>[data-k="worlds"]{max-height:min(70dvh,560px)} .sb-split{grid-template-columns:1fr;grid-template-rows:none} .sb-split>.sb-h,.sb-split>.sb-an{grid-column:1;grid-row:auto}})
+    -> Appended to style.css
+[2026-11-30 10:03:08] OK   /append(style.css|@media (min-width:901px){.sc-body>.sb{flex:1 1 auto;min-height:620px;grid-template-columns:minmax(0,1.3fr) minmax(0,2.6fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(24,minmax(0,1fr));gap:14px} .sb>[data-k="qastdat"]{grid-column:1;grid-row:1/9} .sb>[data-k="images"]{grid-column:1;grid-row:9/17} .sb>[data-k="videos"]{grid-column:1;grid-row:17/25} .sb>[data-k="articles"]{grid-column:2;grid-row:1/9} .sb>[data-k="worlds"]{grid-column:2;grid-row:9/20} .sb>[data-k="boards"]{grid-column:2/4;grid-row:20/25} .sb>[data-k="audios"]{grid-column:3;grid-row:1/9} .sb>[data-k="market"]{grid-column:3;grid-row:9/20} .sb>[data-k="news"]{grid-column:4;grid-row:1/12} .sb>[data-k="accounts"]{grid-column:4;grid-row:12/25}})
+    -> Appended to style.css
+[2026-11-30 10:03:08] DONE /auto(1)
+    -> 20/20 applied
+[2026-11-30 10:08:53] RUN  /auto(1)
+    -> 5 planner command(s)
+[2026-11-30 10:08:53] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_100853.js
+[2026-11-30 10:08:53] OK   /replace(script.js|const ICO = { qastdat: '<path d="M3 5.5C5.5 4.5 9 4.5 12 6.5C15 4.5 18.5 4.5 21 5.5V18.5C18.5 17.5 15 17.5 12 19.5C9 17.5 5.5 17.5 3 18.5Z"/><path d="M12 6.5V19.5"/>', images: '<rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="1.7"/><path d="M4 18l5.5-5.5 3.5 3.5 3-3L21 17"/>', videos: '<path d="M7 4.5v15l12-7.5z"/>', articles: '<path d="M6 3.5h8l4.5 4.5v12.5H6z"/><path d="M14 3.5V8h4.5M9 12.5h6M9 16h6"/>', worlds: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.8 5.4 3.8 8.5s-1.3 5.9-3.8 8.5c-2.5-2.6-3.8-5.4-3.8-8.5S9.5 6.1 12 3.5z"/>', audios: '<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3.5" y="14" width="4" height="6" rx="1.5"/><rect x="16.5" y="14" width="4" height="6" rx="1.5"/>', market: '<path d="M3 4h2.5l2.2 10.5h9.6l2-7.5H6.5"/><circle cx="9" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/>', boards: '<circle cx="12" cy="8" r="3"/><circle cx="5.5" cy="10" r="2.2"/><circle cx="18.5" cy="10" r="2.2"/><path d="M6.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5M2.5 18c0-2.2 1.5-3.7 3.4-4M21.5 18c0-2.2-1.5-3.7-3.4-4"/>', news: '<rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7 9h6M7 12.5h10M7 16h10"/>', accounts: '<circle cx="12" cy="8.5" r="3.6"/><path d="M5 20c0-3.9 3.1-6.5 7-6.5s7 2.6 7 6.5"/>' }; const card = (k, t) => { const c = mk('section', 'sb-c'), h = mk('h3', 'sb-h'); c.dataset.k = k; h.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICO[k] ? ICO[k] : '') + '</svg>'; h.appendChild(mk('span', '', t)); c.appendChild(h); return c; };|const card = (k, t) => { const c = mk('section', 'sb-c'); c.dataset.k = k; c.setAttribute('role', 'region'); c.setAttribute('aria-label', t); return c; };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:08:54] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_100854.css
+[2026-11-30 10:08:54] OK   /delete(style.css|.sb-h{display:flex;align-items:center;gap:10px;margin:0)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:08:55] OK   /replace(style.css|grid-template-rows:auto minmax(0,1fr);column-gap:14px|column-gap:14px)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 10:08:55] OK   /replace(style.css| .sb-split>.sb-h{grid-column:1;grid-row:1} .sb-split>.sb-an{grid-column:2;grid-row:1/3}| .sb-split>.sb-an{grid-column:2})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 10:08:56] OK   /replace(style.css|.sb-split{grid-template-columns:1fr;grid-template-rows:none} .sb-split>.sb-h,.sb-split>.sb-an{grid-column:1;grid-row:auto}|.sb-split{grid-template-columns:1fr} .sb-split>.sb-an{grid-column:1})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 10:08:56] DONE /auto(1)
+    -> 5/5 applied
+[2026-11-30 10:12:02] RUN  /auto(1)
+    -> 11 planner command(s)
+[2026-11-30 10:12:02] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_101202.js
+[2026-11-30 10:12:03] OK   /replace(script.js|c.appendChild(mk('p', t ? 'sb-tx' : 'sb-tx sb-nil', t ? t : 'Nothing saved yet'));|if (t) c.appendChild(mk('p', 'sb-tx', t));)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:12:03] OK   /replace(script.js|if (!add(r[0])) wg.appendChild(mk('div', 'sb-wc sb-we', 'No World named ' + term.slice(0, 40) + ' yet'));|add(r[0]);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:12:04] OK   /replace(script.js|const people = (a, guest) => {|const people = (a) => {)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:12:04] OK   /replace(script.js|return empty('accounts', 'Accounts', guest ? 'Sign in to search accounts' : 'No accounts found');|return card('accounts', 'Accounts');)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:12:04] OK   /replace(script.js|people(r[1], guest)|people(r[1]))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:12:05] OK   /replace(script.js| const empty = (k, t, m) => { const c = card(k, t), b = mk('button', 'sb-i sb-e'); b.type = 'button'; b.appendChild(mk('span', '', m)); c.appendChild(b); return c; };|)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:12:05] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_101205.css
+[2026-11-30 10:12:05] OK   /replace(style.css| .sb-tx.sb-nil{color:var(--gray)}|)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 10:12:06] OK   /replace(style.css| .sb-e{color:var(--gray);padding:0;cursor:default}|)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 10:12:06] OK   /replace(style.css|.sb-we{color:var(--gray);cursor:default} |)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 10:12:07] OK   /replace(style.css| .sb-we{content-visibility:visible}|)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 10:12:07] OK   /replace(style.css|grid-template-columns:minmax(0,3fr) minmax(0,1fr)|grid-template-columns:minmax(0,5fr) minmax(0,2fr))
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 10:12:07] DONE /auto(1)
+    -> 11/11 applied
+[2026-11-30 10:27:52] RUN  /auto(1)
+    -> 8 planner command(s)
+[2026-11-30 10:27:52] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_102752.js
+[2026-11-30 10:27:52] OK   /replace(script.js|const card = (k, t) => {|const QUKD = { worlds: 'No worlds match this search.', accounts: 'No accounts match this search.', qastdat: 'Nothing here yet.', articles: 'No activity for this search.' }; const QUKI = '<svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 18L28.06 23.17L33.61 23.53L29.33 27.08L30.7 32.47L26 29.5L21.3 32.47L22.67 27.08L18.39 23.53L23.94 23.17Z"/><circle cx="26" cy="26" r="16"/><path d="M37.5 37.5L54 54"/></svg>'; const qunk = (c, d) => { c.classList.add('sb-e'); const u = mk('div', 'sb-uk'); u.innerHTML = QUKI; u.append(mk('h4', 'sb-uh', 'Unknown'), mk('p', 'sb-up', d)); c.appendChild(u); }; const qfill = (list) => { list.querySelectorAll('.sb-c').forEach((c) => { const k = c.dataset.k; let has = true; if (k === 'worlds') has = !!c.querySelector('.sb-wc'); else if (k === 'articles') { const v = c.querySelector('.sb-av2'); has = !!v && v.textContent !== '0'; if (!has) { const a = c.querySelector('.sb-an'); if (a) a.remove(); } } else has = c.children.length > 0; if (!has) qunk(c, QUKD[k] || 'Nothing here yet.'); }); }; const card = (k, t) => {)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:27:53] OK   /replace(script.js|body.appendChild(list);|qfill(list); body.appendChild(list);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:27:53] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_102753.css
+[2026-11-30 10:27:53] OK   /append(style.css|.sb-e{align-items:center;justify-content:center})
+    -> Appended to style.css
+[2026-11-30 10:27:54] OK   /append(style.css|.sb-uk{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;margin:auto;padding:8px;text-align:center;color:var(--gray)})
+    -> Appended to style.css
+[2026-11-30 10:27:54] OK   /append(style.css|.sb-uk svg{display:block;width:56px;height:56px;opacity:.85})
+    -> Appended to style.css
+[2026-11-30 10:27:55] OK   /append(style.css|.sb-uh{margin:6px 0 0;color:var(--mono);font:600 15px/1.2 var(--font)})
+    -> Appended to style.css
+[2026-11-30 10:27:55] OK   /append(style.css|.sb-up{margin:0;max-width:26ch;font-size:13px;line-height:1.5})
+    -> Appended to style.css
+[2026-11-30 10:27:56] OK   /append(style.css|.sb-split>.sb-uk{grid-column:1/-1})
+    -> Appended to style.css
+[2026-11-30 10:27:56] DONE /auto(1)
+    -> 8/8 applied
+[2026-11-30 10:34:18] RUN  /auto(1)
+    -> 38 planner command(s)
+[2026-11-30 10:34:18] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_103418.js
+[2026-11-30 10:34:18] OK   /replace(script.js|const STORE = 'https://hwffsxhonbymzwomhoyd.supabase.co/storage/', USER = /^[a-z][a-z0-9_-]{4,24}$/, FAV = 'Sources/Icons/Qasthra.svg';|)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:34:19] OK   /delete(script.js|const okImg = (u) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-11-30 10:34:19] OK   /delete(script.js|const card = (k, t) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-11-30 10:34:20] OK   /delete(script.js|const qast = (d) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-11-30 10:34:20] OK   /delete(script.js|const world = (s) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-11-30 10:34:21] OK   /delete(script.js|const people = (a) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-11-30 10:34:21] OK   /delete(script.js|const act = (rows) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-11-30 10:34:22] OK   /delete(script.js|let IO = null; window.QSEO = { open:)
+    -> Deleted 1 line(s) from script.js
+[2026-11-30 10:34:22] OK   /delete(script.js|const body = window.QCARD.seo(o), list = mk('div', 'sb'))
+    -> Deleted 1 line(s) from script.js
+[2026-11-30 10:34:22] OK   /delete(script.js|if (ids.size) { let off = ids.size)
+    -> Deleted 1 line(s) from script.js
+[2026-11-30 10:34:23] OK   /replace(script.js|const nav = () => { const n = mk('nav', 'sc-nav');|const norm = (s) => String(s == null ? '' : s).toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 60); const seen = new Map(); const fresh = (t) => { const n = Date.now(); if (n - (seen.get(t) || 0) < 60000) return false; if (seen.size > 100) seen.clear(); seen.set(t, n); return true; }; const rpc = async (fn, a) => { try { if (!window.db) return null; const r = await window.db.rpc(fn, a); return r.error ? null : r.data; } catch (e) { return null; } }; window.QSEO = { open: (o, term) => { const t = norm(term); window.QCARD.open(o); if (t && fresh(t)) rpc('log_search', { t: t }); const sc = window.QCARD.seo(o).closest('.sc-card'); if (sc) { sc.appendChild(nav()); if (window.QREV) window.QREV.sync(); } } }; const nav = () => { const n = mk('nav', 'sc-nav');)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 10:34:23] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_103423.css
+[2026-11-30 10:34:23] OK   /delete(style.css|.sc-body>.sb{flex:none)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:24] OK   /delete(style.css|.sc-body:has(>.sb){padding)
+    -> Deleted 2 line(s) from style.css
+[2026-11-30 10:34:24] OK   /delete(style.css|.sb-c{display)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:25] OK   /delete(style.css|.sb-tx{margin)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:25] OK   /delete(style.css|.sb-n{color)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:26] OK   /delete(style.css|.sb-i{display)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:26] OK   /delete(style.css|.sb-t{display)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:26] OK   /delete(style.css|.sb-av{flex)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:27] OK   /delete(style.css|.sb-wg{display)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:27] OK   /delete(style.css|.sb-wc{display)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:28] OK   /delete(style.css|.sb-ic{flex)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:28] OK   /delete(style.css|.sb-ti b{overflow)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:29] OK   /delete(style.css|.sb-bd{flex)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:29] OK   /delete(style.css|.sb-co{color)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:30] OK   /delete(style.css|.sb-ds{margin)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:30] OK   /delete(style.css|.sb-sent{flex)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:31] OK   /delete(style.css|.sb-an{display)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:31] OK   /delete(style.css|.sb-sp{margin-top)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:31] OK   /delete(style.css|.sb-split{display)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:32] OK   /delete(style.css|@media (max-width:900px){.sb>)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:32] OK   /delete(style.css|@media (min-width:901px){.sc-body>.sb{)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:33] OK   /delete(style.css|.sb-e{align)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:33] OK   /delete(style.css|.sb-uk{display)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:34] OK   /delete(style.css|.sb-uk svg)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:34] OK   /delete(style.css|.sb-uh{margin)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:35] OK   /delete(style.css|.sb-up{margin)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:35] OK   /delete(style.css|.sb-split>.sb-uk)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 10:34:35] DONE /auto(1)
+    -> 38/38 applied
+[2026-11-30 10:38:23] RUN  /auto(1)
+    -> 5 planner command(s)
+[2026-11-30 10:38:23] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_103823.css
+[2026-11-30 10:38:23] OK   /append(style.css|.qr{position:absolute;left:50%;bottom:calc(100% + 1px);z-index:1;width:140px;height:70px;margin-left:-70px;pointer-events:none;touch-action:none;overflow:hidden})
+    -> Appended to style.css
+[2026-11-30 10:38:24] OK   /append(style.css|.qr-h{fill:color-mix(in srgb,var(--gray) 10%,var(--bg));stroke:var(--line);stroke-width:1;pointer-events:all;cursor:grab})
+    -> Appended to style.css
+[2026-11-30 10:38:25] OK   /append(style.css|.qr-x{font:600 10.5px var(--font);letter-spacing:.01em;fill:var(--gray);text-anchor:middle;pointer-events:none})
+    -> Appended to style.css
+[2026-11-30 10:38:25] OK   /append(style.css|.qr-x.on{fill:var(--mono);font-weight:700})
+    -> Appended to style.css
+[2026-11-30 10:38:26] OK   /append(style.css|html.qrev .sc-nav{display:none})
+    -> Appended to style.css
+[2026-11-30 10:38:26] DONE /auto(1)
+    -> 5/5 applied
