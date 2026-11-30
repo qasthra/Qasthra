@@ -5357,3 +5357,15 @@
     -> Replaced 1 occurrence(s) in style.css
 [2026-11-30 13:59:04] DONE /auto(1)
     -> 2/2 applied
+[2026-11-30 14:08:33] RUN  /auto(1)
+    -> 3 planner command(s)
+[2026-11-30 14:08:34] OK   [auto] /backup(index.html)
+    -> Backup saved: Materials/Backups/HTML/index_20261130_140834.html
+[2026-11-30 14:08:34] OK   /replace(index.html|<script>if(location.hash.indexOf('sign')<0&&location.hash.indexOf('dash')<0)document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"><\/script>')</script>|<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-11-30 14:08:35] OK   /replace(index.html| 'sha256-+WKtNKsf/NrUYveKpkHxvaTlWImYoev6z0meXp/7Ilo='|)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-11-30 14:08:36] OK   /replace(index.html|sha256-YFGi/mz/r2ZamOarnidksX2p7zCMPbq5lNt9pHjpRHI=|sha256-jHc+NSEoHNm9JutCzDnaHfq9oOT4itgn958TlLqWaIs=)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-11-30 14:08:36] DONE /auto(1)
+    -> 3/3 applied
