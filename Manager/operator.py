@@ -24,7 +24,7 @@ MEMORY = os.path.join(MANAGER, "memory.txt")
 PLANNER = os.path.join(MANAGER, "planner.md")
 MATERIALS = os.path.join(ROOT, "Materials")
 FOLDERS = {"backup": "Backups", "chunk": "Chunks", "proto": "Prototypes"}
-TYPES = {".html": "HTML", ".css": "CSS", ".js": "JS"}
+TYPES = {".html": "HTML", ".css": "CSS", ".js": "JS", ".ts": "TS"}
 SKIP_DIRS = {"Materials", "Manager", "Sources", ".git"}
 CHUNK_SIZE = 100
 MUTATING = {"replace", "append", "delete", "proto"}
@@ -100,8 +100,8 @@ def ensure_folders():
 def ftype(name):
     ext = os.path.splitext(name)[1].lower()
     if ext not in TYPES:
-        raise OpError(f"'{os.path.basename(name)}' is not an .html, .css or .js file.",
-                      "Use a file name ending in .html, .css or .js.")
+        raise OpError(f"'{os.path.basename(name)}' is not an .html, .css, .js or .ts file.",
+                      "Use a file name ending in .html, .css, .js or .ts.")
     return TYPES[ext]
 
 

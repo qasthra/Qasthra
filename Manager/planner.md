@@ -1,3 +1,2 @@
-# No top divider on the first card, 16px gap around dividers, smooth layout when the viewport changes
-/replace(style.css|padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--gray) 22%,transparent)}|padding:16px 0;border-bottom:1px solid color-mix(in srgb,var(--gray) 22%,transparent)})
-/replace(style.css|.sc-body>.rs{row-gap:0;border-top:1px solid color-mix(in srgb,var(--gray) 22%,transparent)}\n.sc-body>.rs:empty{border-top:0}|.sc-body>.rs{row-gap:0}\n@property --r1{syntax:"<length>";inherits:true;initial-value:0px}\n@property --r2{syntax:"<length>";inherits:true;initial-value:0px}\n@property --r2h{syntax:"<length>";inherits:true;initial-value:0px}\n.qa{transition:height .3s cubic-bezier(.2,.8,.2,1)}\n.qa-view{transition:--r1 .3s cubic-bezier(.2,.8,.2,1),--r2 .3s cubic-bezier(.2,.8,.2,1)}\n@media (prefers-reduced-motion:reduce){.qa,.qa-view{transition:none}})
+/replace(script.js|i.decoding = 'async'; i.referrerPolicy = 'no-referrer'; i.onerror|i.decoding = 'async'; i.onerror)
+/replace(script.js|i.alt = x.title ?? ''; i.referrerPolicy = 'no-referrer'; i.src = ok(x.u)|i.alt = x.title ?? ''; i.src = ok(x.u))
