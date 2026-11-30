@@ -5702,3 +5702,19 @@
     -> Replaced 1 occurrence(s) in style.css
 [2026-11-30 18:31:31] DONE /auto(1)
     -> 8/8 applied
+[2026-11-30 18:45:24] RUN  /auto(1)
+    -> 4 planner command(s)
+[2026-11-30 18:45:25] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_184525.js
+[2026-11-30 18:45:25] OK   /replace(script.js|b.appendChild(w); const lo = mk('img', 'qb-world-loader');|b.classList.add('rs-now'); b.appendChild(w); const lo = mk('img', 'qb-world-loader rs-lo');)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 18:45:26] OK   /replace(script.js|b.textContent = ''; b.style.animation = 'none';|b.classList.remove('rs-now'); b.textContent = ''; b.style.animation = 'none';)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 18:45:27] OK   /replace(script.js|window.QSEO = { open: (o, term) => { const t = norm(term); window.QCARD.open(o);|window.QSEO = { open: (o, term) => { const t = norm(term), now = Date.now(); if (window.QSEO._k === t && now - window.QSEO._at < 900 && o.querySelector('.sc-body .rs')) return; window.QSEO._k = t; window.QSEO._at = now; window.QCARD.open(o);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 18:45:27] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_184527.css
+[2026-11-30 18:45:27] OK   /replace(style.css|@keyframes rsIn{from{opacity:0;transform:translateY(10px)}}|@keyframes rsIn{from{opacity:0;transform:translateY(10px)}}\n.qb-world-loader.rs-lo{opacity:0;animation:rsLo .15s ease .18s forwards}\n@keyframes rsLo{to{opacity:1}}\n.sc-body.rs-now{opacity:1;animation:none})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 18:45:27] DONE /auto(1)
+    -> 4/4 applied

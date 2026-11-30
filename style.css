@@ -767,5 +767,8 @@ html.qrev .sc-nav{display:none}
 .rs-sl.rs-sm{width:55%}
 @keyframes rsPulse{50%{opacity:.45}}
 @keyframes rsIn{from{opacity:0;transform:translateY(10px)}}
+.qb-world-loader.rs-lo{opacity:0;animation:rsLo .15s ease .18s forwards}
+@keyframes rsLo{to{opacity:1}}
+.sc-body.rs-now{opacity:1;animation:none}
 .rs-in{animation:rsIn .28s ease both}
 @media (prefers-reduced-motion:reduce){.rs-s .rs-fav,.rs-sl,.rs-in{animation:none}}
