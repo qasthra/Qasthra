@@ -1,4 +1,3 @@
-# index.html: load three.js with a plain script tag, fix CSP hashes
-/replace(index.html|<script>if(location.hash.indexOf('sign')<0&&location.hash.indexOf('dash')<0)document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"><\/script>')</script>|<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>)
-/replace(index.html| 'sha256-+WKtNKsf/NrUYveKpkHxvaTlWImYoev6z0meXp/7Ilo='|)
-/replace(index.html|sha256-YFGi/mz/r2ZamOarnidksX2p7zCMPbq5lNt9pHjpRHI=|sha256-jHc+NSEoHNm9JutCzDnaHfq9oOT4itgn958TlLqWaIs=)
+# Guest popup (! + new text, no title) + About box
+/replace(script.js|<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h2 class="gp-nm">Profiles are for members</h2><p class="gp-tx">Create an account to view and search other users.</p>|<path d="M12 7v6.5"/><path d="M12 17h.01"/></svg></div><p class="gp-tx">User search is only for logged-in or signed-in members.</p>)
+/replace(style.css|.qs-acc .qs-tx b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:600 15px/1.3 var(--font)}|.qs-acc .qs-tx b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:600 15px/1.3 var(--font)} .qs-acc .qs-tx b[data-show="bio"]{margin-top:6px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;overflow:visible;text-overflow:clip;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;font-weight:500;line-height:1.45})
