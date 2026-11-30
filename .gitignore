@@ -30,5 +30,5 @@ Materials/*
 !core-unit.zip
 !manifest.webmanifest
 !pwa.js
-!sw.jsSecurity.md
-Security.md
+!sw.js
+!crypt.js
