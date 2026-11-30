@@ -5474,3 +5474,169 @@
     -> Appended to style.css
 [2026-11-30 16:57:49] DONE /auto(1)
     -> 9/9 applied
+[2026-11-30 17:23:47] RUN  /auto(1)
+    -> 22 planner command(s)
+[2026-11-30 17:23:48] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_172348.js
+[2026-11-30 17:23:48] OK   /replace(script.js|'wl-b'|'rs-b')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:48] OK   /replace(script.js|'wl-cp'|'rs-cp')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:49] OK   /replace(script.js|'wl-c'|'rs-c')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:49] OK   /replace(script.js|'wl-d'|'rs-d')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:50] OK   /replace(script.js|'wl-e'|'rs-e')
+    -> Replaced 2 occurrence(s) in script.js
+[2026-11-30 17:23:50] OK   /replace(script.js|'wl-fav'|'rs-fav')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:51] OK   /replace(script.js|'wl-fi'|'rs-fi')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:51] OK   /replace(script.js|'wl-fm'|'rs-fm')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:51] OK   /replace(script.js|'wl-f'|'rs-f')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:52] OK   /replace(script.js|'wl-h'|'rs-h')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:52] OK   /replace(script.js|'wl-id'|'rs-id')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:53] OK   /replace(script.js|'wl-im'|'rs-im')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:53] OK   /replace(script.js|'wl-k'|'rs-k')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:54] OK   /replace(script.js|'wl-ld'|'rs-ld')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:54] OK   /replace(script.js|'wl-n'|'rs-n')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:55] OK   /replace(script.js|'wl-th'|'rs-th')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:55] OK   /replace(script.js|.wl-c'|.rs-c')
+    -> Replaced 2 occurrence(s) in script.js
+[2026-11-30 17:23:56] OK   /replace(script.js|.wl-e'|.rs-e')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:56] OK   /replace(script.js|mk('div', 'wl')|mk('div', 'rs'))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:23:56] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_172356.css
+[2026-11-30 17:23:57] OK   /replace(style.css|.wl-|.rs-)
+    -> Replaced 23 occurrence(s) in style.css
+[2026-11-30 17:23:57] OK   /replace(style.css|>.wl{|>.rs{)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 17:23:57] OK   /replace(style.css|.wl [hidden]|.rs [hidden])
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 17:23:57] DONE /auto(1)
+    -> 22/22 applied
+[2026-11-30 17:35:55] RUN  /auto(1)
+    -> 5 planner command(s)
+[2026-11-30 17:35:55] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_173555.js
+[2026-11-30 17:35:55] OK   /replace(script.js|const rest = first ? items.slice(1) : items;|const rest = items.filter((x) => x.t !== 'image');)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:35:56] OK   /replace(script.js|let e; if (x.t === 'image') { e = mk('img', 'rs-fi'); e.alt = ''; e.loading = 'lazy'; e.referrerPolicy = 'no-referrer'; } else { e = mk(x.t, 'rs-fm'); e.controls = true; e.preload = 'none'; }|const e = mk(x.t, 'rs-fm'); e.controls = true; e.preload = 'none';)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:35:56] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_173556.css
+[2026-11-30 17:35:57] OK   /replace(style.css|.rs-fi{height:auto;max-height:200px;object-fit:cover}|)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 17:35:57] OK   /replace(style.css|.rs-fi,.rs-fm{|.rs-fm{)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 17:35:58] OK   /replace(style.css|.sc-body>.rs{margin:0 auto;width:100%;max-width:640px;display:flex;flex-direction:column;gap:12px}|.sc-body>.rs{margin:0 auto;width:100%;max-width:640px;display:flex;flex-direction:column;gap:12px}@media (min-width:1024px){.sc-body>.rs{max-width:1040px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.sc-body>.rs>.rs-e,.sc-body>.rs>.rs-ld{grid-column:1/-1}})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 17:35:58] DONE /auto(1)
+    -> 5/5 applied
+[2026-11-30 17:43:30] RUN  /auto(1)
+    -> 14 planner command(s)
+[2026-11-30 17:43:30] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_174330.js
+[2026-11-30 17:43:30] OK   /replace(script.js|const copy = async (t, b) => {|const pre = async (s) => { if (s.locked || cache.has(s.coord)) return; const j = await call({ op: 'media', coord: s.coord }); cache.set(s.coord, j && Array.isArray(j.r) ? j.r : []); }; const copy = async (t, b) => {)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:43:31] OK   /replace(script.js|if (!rest.length) { fl.hidden = true; return; } rest.forEach|rest.forEach)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:43:31] OK   /replace(script.js|fl.appendChild(e); }); fl.hidden = false; };|fl.appendChild(e); }); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:43:31] OK   /replace(script.js|th.hidden = true; fl.hidden = true; if (!d.textContent)|th.hidden = true; if (!d.textContent))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:43:32] OK   /replace(script.js|if (!s.locked) lazy(c, s.coord, th, fl);|if (!s.locked) { const m = cache.get(s.coord); if (m) files(fl, th, m); else lazy(c, s.coord, th, fl); })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:43:32] OK   /replace(script.js|const grow = (o, w, t, my, have) => {|const grow = (o, w, t, my, have, first) => {)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:43:33] OK   /replace(script.js|let page = 0, busy = false, armed = have.size < 8, cool = 0, io = null;|let page = 0, busy = false, cool = 0, ended = false, primed = false, tick = false; const ready = [];)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:43:33] OK   /replace(script.js|const watch = () => { if (!io) return; io.disconnect(); const cs = w.querySelectorAll('.rs-c'); if (cs.length) io.observe(cs[Math.max(0, cs.length - 5)]); };|const cols = () => { const g = getComputedStyle(w).gridTemplateColumns; return g && g !== 'none' ? g.split(' ').length : 1; }; const ahead = () => { const edge = bd.scrollTop + bd.clientHeight; let n = ready.length; w.querySelectorAll('.rs-c').forEach((e) => { if (e.offsetTop >= edge) n++; }); return n; }; const flush = (all) => { if (!alive()) return; if (!primed && !all && ready.length < 15) return; primed = true; const c = cols(), dom = w.querySelectorAll('.rs-c').length, n = all ? ready.length : Math.max(0, Math.floor((dom + ready.length) / c) * c - dom); ready.splice(0, n).forEach((s) => w.insertBefore(card(o, s), ld.parentNode === w ? ld : null)); }; const pump = () => { if (!alive()) return; if (ended || page >= 200) { flush(true); ld.remove(); return; } if (!primed || ahead() < 15) more(); else ld.remove(); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:43:34] OK   /replace(script.js|if (wait > 0) { setTimeout(more, wait); return; }|if (wait > 0) { setTimeout(pump, wait); return; })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:43:34] OK   /replace(script.js|const j = await call({ op: 'gen', q: t, page: page }); busy = false; ld.remove(); if (!alive()) return; cool = Date.now() + 1500; const r = j && Array.isArray(j.r) ? j.r : null; if (!r) { cool = Date.now() + 6000; if (!w.querySelector('.rs-c') && !w.querySelector('.rs-e')) w.appendChild(mk('p', 'rs-e', 'No Worlds found.')); return; } page++; r.forEach((s) => { if (have.has(s.coord)) return; have.add(s.coord); w.appendChild(card(o, s)); }); watch(); };|const j = await call({ op: 'gen', q: t, page: page }); if (!alive()) { busy = false; return; } cool = Date.now() + 1500; const r = j && Array.isArray(j.r) ? j.r : null; if (!r) { busy = false; ld.remove(); cool = Date.now() + 6000; flush(true); if (!w.querySelector('.rs-c') && !w.querySelector('.rs-e')) w.appendChild(mk('p', 'rs-e', 'No Worlds found.')); return; } page++; const add = r.filter((s) => !have.has(s.coord)); add.forEach((s) => have.add(s.coord)); if (!r.length) ended = true; await Promise.all(add.map(pre)); busy = false; if (!alive()) return; ready.push(...add); flush(ended); pump(); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:43:35] OK   /replace(script.js|if ('IntersectionObserver' in window) { io = new IntersectionObserver((en) => { if (armed && en.some((x) => x.isIntersecting)) more(); }, { root: bd, rootMargin: '300px' }); watch(); } bd.addEventListener('scroll', () => { armed = true; }, { passive: true, once: true }); if (armed) more(); };|bd.addEventListener('scroll', () => { if (tick) return; tick = true; requestAnimationFrame(() => { tick = false; pump(); }); }, { passive: true }); w.appendChild(ld); Promise.all(first.map(pre)).then(() => { if (!alive()) return; ready.push(...first); pump(); }); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:43:35] OK   /replace(script.js|r.forEach((s) => { have.add(s.coord); w.appendChild(card(o, s)); }); grow(o, w, t, my, have);|r.forEach((s) => have.add(s.coord)); grow(o, w, t, my, have, r);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:43:35] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_174335.css
+[2026-11-30 17:43:35] OK   /replace(style.css|.rs-f{display:flex;flex-direction:column;gap:8px;max-height:220px;|.rs-f{display:flex;flex-direction:column;gap:8px;min-height:40px;max-height:220px;)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 17:43:36] OK   /replace(style.css|@media (min-width:1024px){.sc-body>.rs{max-width:1040px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.sc-body>.rs>.rs-e,.sc-body>.rs>.rs-ld{grid-column:1/-1}}|@media (min-width:700px){.sc-body>.rs{max-width:900px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.sc-body>.rs>.rs-e,.sc-body>.rs>.rs-ld{grid-column:1/-1}}@media (min-width:1100px){.sc-body>.rs{max-width:1320px;grid-template-columns:repeat(3,minmax(0,1fr))}})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 17:43:36] DONE /auto(1)
+    -> 14/14 applied
+[2026-11-30 17:56:46] RUN  /auto(1)
+    -> 4 planner command(s)
+[2026-11-30 17:56:47] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_175646.js
+[2026-11-30 17:56:47] OK   /replace(script.js|w.appendChild(mk('p', 'rs-e', 'Searching...')); const j = await call({ op: 'find', q: t, n: 8 });|const lo = mk('img', 'qb-world-loader'); lo.alt = 'Loading'; lo.src = window.QGIF ? window.QGIF.url('Sources/Videos/Qasthra.gif') : 'Sources/Videos/Qasthra.gif'; b.appendChild(lo); const j = await call({ op: 'find', q: t, n: 8 }); lo.remove();)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:56:48] OK   /replace(script.js|const ld = mk('img', 'rs-ld'); ld.alt = 'Loading'; ld.src = window.QGIF ? window.QGIF.url('Sources/Videos/Qasthra.gif') : 'Sources/Videos/Qasthra.gif';|const ld = mk('div', 'rs-sk'); ld.setAttribute('aria-hidden', 'true'); for (let q = 0; q < 2; q++) { const sk = mk('article', 'rs-c rs-s'); sk.innerHTML = '<div class="rs-h"><span class="rs-fav"></span><div class="rs-id"><span class="rs-sl"></span><span class="rs-sl rs-sm"></span></div></div><div class="rs-b"><span class="rs-sl"></span><span class="rs-sl rs-sm"></span></div>'; ld.appendChild(sk); })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:56:48] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_175648.css
+[2026-11-30 17:56:49] OK   /replace(style.css|.sc-body>.rs>.rs-e,.sc-body>.rs>.rs-ld{grid-column:1/-1}|.sc-body>.rs>.rs-e{grid-column:1/-1})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 17:56:49] OK   /replace(style.css|.rs-ld{display:block;width:40px;height:40px;margin:16px auto;object-fit:contain}|.rs-sk{display:contents}\n.rs-s{pointer-events:none}\n.rs-s .rs-fav,.rs-sl{background:color-mix(in srgb,var(--mono) 9%,transparent);animation:rsPulse 1.2s ease-in-out infinite}\n.rs-sl{display:block;height:12px;border-radius:6px;margin:8px 0}\n.rs-sl.rs-sm{width:55%}\n@keyframes rsPulse{50%{opacity:.45}}\n@media (prefers-reduced-motion:reduce){.rs-s .rs-fav,.rs-sl{animation:none}})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 17:56:49] DONE /auto(1)
+    -> 4/4 applied
+[2026-11-30 17:59:09] RUN  /auto(1)
+    -> 7 planner command(s)
+[2026-11-30 17:59:10] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_175910.js
+[2026-11-30 17:59:10] OK   /replace(script.js|const grow = (o, w, t, my, have, first) => {|const grow = (o, w, t, my, have, first, lo) => {)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:59:11] OK   /replace(script.js|primed = true; const c = cols()|primed = true; if (lo) lo.remove(); const c = cols())
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:59:11] OK   /replace(script.js|busy = true; w.appendChild(ld); const j = await call({ op: 'gen'|busy = true; if (primed) w.appendChild(ld); const j = await call({ op: 'gen')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:59:11] OK   /replace(script.js|w.appendChild(ld); Promise.all(first.map(pre))|Promise.all(first.map(pre)))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:59:12] OK   /replace(script.js|n: 8 }); lo.remove();|n: 8 });)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:59:12] OK   /replace(script.js|grow(o, w, t, my, have, r);|grow(o, w, t, my, have, r, lo);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:59:13] OK   /replace(script.js|for (let q = 0; q < 2; q++) { const sk = mk('article', 'rs-c rs-s'); sk.innerHTML = '<div class="rs-h"><span class="rs-fav"></span><div class="rs-id"><span class="rs-sl"></span><span class="rs-sl rs-sm"></span></div></div><div class="rs-b"><span class="rs-sl"></span><span class="rs-sl rs-sm"></span></div>'; ld.appendChild(sk); }|const sk = mk('article', 'rs-c rs-s'); sk.innerHTML = '<div class="rs-h"><span class="rs-fav"></span><div class="rs-id"><span class="rs-sl"></span><span class="rs-sl rs-sm"></span></div></div><div class="rs-b"><span class="rs-sl"></span><span class="rs-sl rs-sm"></span></div>'; ld.appendChild(sk);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 17:59:13] DONE /auto(1)
+    -> 7/7 applied
+[2026-11-30 18:18:20] RUN  /auto(1)
+    -> 8 planner command(s)
+[2026-11-30 18:18:21] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_181821.js
+[2026-11-30 18:18:21] OK   /replace(script.js|const flush = (all) => { if (!alive()) return; if (!primed && !all && ready.length < 15) return; primed = true; if (lo) lo.remove(); const c = cols(), dom = w.querySelectorAll('.rs-c').length, n = all ? ready.length : Math.max(0, Math.floor((dom + ready.length) / c) * c - dom); ready.splice(0, n).forEach((s) => w.insertBefore(card(o, s), ld.parentNode === w ? ld : null)); };|const STEP = 120; let drip = 0; const place = () => { drip = 0; if (!alive()) return; const s = ready.shift(); if (!s) return; primed = true; if (lo) lo.remove(); const c = card(o, s); c.classList.add('rs-in'); w.insertBefore(c, ld.parentNode === w ? ld : null); if (ready.length) drip = setTimeout(place, STEP); else pump(); }; const flush = () => { if (!alive() || drip) return; if (ready.length) place(); else if (ended && lo) lo.remove(); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 18:18:22] OK   /replace(script.js|const cols = () => { const g = getComputedStyle(w).gridTemplateColumns; return g && g !== 'none' ? g.split(' ').length : 1; };|)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 18:18:22] OK   /replace(script.js|if (!r) { busy = false; ld.remove(); cool|if (!r) { busy = false; ld.remove(); if (lo) lo.remove(); cool)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 18:18:22] OK   /replace(script.js|await Promise.all(add.map(pre)); busy = false;|add.forEach(pre); busy = false;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 18:18:23] OK   /replace(script.js|Promise.all(first.map(pre)).then(() => { if (!alive()) return; ready.push(...first); pump(); });|first.forEach(pre); ready.push(...first); pump();)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 18:18:23] OK   /replace(script.js|bd.addEventListener('scroll', () => { if (tick) return; tick = true;|let ly = bd.scrollTop, lt = performance.now(), frz = 0; bd.addEventListener('scroll', () => { const nt = performance.now(), y = bd.scrollTop, v = Math.abs(y - ly) / Math.max(1, nt - lt); ly = y; lt = nt; if (v > 2.2 && !frz && (busy || ready.length || drip)) { bd.style.overflowY = 'hidden'; frz = setTimeout(() => { bd.style.overflowY = ''; frz = 0; }, 160); } if (tick) return; tick = true;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 18:18:24] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_181823.css
+[2026-11-30 18:18:24] OK   /replace(style.css|@keyframes rsPulse{50%{opacity:.45}}|@keyframes rsPulse{50%{opacity:.45}}\n@keyframes rsIn{from{opacity:0;transform:translateY(10px)}}\n.rs-in{animation:rsIn .28s ease both})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 18:18:24] OK   /replace(style.css|.rs-s .rs-fav,.rs-sl{animation:none}}|.rs-s .rs-fav,.rs-sl,.rs-in{animation:none}})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 18:18:24] DONE /auto(1)
+    -> 8/8 applied
