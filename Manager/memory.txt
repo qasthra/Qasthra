@@ -5176,3 +5176,79 @@
     -> Appended to style.css
 [2026-11-30 10:38:26] DONE /auto(1)
     -> 5/5 applied
+[2026-11-30 11:07:40] RUN  /auto(1)
+    -> 22 planner command(s)
+[2026-11-30 11:07:40] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_110740.js
+[2026-11-30 11:07:41] OK   /replace(script.js|const X = '<svg class="ic-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M4 4l6 6M15 4h5v5M20 4l-6 6M20 15v5h-5M20 20l-6-6M9 20H4v-5M4 20l6-6"/></svg>', S = '<svg class="ic-s" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h6V4M10 10L3 3M20 10h-6V4M14 10l7-7M20 14h-6v6M14 14l7 7M4 14h6v6M10 14l-7 7"/></svg>'; |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:07:41] OK   /replace(script.js|const fm = () => { try { return localStorage.getItem('qb:full') === '1'; } catch (e) { return false; } }; const rs = (s) => { const f = fm(); s.classList.toggle('full', f); const b = s.querySelector('.sc-ex'); if (b) { b.setAttribute('aria-label', f ? 'Shrink' : 'Expand'); b.setAttribute('aria-pressed', String(f)); } }; let was = 0; |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:07:42] OK   /replace(script.js|if (s) { was = 1; return s; }|if (s) return s;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:07:42] OK   /replace(script.js|<div class="wk-c"><svg class="wk-cv" viewBox="0 0 88 44" preserveAspectRatio="none" aria-hidden="true"><path class="wk-cf" d="M0 0H88A44 44 0 0 1 0 0Z"/><path class="wk-cs" d="M88 0A44 44 0 0 1 0 0"/></svg><button class="wk-dots sc-ex" type="button" aria-label="Expand" aria-pressed="false">' + X + S + '</button></div>|)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:07:42] OK   /replace(script.js|o.appendChild(s); rs(s); const c0 = s.querySelector('.sc-card'); if (was && c0) { c0.style.transition = 'none'; c0.classList.add('on'); void c0.offsetWidth; c0.style.transition = ''; } else requestAnimationFrame(() => requestAnimationFrame(() => { const c = s.querySelector('.sc-card'); if (c) c.classList.add('on'); })); was = 1; rs(s); |o.appendChild(s); )
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:07:43] OK   /replace(script.js|const body = (o, fresh) => { const had = !!o.querySelector(':scope > .sc')|const body = (o) => { const s = card(o); const nv0 = s.querySelector('.sc-nav'); if (nv0) { nv0.remove(); if (window.QREV) window.QREV.sync(); } const b = s.querySelector('.sc-body'))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:07:43] OK   /replace(script.js| was; const s = card(o); if (fresh) rs(s); const nv0 = s.querySelector('.sc-nav'); if (nv0) { nv0.remove(); if (window.QREV) window.QREV.sync(); } const b = s.querySelector('.sc-body');| s;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:07:44] OK   /replace(script.js| b.style.animationDelay = fresh && !had ? '' : '0s';|)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:07:44] OK   /replace(script.js|body(o, true)|body(o))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:07:45] OK   /replace(script.js|body(o, false)|body(o))
+    -> Replaced 3 occurrence(s) in script.js
+[2026-11-30 11:07:45] OK   /replace(script.js|, reset: () => { was = 0; } };| };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:07:46] OK   /replace(script.js|document.addEventListener('click', (e) => { const b = e.target.closest ? e.target.closest('.sc-ex') : null; if (!b) return; const s = b.closest('.sc'), on = s.classList.toggle('full'); s.classList.add('qmv'); clearTimeout(s._qm); s._qm = setTimeout(() => { s.classList.remove('qmv'); }, 460); try { localStorage.setItem('qb:full', on ? '1' : '0'); } catch (e) {} b.setAttribute('aria-label', on ? 'Shrink' : 'Expand'); b.setAttribute('aria-pressed', String(on)); }); |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:07:46] OK   /replace(script.js|if (s.classList.contains('full')) { s.querySelector('.sc-ex').click(); return; } |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:07:47] OK   /replace(script.js|if (window.QCARD) window.QCARD.reset(); |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:07:47] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261130_110747.css
+[2026-11-30 11:07:47] OK   /replace(style.css|width:min(420px,calc(100% - 48px));height:min(300px,70%);border:1px solid var(--line);border-radius:16px;background:var(--sc);box-shadow:0 24px 60px rgba(0,0,0,.3);transition:width .5s cubic-bezier(.2,.8,.2,1),height .5s cubic-bezier(.2,.8,.2,1),border-radius .5s cubic-bezier(.2,.8,.2,1)}|width:100%;height:100%;background:var(--sc)})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 11:07:48] OK   /replace(style.css|padding:44px 16px 16px;opacity:0;animation:scIn .3s ease .45s forwards;|padding:16px;opacity:0;animation:scIn .3s ease forwards;)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-11-30 11:07:48] OK   /delete(style.css|.sc-card.on{)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 11:07:48] OK   /delete(style.css|.sc.full .sc-card{)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 11:07:49] OK   /delete(style.css|.sc-ex)
+    -> Deleted 5 line(s) from style.css
+[2026-11-30 11:07:49] OK   /delete(style.css|.sc-card .wk-cf{)
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 11:07:50] OK   /delete(style.css|.wk-cs{stroke:var(--gray))
+    -> Deleted 1 line(s) from style.css
+[2026-11-30 11:07:50] OK   /delete(style.css|.wk-c{)
+    -> Deleted 2 line(s) from style.css
+[2026-11-30 11:07:50] DONE /auto(1)
+    -> 22/22 applied
+[2026-11-30 11:25:32] RUN  /auto(1)
+    -> 9 planner command(s)
+[2026-11-30 11:25:33] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261130_112532.js
+[2026-11-30 11:25:33] OK   /replace(script.js|i.type = 'file'; i.multiple = true; i.accept = '.json,.txt,application/json,text/plain';|i.type = 'file'; i.accept = '.json,application/json';)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:25:33] OK   /replace(script.js|i.remove(); if (fs.length) run(card, fs);|i.remove(); if (fs.length) run(card, fs[0]);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:25:34] OK   /replace(script.js|const readAccess = async (f) => { if (f.size > 128) return { err: 'access.txt is too large.' }; let t = ''; try { t = (await f.text()).trim(); } catch (e) { return { err: 'Could not read access.txt.' }; } if (t === '-') return { v: t }; if (!/^[\x21-\x7e]{4,64}$/.test(t)) return { err: 'access.txt is not valid.' }; return { v: t }; }; |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:25:34] OK   /replace(script.js|const run = async (card, files) => {|const run = async (card, file) => {)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:25:35] OK   /replace(script.js| const file = files.find((f) => /\.json$/i.test(f.name)), code = files.find((f) => f.name.toLowerCase() === 'access.txt'), bad = files.length > 2| const bad = !/\.json$/i.test(file.name))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:25:35] OK   /replace(script.js| files.some((f) => f !== file && f !== code);| file.size === 0;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:25:35] OK   /replace(script.js|send(file, code, box)|send(file, box))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:25:36] OK   /replace(script.js|const send = async (file, code, box) =>|const send = async (file, box) =>)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:25:36] OK   /replace(script.js| if (code) { const c = await readAccess(code); if (c.err) return { ok: false, desc: c.err }; if (c.v === '-') body.remove_code = true; else body.code = c.v; } | )
+    -> Replaced 1 occurrence(s) in script.js
+[2026-11-30 11:25:36] DONE /auto(1)
+    -> 9/9 applied
