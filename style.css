@@ -763,9 +763,12 @@ html[data-screen="dashboard"] .qa{height:calc(var(--app-h, 100dvh) - env(safe-ar
 .wc-x.on{opacity:1}
 .wc-load{display:block;width:min(40vw,160px);height:auto;max-height:45%;object-fit:contain;border-radius:12px}
 .wc-r{display:flex;flex-direction:column;align-items:center}
-.wc-ic{display:block;width:64px;height:64px;margin:0 auto 4px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
-.wc-r.no .wc-ic{stroke:#e5484d}
+.wc-ic{display:block;width:64px;height:64px;margin:0 auto 4px;fill:none;stroke:var(--mono);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
 .wc-ic>*{stroke-dasharray:1 2;stroke-dashoffset:1;animation:wcDraw .55s cubic-bezier(.2,.8,.2,1) forwards}
 .wc-ic .d2{animation-delay:.35s}
 .wc-ic .d3{animation-delay:.6s}
 @keyframes wcDraw{to{stroke-dashoffset:0}}
+.qw{display:flex;flex-direction:column;flex:1;min-height:0;width:100%;margin:0}
+.qw-f{flex:1;min-height:0;width:100%;border:0;border-radius:0;background:var(--bg)}
+.sc-body:has(>.qw){padding:0;overflow:hidden}
+.sc-body>.qw{margin:0}

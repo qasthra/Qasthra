@@ -1,5 +1,5 @@
 // Qasthra service worker: network-first so updates always arrive, cache only as an offline fallback.
-const CACHE = 'qasthra-offline-v9';
+const CACHE = 'qasthra-offline-v14';
 const SHELL = ['./', 'index.html', 'style.css', 'crypt.js', 'script.js', 'pwa.js', 'manifest.webmanifest',
                'Sources/Icons/Qasthra.svg', 'Sources/Icons/Qast.svg', 'Sources/Images/Qasthra-192.png'];
 

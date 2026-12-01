@@ -6601,3 +6601,151 @@
     -> Replaced 1 occurrence(s) in script.js
 [2026-12-01 19:08:02] DONE /auto(1)
     -> 2/2 applied
+[2026-12-01 19:58:50] RUN  /auto(1)
+    -> 10 planner command(s)
+[2026-12-01 19:58:50] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_195850.js
+[2026-12-01 19:58:50] OK   /delete(script.js|if (v === undefined || v === null) return null;)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 19:58:51] OK   /delete(script.js|Access must be null or a password)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 19:58:51] OK   /replace(script.js|  const access = (v) => {\n    return v;\n  };\n|)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 19:58:52] OK   /replace(script.js|'labels', 'access', 'privacy'|'labels', 'privacy')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 19:58:52] OK   /replace(script.js|access: access(d.access), |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 19:58:52] OK   /replace(script.js|if (window.QCARD) { window.QCARD.err(ov); return; }|if (e.k === 'coord' && window.QWORLD) { window.QWORLD.find(ov, k0, live).then((hit) => { if (!hit && live() && window.QCARD) window.QCARD.err(ov); }); return; } if (window.QCARD) { window.QCARD.err(ov); return; })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 19:58:53] OK   /append(script.js|;(() => { const SAFE = /^https:\/\/[a-z0-9][a-z0-9-]{0,38}\.github\.io(\/[A-Za-z0-9._~\/%?=&#+-]*)?$/; const look = async (t) => { try { const r = await window.db.rpc('get_world', { c: t }); return r.error ? null : r.data; } catch (e) { return null; } }; window.QWORLD = { find: async (o, t, live) => { if (!window.db || !window.QCARD) return false; const d = await look(t); if (!d || !live() || typeof d.github !== 'string' || !SAFE.test(d.github)) return false; const b = window.QCARD.seo(o); const w = document.createElement('div'); w.className = 'qw'; const h = document.createElement('div'); h.className = 'qw-t'; h.textContent = String(d.title || ''); const f = document.createElement('iframe'); f.className = 'qw-f'; f.title = String(d.title || 'World'); f.setAttribute('sandbox', 'allow-scripts'); f.referrerPolicy = 'no-referrer'; f.src = d.github; w.appendChild(h); w.appendChild(f); b.appendChild(w); return true; } }; })();)
+    -> Appended to script.js
+[2026-12-01 19:58:53] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261201_195853.css
+[2026-12-01 19:58:53] OK   /append(style.css|.qw{display:flex;flex-direction:column;flex:1;min-height:0;gap:10px}\n.qw-t{font:700 15px/1.3 var(--font);color:var(--mono)}\n.qw-f{flex:1;min-height:320px;width:100%;border:1px solid var(--line);border-radius:12px;background:var(--bg)})
+    -> Appended to style.css
+[2026-12-01 19:58:54] OK   [auto] /backup(index.html)
+    -> Backup saved: Materials/Backups/HTML/index_20261201_195854.html
+[2026-12-01 19:58:54] OK   /replace(index.html|frame-src https://challenges.cloudflare.com;|frame-src https://challenges.cloudflare.com https://*.github.io;)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-01 19:58:54] OK   [auto] /backup(sw.js)
+    -> Backup saved: Materials/Backups/JS/sw_20261201_195854.js
+[2026-12-01 19:58:54] OK   /replace(sw.js|qasthra-offline-v9|qasthra-offline-v10)
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-12-01 19:58:54] DONE /auto(1)
+    -> 10/10 applied
+[2026-12-01 20:09:46] RUN  /auto(1)
+    -> 3 planner command(s)
+[2026-12-01 20:09:46] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_200946.js
+[2026-12-01 20:09:47] OK   /delete(script.js|const SAFE = /^https)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 20:09:48] OK   /append(script.js|;(() => { const SAFE = /^https:\/\/[a-z0-9][a-z0-9-]{0,38}\.github\.io(\/[A-Za-z0-9._~\/%?=&#+-]*)?$/; const look = async (t) => { try { if (!window.db) return { why: 'The database is not ready.' }; const r = await window.db.rpc('get_world', { c: t }); return r.error ? { why: 'Lookup failed: ' + String(r.error.message || r.error.code || 'unknown error').slice(0, 120) } : { d: r.data }; } catch (e) { return { why: 'Lookup failed: ' + String((e && e.message) || e).slice(0, 120) }; } }; window.QWORLD = { find: async (o, t, live) => { if (!window.QCARD) return false; const x = await look(t); if (!live()) return true; if (x.why) { window.QCARD.show(o, x.why); return true; } const d = x.d; if (!d) return false; if (typeof d.github !== 'string' || !SAFE.test(d.github)) { window.QCARD.show(o, 'This World has a link that is not allowed.'); return true; } const b = window.QCARD.seo(o); const w = document.createElement('div'); w.className = 'qw'; const h = document.createElement('div'); h.className = 'qw-t'; h.textContent = String(d.title || ''); const f = document.createElement('iframe'); f.className = 'qw-f'; f.title = String(d.title || 'World'); f.setAttribute('sandbox', 'allow-scripts'); f.referrerPolicy = 'no-referrer'; f.src = d.github; const n = document.createElement('a'); n.className = 'qw-n'; n.href = d.github; n.target = '_blank'; n.rel = 'noopener noreferrer'; n.textContent = 'Blank? Open this World in a new tab'; w.appendChild(h); w.appendChild(f); w.appendChild(n); b.appendChild(w); return true; } }; })();)
+    -> Appended to script.js
+[2026-12-01 20:09:48] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261201_200948.css
+[2026-12-01 20:09:49] OK   /append(style.css|.qw-n{align-self:center;color:var(--gray);font:600 12.5px/1.4 var(--font);text-decoration:none}.qw-n:hover{color:var(--mono)})
+    -> Appended to style.css
+[2026-12-01 20:09:49] DONE /auto(1)
+    -> 3/3 applied
+[2026-12-01 20:13:56] RUN  /auto(1)
+    -> 13 planner command(s)
+[2026-12-01 20:13:56] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_201356.js
+[2026-12-01 20:13:56] OK   /replace(script.js|const title = (w) => (isQ(w) ? 'Qasthra' : QZ);|const title = (w) => (isQ(w) ? 'Qasthra' : (ent(w).wt || ent(w).q || QZ));)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 20:13:57] OK   /replace(script.js|d.firstChild.textContent = prof ? e.q : 'unknown';|d.firstChild.textContent = prof ? e.q : (e.wt || 'unknown');)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 20:13:57] OK   /replace(script.js|window.QFIND = { go: go };|window.QFIND = { go: go }; window.QWT = () => { const w = cur(), h = $('#qbHost'); if (!w || !h) return; const t = $('.qb-w[aria-selected="true"] span', h); if (t) t.textContent = title(w); dispDraw(); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 20:13:58] OK   /replace(script.js|e.c[a[0]] = n; e.q = ctext(e.c);|e.c[a[0]] = n; e.q = ctext(e.c); delete e.wt;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 20:13:58] OK   /replace(script.js|window.QWORLD.find(ov, k0, live)|window.QWORLD.find(ov, k0, live, e))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 20:13:59] OK   /delete(script.js|const SAFE = /^https)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 20:13:59] OK   /append(script.js|;(() => { const SAFE = /^https:\/\/[a-z0-9][a-z0-9-]{0,38}\.github\.io(\/[A-Za-z0-9._~\/%?=&#+-]*)?$/; const look = async (t) => { try { if (!window.db) return { why: 'The database is not ready.' }; const r = await window.db.rpc('get_world', { c: t }); return r.error ? { why: 'Lookup failed: ' + String(r.error.message || r.error.code || 'unknown error').slice(0, 120) } : { d: r.data }; } catch (e) { return { why: 'Lookup failed: ' + String((e && e.message) || e).slice(0, 120) }; } }; window.QWORLD = { find: async (o, t, live, en) => { if (!window.QCARD) return false; const x = await look(t); if (!live()) return true; if (x.why) { window.QCARD.show(o, x.why); return true; } const d = x.d; if (!d) return false; if (typeof d.github !== 'string' || !SAFE.test(d.github)) { window.QCARD.show(o, 'This World has a link that is not allowed.'); return true; } if (en) { en.wt = String(d.title || '').slice(0, 60); if (window.QWT) window.QWT(); } const b = window.QCARD.seo(o); const w = document.createElement('div'); w.className = 'qw'; const f = document.createElement('iframe'); f.className = 'qw-f'; f.title = String(d.title || 'World'); f.setAttribute('sandbox', 'allow-scripts'); f.referrerPolicy = 'no-referrer'; f.src = d.github; w.appendChild(f); b.appendChild(w); return true; } }; })();)
+    -> Appended to script.js
+[2026-12-01 20:13:59] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261201_201359.css
+[2026-12-01 20:14:00] OK   /delete(style.css|.qw{display:flex)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 20:14:00] OK   /delete(style.css|.qw-t{font)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 20:14:00] OK   /delete(style.css|.qw-f{flex:1)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 20:14:01] OK   /delete(style.css|.qw-n{align-self)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 20:14:01] OK   /append(style.css|.qw{display:flex;flex-direction:column;flex:1;min-height:0;width:100%;margin:0}\n.qw-f{flex:1;min-height:0;width:100%;border:0;border-radius:0;background:var(--bg)}\n.sc-body:has(>.qw){padding:0;overflow:hidden}\n.sc-body>.qw{margin:0})
+    -> Appended to style.css
+[2026-12-01 20:14:02] OK   [auto] /backup(sw.js)
+    -> Backup saved: Materials/Backups/JS/sw_20261201_201402.js
+[2026-12-01 20:14:02] OK   /replace(sw.js|qasthra-offline-v10|qasthra-offline-v11)
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-12-01 20:14:02] DONE /auto(1)
+    -> 13/13 applied
+[2026-12-01 20:17:48] RUN  /auto(1)
+    -> 7 planner command(s)
+[2026-12-01 20:17:49] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_201749.js
+[2026-12-01 20:17:49] OK   /replace(script.js|const title = (w) => (isQ(w) ? 'Qasthra' : (ent(w).wt|const title = (w) => (isQ(w) ? 'Qasthra' : (window.QTAB(w))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 20:17:50] OK   /replace(script.js|d.firstChild.textContent = prof ? e.q : (e.wt|d.firstChild.textContent = prof ? e.q : ((e.wt || (window.QNF.has(e) ? '' : 'searching')))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 20:17:50] OK   /replace(script.js|window.QFIND = { go: go }; window.QWT = |window.QNF = new WeakSet(); window.QTAB = (w) => { const e = ent(w); if (e.k === 'coord') return window.QNF.has(e) ? QZ : e.q; if (e.k === 'search' && e.q.charAt(0) === '@') return QZ; return ''; }; window.QFIND = { go: go }; window.QWT = )
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 20:17:50] OK   /replace(script.js|delete e.wt;|delete e.wt; window.QNF.delete(e);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 20:17:51] OK   /delete(script.js|const SAFE =)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 20:17:51] OK   /append(script.js|;(() => { const HOST = /^https:\/\/[a-z0-9][a-z0-9-]{0,38}\.github\.io(\/[A-Za-z0-9._~\/%?=&#+-]*)?$/; const look = async (t) => { try { if (!window.db) return { why: 'The database is not ready.' }; const r = await window.db.rpc('get_world', { c: t }); return r.error ? { why: 'Lookup failed: ' + String(r.error.message || r.error.code || 'unknown error').slice(0, 120) } : { d: r.data }; } catch (e) { return { why: 'Lookup failed: ' + String((e && e.message) || e).slice(0, 120) }; } }; window.QWORLD = { find: async (o, t, live, en) => { if (!window.QCARD) return false; const x = await look(t); if (!live()) return true; const bad = () => { if (en) { window.QNF.add(en); delete en.wt; if (window.QWT) window.QWT(); } }; if (x.why) { bad(); window.QCARD.show(o, x.why); return true; } const d = x.d; if (!d) { bad(); return false; } if (typeof d.github !== 'string' || !HOST.test(d.github)) { bad(); window.QCARD.show(o, 'This World has a link that is not allowed.'); return true; } if (en) { window.QNF.delete(en); en.wt = String(d.title || '').slice(0, 60); if (window.QWT) window.QWT(); } const b = window.QCARD.seo(o); const w = document.createElement('div'); w.className = 'qw'; const f = document.createElement('iframe'); f.className = 'qw-f'; f.title = String(d.title || 'World'); f.setAttribute('sandbox', 'allow-scripts'); f.referrerPolicy = 'no-referrer'; f.src = d.github; w.appendChild(f); b.appendChild(w); return true; } }; })();)
+    -> Appended to script.js
+[2026-12-01 20:17:52] OK   [auto] /backup(sw.js)
+    -> Backup saved: Materials/Backups/JS/sw_20261201_201752.js
+[2026-12-01 20:17:52] OK   /replace(sw.js|qasthra-offline-v11|qasthra-offline-v12)
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-12-01 20:17:52] DONE /auto(1)
+    -> 7/7 applied
+[2026-12-01 20:20:45] RUN  /auto(1)
+    -> 9 planner command(s)
+[2026-12-01 20:20:45] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_202045.js
+[2026-12-01 20:20:45] OK   /replace(script.js|LOAD = 2500|LOAD = 1000)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 20:20:46] OK   /replace(script.js|? '' : 'searching'|? 'unknown' : '\u200b')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 20:20:46] OK   /replace(script.js|const done = () => {|const pre = (e.k === 'coord' && window.QWORLD) ? window.QWORLD.pre(k0, e) : null; const done = () => {)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 20:20:47] OK   /replace(script.js|window.QWORLD.find(ov, k0, live, e)|window.QWORLD.find(ov, k0, live, e, pre))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 20:20:47] OK   /delete(script.js|const HOST =)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 20:20:48] OK   /append(script.js|;(() => { const HOST = /^https:\/\/[a-z0-9][a-z0-9-]{0,38}\.github\.io(\/[A-Za-z0-9._~\/%?=&#+-]*)?$/; const look = async (t) => { try { if (!window.db) return { why: 'The database is not ready.' }; const r = await window.db.rpc('get_world', { c: t }); return r.error ? { why: 'Lookup failed: ' + String(r.error.message || r.error.code || 'unknown error').slice(0, 120) } : { d: r.data }; } catch (e) { return { why: 'Lookup failed: ' + String((e && e.message) || e).slice(0, 120) }; } }; const mark = (en, x) => { if (!en) return; const d = x.d; if (d && typeof d.github === 'string' && HOST.test(d.github)) { window.QNF.delete(en); en.wt = String(d.title || '').slice(0, 60); } else { window.QNF.add(en); delete en.wt; } if (window.QWT) window.QWT(); }; window.QWORLD = { pre: (t, en) => look(t).then((x) => { mark(en, x); return x; }), find: async (o, t, live, en, pre) => { if (!window.QCARD) return false; const x = await (pre || look(t)); if (!live()) return true; if (x.why) { window.QCARD.show(o, x.why); return true; } const d = x.d; if (!d) return false; if (typeof d.github !== 'string' || !HOST.test(d.github)) { window.QCARD.show(o, 'This World has a link that is not allowed.'); return true; } const b = window.QCARD.seo(o); const w = document.createElement('div'); w.className = 'qw'; const f = document.createElement('iframe'); f.className = 'qw-f'; f.title = String(d.title || 'World'); f.setAttribute('sandbox', 'allow-scripts'); f.referrerPolicy = 'no-referrer'; f.src = d.github; w.appendChild(f); b.appendChild(w); return true; } }; })();)
+    -> Appended to script.js
+[2026-12-01 20:20:48] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261201_202048.css
+[2026-12-01 20:20:48] OK   /replace(style.css|margin:0 auto 4px;fill:none;stroke:var(--accent)|margin:0 auto 4px;fill:none;stroke:var(--mono))
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-01 20:20:48] OK   /delete(style.css|.wc-r.no .wc-ic)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 20:20:49] OK   [auto] /backup(sw.js)
+    -> Backup saved: Materials/Backups/JS/sw_20261201_202049.js
+[2026-12-01 20:20:49] OK   /replace(sw.js|qasthra-offline-v12|qasthra-offline-v13)
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-12-01 20:20:49] DONE /auto(1)
+    -> 9/9 applied
+[2026-12-01 20:29:28] RUN  /auto(1)
+    -> 4 planner command(s)
+[2026-12-01 20:29:29] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_202929.js
+[2026-12-01 20:29:29] OK   /replace(script.js|const ensureCard = () => { if (ctlOn|const ensureCard = () => { const w0 = cur(); if (w0 && window.QWORLD && window.QWORLD.busy(ent(w0))) return; if (ctlOn)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 20:29:30] OK   /delete(script.js|const HOST =)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 20:29:31] OK   /append(script.js|;(() => { const HST = /^https:\/\/[a-z0-9][a-z0-9-]{0,38}\.github\.io(\/[A-Za-z0-9._~\/%?=&#+-]*)?$/; const look = async (t) => { try { if (!window.db) return { why: 'The database is not ready.' }; const r = await window.db.rpc('get_world', { c: t }); return r.error ? { why: 'Lookup failed: ' + String(r.error.message || r.error.code || 'unknown error').slice(0, 120) } : { d: r.data }; } catch (e) { return { why: 'Lookup failed: ' + String((e && e.message) || e).slice(0, 120) }; } }; const lk = (t) => Promise.race([look(t), new Promise((r) => setTimeout(() => r({ why: 'Lookup timed out. Try again.' }), 8000))]); const PEND = new WeakMap(); let N = 0; const mark = (en, x, n) => { if (!en || en.ls !== n) return; const d = x.d; if (d && typeof d.github === 'string' && HST.test(d.github)) { window.QNF.delete(en); en.wt = String(d.title || '').slice(0, 60); } else { window.QNF.add(en); delete en.wt; } if (window.QWT) window.QWT(); }; window.QWORLD = { busy: (en) => !!en && PEND.has(en), pre: (t, en) => { const c = en && PEND.get(en); if (c && c.t === t) return c.p; const n = ++N; if (en) en.ls = n; const p = lk(t).then((x) => { const q = en && PEND.get(en); if (q && q.p === p) PEND.delete(en); mark(en, x, n); return x; }); if (en) PEND.set(en, { t: t, p: p }); return p; }, find: async (o, t, live, en, pre) => { if (!window.QCARD) return false; const x = await (pre || lk(t)); if (!live()) return true; if (x.why) { window.QCARD.show(o, x.why); return true; } const d = x.d; if (!d) return false; if (typeof d.github !== 'string' || !HST.test(d.github)) { window.QCARD.show(o, 'This World has a link that is not allowed.'); return true; } const b = window.QCARD.seo(o); const w = document.createElement('div'); w.className = 'qw'; const f = document.createElement('iframe'); f.className = 'qw-f'; f.title = String(d.title || 'World'); f.setAttribute('sandbox', 'allow-scripts'); f.referrerPolicy = 'no-referrer'; f.src = d.github; w.appendChild(f); b.appendChild(w); return true; } }; })();)
+    -> Appended to script.js
+[2026-12-01 20:29:31] OK   [auto] /backup(sw.js)
+    -> Backup saved: Materials/Backups/JS/sw_20261201_202931.js
+[2026-12-01 20:29:31] OK   /replace(sw.js|qasthra-offline-v13|qasthra-offline-v14)
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-12-01 20:29:31] DONE /auto(1)
+    -> 4/4 applied
