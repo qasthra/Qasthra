@@ -6749,3 +6749,20 @@
     -> Replaced 1 occurrence(s) in sw.js
 [2026-12-01 20:29:31] DONE /auto(1)
     -> 4/4 applied
+[2026-12-01 21:15:22] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-12-01 21:15:22] FAIL /replace(script.js|await window.QBAPI.toggleSync(); sw.setAttribute('aria-checked', String(window.QBAPI.syncOn())); relab(sw, window.QBAPI.syncOn() ? 'Synced' : 'Unsynced'); return; }|const p = window.QBAPI.toggleSync(); const fx = () => { if (!sw.isConnected) return; const s = window.QBAPI.syncOn(); sw.setAttribute('aria-checked', String(s)); relab(sw, s ? 'Synced' : 'Unsynced'); }; fx(); p.then(fx, fx); return; }
+    -> planner line 1: '/replace(script.js|await window.QBAPI.toggleSyn...' is not in the /command(data) format.
+    -> fix: Write it like /replace(file|old|new) and use /help to see every format.
+[2026-12-01 21:15:22] STOP /auto(1)
+    -> invalid line, nothing was applied
+[2026-12-01 21:16:03] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-12-01 21:16:04] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_211604.js
+[2026-12-01 21:16:05] OK   /replace(script.js|await window.QBAPI.toggleSync(); sw.setAttribute('aria-checked', String(window.QBAPI.syncOn())); relab(sw, window.QBAPI.syncOn() ? 'Synced' : 'Unsynced'); return; }|const p = window.QBAPI.toggleSync(); const fx = () => { if (!sw.isConnected) return; const s = window.QBAPI.syncOn(); sw.setAttribute('aria-checked', String(s)); relab(sw, s ? 'Synced' : 'Unsynced'); }; fx(); p.then(fx, fx); return; })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 21:16:06] OK   /replace(script.js|if (st.sync) { await pull(); await push(); } else {|if (st.sync) { const ok = navigator.onLine !== false && !!window.db && !!(await who()); if (!st.sync) return; if (!ok) { st.sync = false; sv('sync', false); pop(); syncDraw(); return; } await pull(); await push(); } else {)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 21:16:06] DONE /auto(1)
+    -> 2/2 applied
