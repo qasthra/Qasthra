@@ -733,7 +733,7 @@ html[data-accent] ::selection{background:var(--accent);color:var(--accent-ink)}
 .qs-sw-g{display:grid;grid-template-columns:repeat(5,28px);justify-content:center;column-gap:20px;row-gap:16px;padding:14px 20px 16px}
 .qs-ac{width:28px;height:28px;padding:0;border:1px solid var(--line);border-radius:50%;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:box-shadow .15s ease}
 .qs-ac[aria-checked="true"]{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--mono)}
-.nav .nav-socbtn{display:none !important} @media (max-width:1199px){.nav .nav-soc{display:none !important}.nav .nav-socbtn{display:inline-flex !important}} @media (min-width:1200px){.nav .nav-soc{padding:6px 8px}}
+.nav .nav-socbtn{display:none !important} @media (max-width:1199px){.nav .nav-soc{display:none !important}.nav .nav-socbtn{display:inline-flex !important}} @media (min-width:1200px){.nav .nav-soc{display:none !important}}
 .sc-body:has(>.qb-pfv){padding:0}.sc .qb-pfv .pfx{padding-top:0;min-height:0}.sc .pfx-cv{position:relative;z-index:0}.sc .pfx-bd{position:relative;z-index:1}.pfx-who{position:relative;left:auto;right:auto;top:auto;height:auto;display:block;padding-top:2px}.pfx-act{height:56px}@media (min-width:900px){.pfx-act{height:68px}.pfx-who{left:auto;top:auto;height:auto}}
 .au-guest{width:100%;padding:14px 28px}.au-card.up .au-guest{display:none}.qs-un.qs-gb{display:inline-block;padding:3px 8px;border:1px solid var(--line);border-radius:999px;color:var(--mono);font:600 11px/1.2 var(--font)}.gp{width:100%;min-height:100%;display:grid;align-content:center;justify-content:center;justify-items:center;gap:14px;padding:64px 24px;text-align:center}.gp-av{width:96px;height:96px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:color-mix(in srgb,var(--mono) 8%,transparent);color:var(--gray)}.gp-av svg{width:56px;height:56px}.gp-nm{margin:0;font:700 24px/1.2 var(--font)}.gp-up{padding:12px 28px}
 .gp-tx{margin:0 auto;max-width:320px;text-align:center;color:var(--gray);font:500 14px/1.4 var(--font)}
@@ -767,3 +767,6 @@ html[data-screen="dashboard"] .qa{height:calc(var(--app-h, 100dvh) - env(safe-ar
 .qw-f{flex:1;min-height:0;width:100%;border:0;border-radius:0;background:var(--bg)}
 .sc-body:has(>.qw){padding:0;overflow:hidden}
 .sc-body>.qw{margin:0}
+.foot{display:none}
+@media (min-width:1200px){.foot{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:16px clamp(20px,5vw,48px);border-top:1px solid var(--line)}.foot-soc svg{width:20px;height:20px}}
+body[data-view] .foot{display:none}

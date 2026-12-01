@@ -6828,3 +6828,27 @@
     -> Replaced 1 occurrence(s) in script.js
 [2026-12-02 06:43:41] DONE /auto(1)
     -> 2/2 applied
+[2026-12-02 06:48:25] RUN  /auto(1)
+    -> 4 planner command(s)
+[2026-12-02 06:48:26] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261202_064826.js
+[2026-12-02 06:48:26] OK   /replace(script.js|<section class="page" id="page" hidden>|<footer class="foot" id="footSoc" aria-label="Social media"></footer>\n<section class="page" id="page" hidden>)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 06:48:27] OK   /append(script.js|;(() => { const app = document.getElementById('app'); if (!app) return; const fill = () => { const f = document.getElementById('footSoc'); if (!f \p\p f.firstChild) return; document.querySelectorAll('.nav .nav-soc').forEach((a) => { const c = a.cloneNode(true); c.classList.remove('nav-soc', 'btn-nav'); c.classList.add('foot-soc'); const l = c.querySelector('.menu-label'); if (l) l.remove(); f.appendChild(c); }); }; new MutationObserver(fill).observe(app, { childList: true }); fill(); })();)
+    -> Appended to script.js
+[2026-12-02 06:48:27] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261202_064827.css
+[2026-12-02 06:48:28] OK   /replace(style.css|@media (min-width:1200px){.nav .nav-soc{padding:6px 8px}}|@media (min-width:1200px){.nav .nav-soc{display:none !important}})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 06:48:28] OK   /append(style.css|.foot{display:none}\n@media (min-width:1200px){.foot{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:16px clamp(20px,5vw,48px);border-top:1px solid var(--line)}.foot-soc svg{width:20px;height:20px}}\nbody[data-view] .foot{display:none})
+    -> Appended to style.css
+[2026-12-02 06:48:28] DONE /auto(1)
+    -> 4/4 applied
+[2026-12-02 06:50:34] RUN  /auto(1)
+    -> 1 planner command(s)
+[2026-12-02 06:50:35] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261202_065035.js
+[2026-12-02 06:50:37] OK   /replace(script.js|<p class="wc-d">Discover and interact with GitHub repositories and pages.</p>|<p class="wc-d">Discover GitHub repositories and pages from one place. Search by name or coordinates to open a World.</p>)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 06:50:37] DONE /auto(1)
+    -> 1/1 applied
