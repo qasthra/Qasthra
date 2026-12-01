@@ -50,7 +50,6 @@
 
 
 <footer class="foot" id="footSoc" aria-label="Social media"></footer>
-<p class="land-tm">GitHub is a trademark of GitHub, Inc. Qasthra is an independent project and is not affiliated with, endorsed by, or sponsored by GitHub, Inc.</p>
 <section class="page" id="page" hidden>
 <div class="page-in">
 </div>
@@ -598,7 +597,7 @@ show.setAttribute('aria-expanded', 'false'); show.addEventListener('click', () =
     + '<button class="btn btn-mono au-go" type="submit">Continue</button>' + '<button class="btn btn-second au-guest" type="button">Continue as Guest</button>'
     + '<p class="au-note" role="status" aria-live="polite"></p>'
     + '<div class="au-why">'
-    + '<p>Google and Apple sign-in are not supported. Qasthra stands on its own foundations and technologies.</p>'
+    + '<p>GitHub is a trademark of GitHub, Inc. Qasthra is not affiliated with or endorsed by GitHub.</p>'
     + '<p>By continuing you agree and have read:</p><p class="au-links"><a href="#" data-pop="licenses">Licenses and Policies</a> | <a href="#" data-pop="terms">Terms and Conditions</a> | <a href="#" data-pop="guidance">Guidance and Recovery</a></p></div>'
     + '</form></main></div>';
 
