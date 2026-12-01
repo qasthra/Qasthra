@@ -1,3 +1,14 @@
-# Instant sync switch + snap back on failure
-/replace(script.js|await window.QBAPI.toggleSync(); sw.setAttribute('aria-checked', String(window.QBAPI.syncOn())); relab(sw, window.QBAPI.syncOn() ? 'Synced' : 'Unsynced'); return; }|const p = window.QBAPI.toggleSync(); const fx = () => { if (!sw.isConnected) return; const s = window.QBAPI.syncOn(); sw.setAttribute('aria-checked', String(s)); relab(sw, s ? 'Synced' : 'Unsynced'); }; fx(); p.then(fx, fx); return; })
-/replace(script.js|if (st.sync) { await pull(); await push(); } else {|if (st.sync) { const ok = navigator.onLine !== false && !!window.db && !!(await who()); if (!st.sync) return; if (!ok) { st.sync = false; sv('sync', false); pop(); syncDraw(); return; } await pull(); await push(); } else {)
+# Tab = name, search bar = coordinates
+/replace(script.js|const prof = e.k === 'search' && e.q.charAt(0) === '@'; const on = (e.k === 'coord' \p\p prof) && document.activeElement !== i;|const on = e.k !== 'universe' && document.activeElement !== i;)
+/replace(script.js|d.innerHTML = '<span class="qb-nm"></span><span class="qb-co"></span>'; d.firstChild.textContent = prof ? e.q : ((e.wt \p\p (window.QNF.has(e) ? 'unknown' : '\u200b')) \p\p 'unknown'); d.lastChild.textContent = prof ? 'Profile' : e.q; d.classList.toggle('cc', ctlOn); } };|d.innerHTML = '<span class="qb-co"></span>'; d.firstChild.textContent = e.k === 'coord' ? e.q : QZ; } };)
+/replace(script.js|const title = (w) => (isQ(w) ? 'Qasthra' : (window.QTAB(w) \p\p ent(w).q \p\p QZ));|const title = (w) => (isQ(w) ? 'Qasthra' : window.QTAB(w));)
+/replace(script.js|window.QNF = new WeakSet(); window.QTAB = (w) => { const e = ent(w); if (e.k === 'coord') return window.QNF.has(e) ? QZ : e.q; if (e.k === 'search' && e.q.charAt(0) === '@') return QZ; return ''; };|window.QTAB = (w) => { const e = ent(w); if (e.k === 'coord') return e.wt \p\p 'Qasthra'; if (e.k === 'search' && e.q.charAt(0) === '@') return e.q; return 'Qasthra'; };)
+/replace(script.js|delete e.wt; window.QNF.delete(e);|delete e.wt;)
+/replace(script.js|{ window.QNF.delete(en); en.wt = String(d.title \p\p '').slice(0, 60); } else { window.QNF.add(en); delete en.wt; }|{ en.wt = String(d.title \p\p '').slice(0, 60); } else { delete en.wt; })
+/replace(style.css|.qb-nm{flex:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}\n|)
+/replace(style.css|.qb-co{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:color-mix(in srgb,var(--gray) 70%,transparent)}|.qb-co{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap})
+/replace(style.css|white-space:nowrap;transition:opacity .3s ease}|white-space:nowrap})
+/replace(style.css|.qb-nm{max-width:none;font-weight:500;color:var(--mono);opacity:1}\n|)
+/replace(style.css|.qb-co{color:color-mix(in srgb,var(--gray) 70%,transparent);opacity:0}\n|)
+/replace(style.css|.qb-disp.cc .qb-nm{opacity:0}\n|)
+/replace(style.css|.qb-disp.cc .qb-co{opacity:1}\n|)

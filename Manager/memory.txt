@@ -6766,3 +6766,37 @@
     -> Replaced 1 occurrence(s) in script.js
 [2026-12-01 21:16:06] DONE /auto(1)
     -> 2/2 applied
+[2026-12-02 06:35:49] RUN  /auto(1)
+    -> 13 planner command(s)
+[2026-12-02 06:35:49] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261202_063549.js
+[2026-12-02 06:35:49] OK   /replace(script.js|const prof = e.k === 'search' && e.q.charAt(0) === '@'; const on = (e.k === 'coord' \p\p prof) && document.activeElement !== i;|const on = e.k !== 'universe' && document.activeElement !== i;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 06:35:50] OK   /replace(script.js|d.innerHTML = '<span class="qb-nm"></span><span class="qb-co"></span>'; d.firstChild.textContent = prof ? e.q : ((e.wt \p\p (window.QNF.has(e) ? 'unknown' : '\u200b')) \p\p 'unknown'); d.lastChild.textContent = prof ? 'Profile' : e.q; d.classList.toggle('cc', ctlOn); } };|d.innerHTML = '<span class="qb-co"></span>'; d.firstChild.textContent = e.k === 'coord' ? e.q : QZ; } };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 06:35:50] OK   /replace(script.js|const title = (w) => (isQ(w) ? 'Qasthra' : (window.QTAB(w) \p\p ent(w).q \p\p QZ));|const title = (w) => (isQ(w) ? 'Qasthra' : window.QTAB(w));)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 06:35:51] OK   /replace(script.js|window.QNF = new WeakSet(); window.QTAB = (w) => { const e = ent(w); if (e.k === 'coord') return window.QNF.has(e) ? QZ : e.q; if (e.k === 'search' && e.q.charAt(0) === '@') return QZ; return ''; };|window.QTAB = (w) => { const e = ent(w); if (e.k === 'coord') return e.wt \p\p 'Qasthra'; if (e.k === 'search' && e.q.charAt(0) === '@') return e.q; return 'Qasthra'; };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 06:35:51] OK   /replace(script.js|delete e.wt; window.QNF.delete(e);|delete e.wt;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 06:35:52] OK   /replace(script.js|{ window.QNF.delete(en); en.wt = String(d.title \p\p '').slice(0, 60); } else { window.QNF.add(en); delete en.wt; }|{ en.wt = String(d.title \p\p '').slice(0, 60); } else { delete en.wt; })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 06:35:52] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261202_063552.css
+[2026-12-02 06:35:52] OK   /replace(style.css|.qb-nm{flex:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}\n|)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 06:35:53] OK   /replace(style.css|.qb-co{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:color-mix(in srgb,var(--gray) 70%,transparent)}|.qb-co{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 06:35:53] OK   /replace(style.css|white-space:nowrap;transition:opacity .3s ease}|white-space:nowrap})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 06:35:54] OK   /replace(style.css|.qb-nm{max-width:none;font-weight:500;color:var(--mono);opacity:1}\n|)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 06:35:54] OK   /replace(style.css|.qb-co{color:color-mix(in srgb,var(--gray) 70%,transparent);opacity:0}\n|)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 06:35:54] OK   /replace(style.css|.qb-disp.cc .qb-nm{opacity:0}\n|)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 06:35:55] OK   /replace(style.css|.qb-disp.cc .qb-co{opacity:1}\n|)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 06:35:55] DONE /auto(1)
+    -> 13/13 applied
