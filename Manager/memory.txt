@@ -6852,3 +6852,95 @@
     -> Replaced 1 occurrence(s) in script.js
 [2026-12-02 06:50:37] DONE /auto(1)
     -> 1/1 applied
+[2026-12-02 07:08:45] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-12-02 07:08:46] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261202_070846.js
+[2026-12-02 07:08:47] OK   /replace(script.js|<img class="wc-logo" src="Sources/Icons/Qasthra.svg" alt="" width="40" height="40">|<div class="wc-duet" role="img" aria-label="Qasthra plus GitHub"><img class="wc-logo" src="Sources/Icons/Qasthra.svg" alt="" width="40" height="40"><span class="wc-plus" aria-hidden="true">+</span><svg class="wc-gh" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></div>)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 07:08:48] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261202_070848.css
+[2026-12-02 07:08:49] OK   /replace(style.css|.wc-logo{display:block;margin:0 auto;width:40px;height:40px;object-fit:contain}|.wc-duet{display:flex;align-items:center;justify-content:center;gap:14px}.wc-logo,.wc-gh{display:block;flex:none;width:40px;height:40px}.wc-logo{object-fit:contain}.wc-gh{color:var(--mono)}.wc-plus{font:500 22px/1 var(--font);color:var(--gray)})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 07:08:49] DONE /auto(1)
+    -> 2/2 applied
+[2026-12-02 07:12:28] RUN  /auto(1)
+    -> 6 planner command(s)
+[2026-12-02 07:12:29] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261202_071229.js
+[2026-12-02 07:12:29] OK   /replace(script.js|<div class="wc-duet" role="img" aria-label="Qasthra plus GitHub"><img class="wc-logo" src="Sources/Icons/Qasthra.svg" alt="" width="40" height="40"><span class="wc-plus" aria-hidden="true">+</span><svg class="wc-gh" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">|<svg class="wc-gh" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="GitHub">)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 07:12:30] OK   /replace(script.js|</svg></div><h2 class="wc-t">Welcome to Qasthra</h2><p class="wc-d">Discover GitHub repositories and pages from one place. Search by name or coordinates to open a World.</p>|</svg><h2 class="wc-t">Welcome to Qasthra</h2><p class="wc-sub">Discover GitHub repositories and pages from one place.</p><p class="wc-d">Search by name or coordinates to open a World.</p>)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 07:12:30] OK   /replace(script.js|'>Contribute') + '</button></div>';|'>Contribute') + '</button><p class="wc-tm">GitHub is a trademark of GitHub, Inc. Qasthra is independent and not affiliated with or endorsed by GitHub.</p></div>';)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 07:12:31] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261202_071230.css
+[2026-12-02 07:12:31] OK   /replace(style.css|.wc-duet{display:flex;align-items:center;justify-content:center;gap:14px}.wc-logo,.wc-gh{display:block;flex:none;width:40px;height:40px}.wc-logo{object-fit:contain}.wc-gh{color:var(--mono)}.wc-plus{font:500 22px/1 var(--font);color:var(--gray)}|.wc-gh{display:block;margin:0 auto;width:40px;height:40px;color:var(--mono)}.wc-sub{margin:0 0 10px;color:var(--mono);font:500 15px/1.5 var(--font)}.wc-tm{margin:18px 0 0;color:var(--gray);font:500 11px/1.5 var(--font)})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 07:12:31] OK   /replace(style.css|.wc-t{margin:18px 0 8px;font:700 clamp(20px,5vw,24px)/1.2|.wc-t{margin:16px 0 6px;font:700 clamp(17px,4.5vw,20px)/1.2)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 07:12:32] OK   /replace(style.css|.wc-d{margin:0 0 24px;color:var(--gray);font:500 14px/1.6 var(--font)}|.wc-d{margin:0 0 24px;color:var(--gray);font:500 13px/1.6 var(--font)})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 07:12:32] DONE /auto(1)
+    -> 6/6 applied
+[2026-12-02 07:14:22] RUN  /auto(1)
+    -> 3 planner command(s)
+[2026-12-02 07:14:23] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261202_071422.js
+[2026-12-02 07:14:23] OK   /replace(script.js|<p class="wc-d">Search by name or coordinates to open a World.</p>|)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 07:14:24] OK   /replace(script.js|GitHub is a trademark of GitHub, Inc. Qasthra is independent and not affiliated with or endorsed by GitHub.|GitHub is a trademark of GitHub, Inc. Not affiliated or endorsed.)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 07:14:25] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261202_071425.css
+[2026-12-02 07:14:25] OK   /replace(style.css|.wc-sub{margin:0 0 10px;|.wc-sub{margin:0 0 24px;)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 07:14:25] DONE /auto(1)
+    -> 3/3 applied
+[2026-12-02 07:18:24] RUN  /auto(1)
+    -> 3 planner command(s)
+[2026-12-02 07:18:24] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261202_071824.js
+[2026-12-02 07:18:25] OK   /replace(script.js|<p class="wc-tm">GitHub is a trademark of GitHub, Inc. Not affiliated or endorsed.</p>|)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 07:18:26] OK   /replace(script.js|<footer class="foot" id="footSoc" aria-label="Social media"></footer>|<footer class="foot" id="footSoc" aria-label="Social media"></footer>\n<p class="land-tm">GitHub is a trademark of GitHub, Inc. Qasthra is an independent project and is not affiliated with, endorsed by, or sponsored by GitHub, Inc.</p>)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 07:18:26] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261202_071826.css
+[2026-12-02 07:18:27] OK   /replace(style.css|.wc-tm{margin:18px 0 0;color:var(--gray);font:500 11px/1.5 var(--font)}|.land-tm{margin:0;padding:0 clamp(20px,5vw,48px) 20px;text-align:center;color:var(--gray);font:500 11px/1.5 var(--font)}body[data-view] .land-tm{display:none})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 07:18:27] DONE /auto(1)
+    -> 3/3 applied
+[2026-12-02 07:20:12] RUN  /auto(1)
+    -> 1 planner command(s)
+[2026-12-02 07:20:13] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261202_072013.css
+[2026-12-02 07:20:15] OK   /replace(style.css|.au-sub{margin:8px 0 0;color:var(--gray);|.au-sub{margin:8px 0 0;color:color-mix(in srgb,var(--gray) 80%,var(--bg));)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 07:20:15] DONE /auto(1)
+    -> 1/1 applied
+[2026-12-02 07:21:04] RUN  /auto(1)
+    -> 1 planner command(s)
+[2026-12-02 07:21:05] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261202_072105.css
+[2026-12-02 07:21:07] OK   /replace(style.css|color:color-mix(in srgb,var(--gray) 80%,var(--bg));|color:light-dark(#85858a,#7a7a7f);)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 07:21:07] DONE /auto(1)
+    -> 1/1 applied
+[2026-12-02 07:21:55] RUN  /auto(1)
+    -> 1 planner command(s)
+[2026-12-02 07:21:56] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261202_072156.css
+[2026-12-02 07:21:58] OK   /replace(style.css|.wc-sub{margin:0 0 24px;color:var(--mono);|.wc-sub{margin:0 0 24px;color:light-dark(#55555a,#b4b4b8);)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 07:21:58] DONE /auto(1)
+    -> 1/1 applied
+[2026-12-02 07:22:13] RUN  /auto(1)
+    -> 1 planner command(s)
+[2026-12-02 07:22:15] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261202_072215.css
+[2026-12-02 07:22:16] OK   /replace(style.css|.au-sub{margin:8px 0 0;color:light-dark(#85858a,#7a7a7f);|.au-sub{margin:8px 0 0;color:var(--gray);)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 07:22:16] DONE /auto(1)
+    -> 1/1 applied

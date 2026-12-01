@@ -1,2 +1,2 @@
-# Welcome card text
-/replace(script.js|<p class="wc-d">Discover and interact with GitHub repositories and pages.</p>|<p class="wc-d">Discover GitHub repositories and pages from one place. Search by name or coordinates to open a World.</p>)
+# Sign-in card subtitle: back to original gray
+/replace(style.css|.au-sub{margin:8px 0 0;color:light-dark(#85858a,#7a7a7f);|.au-sub{margin:8px 0 0;color:var(--gray);)
