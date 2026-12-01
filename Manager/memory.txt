@@ -5927,3 +5927,27 @@
     -> Replaced 1 occurrence(s) in index.html
 [2026-12-01 08:48:44] DONE /auto(1)
     -> 1/1 applied
+[2026-12-01 09:40:50] RUN  /auto(1)
+    -> 7 planner command(s)
+[2026-12-01 09:40:51] OK   [auto] /backup(sw.js)
+    -> Backup saved: Materials/Backups/JS/sw_20261201_094051.js
+[2026-12-01 09:40:51] OK   /replace(sw.js|qasthra-offline-v7|qasthra-offline-v8)
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-12-01 09:40:51] OK   [auto] /backup(index.html)
+    -> Backup saved: Materials/Backups/HTML/index_20261201_094051.html
+[2026-12-01 09:40:52] OK   /replace(index.html|https://challenges.cloudflare.com; frame-src|https://challenges.cloudflare.com https://upload.wikimedia.org; frame-src)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-01 09:40:52] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_094052.js
+[2026-12-01 09:40:52] OK   /replace(script.js|Sources/Videos/Qasthra.gif|Sources/Videos/Qasthra.webp)
+    -> Replaced 12 occurrence(s) in script.js
+[2026-12-01 09:40:53] OK   /replace(script.js|window.QGIF = { url: (u) => (GB[u] ? URL.createObjectURL(GB[u]) : u + (u.indexOf('?') < 0 ? '?' : '&') + 'r=' + Date.now()) };|const GU = {}; window.QGIF = { url: (u) => (GB[u] ? (GU[u] ? GU[u] : (GU[u] = URL.createObjectURL(GB[u]))) : u) };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 09:40:53] OK   /replace(script.js|HC.contains('qs-open') ? true : HC.contains('pop-open')|HC.contains('qs-open') ? true : (HC.contains('pop-open') || !!document.querySelector('.qm')))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 09:40:53] OK   /replace(script.js|const src = ok(x.th) ? x.th : ok(x.u) ? x.u : '';|const vth = (u) => { const m = /\/(?:transcoded|wikipedia\/commons)\/(?:thumb\/)?(\w)\/(\w\w)\/([^\/]+)/.exec(String(u)); return m ? 'https://upload.wikimedia.org/wikipedia/commons/thumb/' + m[1] + '/' + m[2] + '/' + m[3] + '/500px--' + m[3] + '.jpg' : ''; }; const src = ok(x.th) ? x.th : t === 'videos' ? vth(x.u) : ok(x.u) ? x.u : '';)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 09:40:54] OK   /replace(script.js|const v = mk('video'); v.controls = true; v.autoplay = true; v.playsInline = true; v.preload = 'metadata'; if (ok(x.th)) v.poster = x.th; v.src = x.u; v.onerror = () => { d.textContent = ''; d.appendChild(mk('p', 'qm-e', 'Could not play this video.')); }; d.textContent = ''; d.appendChild(v);|const fail = (m) => { d.textContent = ''; const e = mk('div', 'qm-e'); e.appendChild(mk('p', '', m)); if (ok(x.page)) e.appendChild(link(x.page)); d.appendChild(e); }; const play = () => { const v = mk('video'); v.controls = true; v.playsInline = true; v.preload = 'metadata'; const pt = ok(x.th) ? x.th : vth(x.u); if (pt) v.poster = pt; v.onerror = () => { fail('This video cannot play on this device.'); }; d.textContent = ''; d.appendChild(v); v.src = x.u; const pr = v.play(); if (pr && pr.catch) pr.catch(() => {}); }; fetch(x.u, { method: 'HEAD' }).then((r) => { const n = Number(r.headers.get('content-length')); if (n > 20000000) fail('This video is too large to play here.'); else play(); }).catch(play);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 09:40:54] DONE /auto(1)
+    -> 7/7 applied
