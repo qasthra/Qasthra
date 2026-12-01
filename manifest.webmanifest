@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Qasthra",
   "short_name": "Qasthra",
-  "description": "A new way to browse and allocate data, from a general technological advancement association.",
+  "description": "A browser to discover and interact with GitHub repositories and pages, from a general technological advancement association.",
   "start_url": "./",
   "scope": "./",
   "lang": "en",
