@@ -5951,3 +5951,131 @@
     -> Replaced 1 occurrence(s) in script.js
 [2026-12-01 09:40:54] DONE /auto(1)
     -> 7/7 applied
+[2026-12-01 10:01:09] RUN  /auto(1)
+    -> 6 planner command(s)
+[2026-12-01 10:01:10] OK   [auto] /backup(sw.js)
+    -> Backup saved: Materials/Backups/JS/sw_20261201_100110.js
+[2026-12-01 10:01:10] OK   /replace(sw.js|qasthra-offline-v8|qasthra-offline-v9)
+    -> Replaced 1 occurrence(s) in sw.js
+[2026-12-01 10:01:10] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_100110.js
+[2026-12-01 10:01:11] OK   /delete(script.js|const fill = (p, t, my, fresh) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 10:01:11] OK   /append(script.js|;(() => { const q = (s, r) => (r ?? document).querySelector(s); const mk = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }; const ORDER = ['qastdat', 'all', 'images', 'videos', 'audios', 'accounts'], MINE = ['images', 'videos', 'audios', 'accounts']; const LABEL = { images: 'Images', videos: 'Videos', audios: 'Audios', accounts: 'Accounts' }; const EZ = 'cubic-bezier(.2,.8,.2,1)'; const dur = () => (document.documentElement.dataset.motion === 'reduce' ? 0 : 260); const ok = (u) => typeof u === 'string' && u.startsWith('https://'); const guest = () => !!(window.QGUEST && window.QGUEST.on()); let cur = 'all', lbEl = null, lbKey = null, S = {}, curT = ''; const act = { img: null, vid: null }; const C = new Map(); const get = async (t, term, page) => { const k = t + '#' + page + '#' + term, h = C.get(k); if (h && Date.now() - h.t < 600000) return h.v; if (!window.db || !window.db.functions) return { fail: 'net' }; const body = t === 'accounts' ? { op: 'accounts', q: term, page: page } : { op: 'commons', type: t, q: term, page: page }; let v = null; try { const r = await window.db.functions.invoke('search-sites', { body: body }); if (r.error) { const st = r.error.context && r.error.context.status; v = { fail: st === 401 ? 'auth' : st === 429 ? 'rate' : 'net' }; } else v = r.data; } catch (e) { v = { fail: 'net' }; } if (v && Array.isArray(v.r)) { if (C.size > 100) C.clear(); C.set(k, { t: Date.now(), v: v }); } return v; }; const closeLb = () => { if (lbEl) { lbEl.querySelectorAll('video').forEach((v) => { try { v.pause(); } catch (e) {} v.removeAttribute('src'); try { v.load(); } catch (e) {} }); lbEl.remove(); lbEl = null; } if (lbKey) { document.removeEventListener('keydown', lbKey, true); lbKey = null; } }; const meta = (x) => [x.by, x.lic].filter(Boolean).join(' - '); const link = (u) => { const l = mk('a', 'qm-src', 'Source'); l.href = u; l.target = '_blank'; l.rel = 'noopener noreferrer'; return l; }; const vth = (u) => { const m = /\/(?:transcoded|wikipedia\/commons)\/(?:thumb\/)?(\w)\/(\w\w)\/([^\/]+)/.exec(String(u)); return m ? 'https://upload.wikimedia.org/wikipedia/commons/thumb/' + m[1] + '/' + m[2] + '/' + m[3] + '/500px--' + m[3] + '.jpg' : ''; }; const lightbox = (x, t) => { closeLb(); const vid = t === 'videos', o = mk('div', 'qm-lb'), cp = mk('div', 'qm-lc'), xb = mk('button', 'qm-lx'); o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', x.title ?? (vid ? 'Video' : 'Image')); let main; if (vid) { const w = mk('div', 'qm-vw'), pt = ok(x.th) ? x.th : vth(x.u), pb = mk('button', 'qm-pb'); pb.type = 'button'; pb.setAttribute('aria-label', 'Play video'); if (pt) { const pi = mk('img'); pi.alt = ''; pi.onerror = () => { pi.remove(); }; pi.src = pt; w.appendChild(pi); } w.appendChild(pb); pb.addEventListener('click', () => { const v = mk('video'); v.controls = true; v.playsInline = true; v.preload = 'metadata'; if (pt) v.poster = pt; v.onerror = () => { w.textContent = ''; w.appendChild(mk('p', 'qm-e', 'This video cannot play on this device.')); if (ok(x.page)) w.appendChild(link(x.page)); }; w.textContent = ''; w.appendChild(v); v.src = x.u; const pr = v.play(); if (pr && pr.catch) pr.catch(() => {}); }); main = w; } else { const i = mk('img'); i.alt = x.title ?? ''; const th = ok(x.th) ? x.th : '', full = ok(x.u) ? x.u : th, big = th ? th.replace(/\/(\d+)px-/, '/960px-') : ''; i.onerror = () => { i.onerror = null; i.src = full; }; i.src = th ? th : full; if (big && big !== th) { const g = new Image(); g.onload = () => { i.src = big; }; g.src = big; } main = i; } cp.appendChild(mk('b', '', x.title ?? '')); if (meta(x)) cp.appendChild(mk('small', '', meta(x))); if (ok(x.page)) cp.appendChild(link(x.page)); xb.type = 'button'; xb.setAttribute('aria-label', 'Close'); xb.textContent = '\u00d7'; o.append(main, cp, xb); o.addEventListener('click', (e) => { if (e.target === o || e.target === xb) closeLb(); }); lbKey = (e) => { if (e.key === 'Escape') { e.stopImmediatePropagation(); closeLb(); } }; document.addEventListener('keydown', lbKey, true); document.body.appendChild(o); lbEl = o; xb.focus({ preventScroll: true }); }; const tile = (x, t, s) => { const d = mk('div', 'qm-t'), b = mk('button', 'qm-ob'); b.type = 'button'; b.setAttribute('aria-label', x.title ?? 'Open'); const src = ok(x.th) ? x.th : t === 'videos' ? vth(x.u) : ok(x.u) ? x.u : ''; if (src) { const i = mk('img'); i.alt = ''; i.decoding = 'async'; i.classList.add('qm-hi'); const mid = /\/thumb\/.+\/\d+px-/.test(src) ? src.replace(/\/(\d+)px-/, '/250px-') : '', tries = [mid, src, t !== 'videos' && ok(x.u) ? x.u : ''].filter((u, k, a) => u && a.indexOf(u) === k); b.appendChild(i); s.jobs.push({ d: d, i: i, tries: tries, n: 0 }); } if (t === 'videos') b.appendChild(mk('span', 'qm-pl')); b.appendChild(mk('span', 'qm-cap', x.title ?? '')); b.addEventListener('click', () => lightbox(x, t)); d.appendChild(b); return d; }; const aud = (x) => { const r = mk('div', 'qm-r'), a = mk('audio'); r.appendChild(mk('b', 'qm-rt', x.title ?? 'Audio')); if (meta(x)) r.appendChild(mk('small', 'qm-rm', meta(x))); a.controls = true; a.preload = 'none'; if (ok(x.u)) a.src = x.u; r.appendChild(a); if (ok(x.page)) r.appendChild(link(x.page)); return r; }; const ini = (x) => String(x.name ?? x.username ?? '?').replace(/^@/, '').charAt(0).toUpperCase(); const openAcc = (u) => { const i = q('.qb-omni input'); if (!i || !i.form) return; i.value = u; const f = i.form; if (f.requestSubmit) f.requestSubmit(); else f.dispatchEvent(new Event('submit', { cancelable: true, bubbles: true })); }; const acc = (x) => { const b = mk('button', 'qm-a'), av = mk('span', 'qm-av'), bd = mk('span', 'qm-ab'), nm = mk('b', 'qm-an', x.name ?? ''); b.type = 'button'; if (ok(x.avatar)) { const i = mk('img'); i.alt = ''; i.loading = 'lazy'; i.referrerPolicy = 'no-referrer'; i.onerror = () => { i.remove(); av.textContent = ini(x); }; i.src = x.avatar; av.appendChild(i); } else av.textContent = ini(x); if (x.you) nm.appendChild(mk('em', 'qm-you', 'You')); bd.append(nm, mk('small', 'qm-au', x.username ?? '')); if (x.bio) bd.appendChild(mk('span', 'qm-bio', x.bio)); const st = []; if (typeof x.partners === 'number') st.push(x.partners + (x.partners === 1 ? ' partner' : ' partners')); if (typeof x.contribs === 'number') st.push(x.contribs + (x.contribs === 1 ? ' contrib' : ' contribs')); if (st.length) bd.appendChild(mk('span', 'qm-st', st.join(' - '))); b.append(av, bd); b.addEventListener('click', () => openAcc(x.username)); return b; }; const locked = (box) => { const h = mk('div', 'qm-gp'); box.appendChild(h); if (window.QGUEST && window.QGUEST.locked) window.QGUEST.locked(h); else h.appendChild(mk('p', 'qm-e', 'Sign in to search accounts.')); }; const start = (k, j) => { const i = j.i; let tm = 0, fin = false; const end = (abort) => { if (fin) return; fin = true; clearTimeout(tm); if (abort) { i.onload = null; i.onerror = null; i.removeAttribute('src'); } if (act[k] === end) act[k] = null; pump(); }; const arm = () => { clearTimeout(tm); tm = setTimeout(fail, 7000); }; const fail = () => { if (fin) return; if (++j.n < j.tries.length) { i.src = j.tries[j.n]; arm(); } else { i.remove(); end(); } }; i.onload = () => { (i.decode ? i.decode() : Promise.resolve()).catch(() => {}).then(() => { i.classList.add('on'); end(); }); }; i.onerror = fail; act[k] = end; arm(); i.src = j.tries[0]; }; const pump = () => { const s = S[curT]; if (!s || s.dead || !s.p.isConnected || act[s.k] || !s.jobs.length) return; const br = s.box.getBoundingClientRect(); let bi = 0, bs = 1e15; s.jobs.forEach((j, n) => { const r = j.d.getBoundingClientRect(), dist = r.bottom < br.top ? br.top - r.bottom : r.top > br.bottom ? r.top - br.bottom : 0, sc = dist * 1e4 + (r.top > br.top ? r.top - br.top : 0); if (sc < bs) { bs = sc; bi = n; } }); start(s.k, s.jobs.splice(bi, 1)[0]); }; const make = (t, term) => { const p = mk('div', 'qm'), box = mk('div', 'qm-in'), s = { t: t, k: t === 'videos' ? 'vid' : 'img', term: term, p: p, box: box, jobs: [], seen: new Set(), page: 0, busy: false, end: false, dead: false, fail: false }; p.setAttribute('role', 'tabpanel'); p.setAttribute('aria-label', LABEL[t]); p.appendChild(box); const note = (m) => box.appendChild(mk('p', 'qm-e', m)); s.tick = () => {}; if (!term) { s.end = true; note('Search for something first.'); return s; } if (t === 'accounts' && guest()) { s.end = true; locked(box); return s; } const lo = mk('img', 'qb-world-loader'), list = mk('div', t === 'accounts' ? 'qm-ac' : t === 'audios' ? 'qm-l' : 'qm-g'), sent = mk('div', 'qm-s'); lo.alt = 'Loading'; lo.src = window.QGIF ? window.QGIF.url('Sources/Videos/Qasthra.webp') : 'Sources/Videos/Qasthra.webp'; box.append(lo, list, sent); const more = async () => { if (s.busy ? true : s.end) return; s.busy = true; const j = await get(t, term, s.page); s.busy = false; if (s.dead) return; lo.remove(); if (j && j.fail === 'auth') { s.end = true; box.textContent = ''; locked(box); return; } const r = j && Array.isArray(j.r) ? j.r : null; if (!r) { s.end = true; if (!list.children.length) { s.fail = true; list.remove(); sent.remove(); note(j && j.fail === 'rate' ? 'Too many searches. Wait a moment.' : 'Could not load. Try again.'); } return; } s.page++; r.forEach((x) => { const k = x.u ?? x.username; if (s.seen.has(k)) return; s.seen.add(k); list.appendChild(t === 'accounts' ? acc(x) : t === 'audios' ? aud(x) : tile(x, t, s)); }); if (!r.length ? true : s.page >= 20) { s.end = true; sent.remove(); if (!list.children.length) { list.remove(); note('No results.'); } } else get(t, term, s.page); requestAnimationFrame(s.tick); }; let raf = 0; s.tick = () => { if (s.dead ? true : curT !== t) return; if (!p.isConnected) return; if (!s.busy && !s.end && sent.isConnected) { const bb = box.getBoundingClientRect(), sr = sent.getBoundingClientRect(); if (sr.top < bb.bottom + 1500) more(); } pump(); }; box.addEventListener('scroll', () => { if (raf) return; raf = requestAnimationFrame(() => { raf = 0; s.tick(); }); }, { passive: true }); return s; }; const drop = (t) => { const s = S[t]; if (!s) return; s.dead = true; s.p.remove(); delete S[t]; }; const open = (t, dir) => { const c = q('.sc-card'); if (!c) return; const term = String((window.QSEO && window.QSEO._k) ?? '').trim(); let s = S[t]; if (s && (s.term !== term ? true : s.fail)) { drop(t); s = null; } if (!s) s = S[t] = make(t, term); const had = !!q('.qm:not(.qm-out)', c), nav = q('.sc-nav'); document.querySelectorAll('.qm').forEach((n) => { if (n !== s.p) n.remove(); }); s.p.getAnimations().forEach((a) => a.cancel()); s.p.classList.remove('qm-out'); s.p.style.bottom = (nav ? nav.offsetHeight : 0) + 'px'; c.appendChild(s.p); curT = t; const d = dur(); if (d) s.p.animate(had ? [{ opacity: 0 }, { opacity: 1 }] : [{ transform: 'translateX(' + (dir < 0 ? -100 : 100) + '%)' }, { transform: 'none' }], { duration: d, easing: EZ }); requestAnimationFrame(s.tick); }; const shut = (dir) => { curT = ''; document.querySelectorAll('.qm:not(.qm-out)').forEach((p) => { p.classList.add('qm-out'); const d = dur(); if (!d) { p.remove(); return; } const a = p.animate([{ transform: 'none' }, { transform: 'translateX(' + (dir > 0 ? -100 : 100) + '%)' }], { duration: d, easing: EZ, fill: 'forwards' }); a.onfinish = () => p.remove(); }); }; const mark = (t) => document.querySelectorAll('.sc-nb').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.t === t))); const route = (t) => { if (ORDER.indexOf(t) < 0) return; const prev = cur, dir = ORDER.indexOf(t) - ORDER.indexOf(prev); if (t === prev && (MINE.indexOf(t) < 0 ? true : !!q('.qm:not(.qm-out)'))) return; cur = t; if (MINE.indexOf(t) >= 0) open(t, dir); else shut(dir); }; const kill = () => { Object.keys(S).forEach((k) => { S[k].dead = true; }); S = {}; curT = ''; ['img', 'vid'].forEach((k) => { if (act[k]) act[k](true); }); document.querySelectorAll('.qm').forEach((n) => n.remove()); closeLb(); cur = 'all'; }; if (window.QDAT && !window.QDAT._m) { const r0 = window.QDAT.reset; window.QDAT._m = 1; window.QDAT.reset = () => { r0(); kill(); }; } window.addEventListener('qtab', (e) => { const t = e.detail && e.detail.t; if (t) { mark(t); route(t); } }); document.addEventListener('click', (e) => { const b = e.target.closest ? e.target.closest('.sc-nb') : null; if (!b || b.getAttribute('aria-disabled') === 'true') return; const t = b.dataset.t; if (ORDER.indexOf(t) < 0) return; mark(t); route(t); }); document.addEventListener('play', (e) => { document.querySelectorAll('.qm audio, .qm-lb video').forEach((m) => { if (m !== e.target) m.pause(); }); }, true); const goTab = (t) => { if (document.documentElement.classList.contains('qrev') && window.QREV && window.QREV.to) { window.QREV.to(t); return; } const b = q('.sc-nb[data-t="' + t + '"]'); if (b && b.getAttribute('aria-disabled') !== 'true') b.click(); }; let sw = null; document.addEventListener('pointerdown', (e) => { sw = null; if (e.pointerType === 'mouse' || !e.isPrimary || !e.target.closest) return; if (!e.target.closest('.sc-card') || e.target.closest('input,textarea,select,video,audio,.sc-nav,.qm-lb,.qb-pfv,.qw-frame')) return; sw = { x: e.clientX, y: e.clientY, t: e.timeStamp }; }, { passive: true }); document.addEventListener('pointerup', (e) => { const s = sw; sw = null; if (!s || !q('.sc-nav')) return; const dx = e.clientX - s.x, dy = e.clientY - s.y; if (e.timeStamp - s.t > 800 || Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 1.8) return; const t = ORDER[ORDER.indexOf(cur) + (dx < 0 ? 1 : -1)]; if (t) goTab(t); }, { passive: true }); document.addEventListener('pointercancel', () => { sw = null; }, { passive: true }); })();)
+    -> Appended to script.js
+[2026-12-01 10:01:12] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261201_100112.css
+[2026-12-01 10:01:12] OK   /replace(style.css|.qm-ob img,.qm-t video{display:block;width:100%;height:100%;object-fit:cover}|.qm-ob img{display:block;width:100%;height:100%;object-fit:cover})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-01 10:01:12] OK   /replace(style.css|.qm-t video{background:#000} .qm-t .qm-e{margin:0;padding:16px;display:grid;place-items:center;height:100%} |)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-01 10:01:13] OK   /replace(style.css|.qm-lb img{display:block;max-width:100%;max-height:78dvh;object-fit:contain;border-radius:8px}|.qm-lb img{display:block;max-width:100%;max-height:78dvh;object-fit:contain;border-radius:8px} .qm-vw{position:relative;display:grid;place-items:center;width:100%;max-width:880px;aspect-ratio:16/9;max-height:78dvh;border-radius:8px;overflow:hidden;background:#000} .qm-lb .qm-vw img,.qm-vw video{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain;border-radius:0} .qm-pb{position:relative;z-index:1;width:68px;height:68px;border:0;border-radius:50%;background:rgba(0,0,0,.6);cursor:pointer;-webkit-tap-highlight-color:transparent} .qm-pb::after{content:"";position:absolute;left:27px;top:20px;border-style:solid;border-width:14px 0 14px 23px;border-color:transparent transparent transparent #fff} .qm-vw .qm-e{margin:0;padding:16px})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-01 10:01:13] DONE /auto(1)
+    -> 6/6 applied
+[2026-12-01 12:12:07] RUN  /auto(1)
+    -> 23 planner command(s)
+[2026-12-01 12:12:08] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_121208.js
+[2026-12-01 12:12:08] OK   /delete(script.js|SBU = 'https://hwffsxhonbymzwomhoyd.supabase.co', SBK =)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:12:08] OK   /delete(script.js|const call = async (body, auth) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:12:09] OK   /delete(script.js|const draw = (b, x) => { if (x.url)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:12:09] OK   /delete(script.js|const qOut = (b, x) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:12:10] OK   /delete(script.js|const ready = async () => { for (let k = 0; k < 40 && !window.turnstile)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:12:10] OK   /delete(script.js|const send = async (file, box) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:12:11] OK   /delete(script.js|const choose = (card) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:12:11] OK   /delete(script.js|let busy = false; const run = async (card, file) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:12:12] OK   /delete(script.js|const b = t.closest('.wc-go'); if (!b) return; e.preventDefault(); const card = b.closest('.wc-card');)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:12:12] OK   /replace(script.js|(() => {\n})();\n|)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:12:13] OK   /replace(script.js|if (x && window.QWORLD && window.QWORLD.draw(b, x)) return; |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:12:13] OK   /replace(script.js|show: (o, t, x) => {|show: (o, t) => {)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:12:13] OK   /delete(script.js|window.QWL = { list: async (o, term)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:12:14] OK   /replace(script.js| if (window.QWL) window.QWL.list(o, term);|)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:12:14] OK   /replace(script.js| && o.querySelector('.sc-body .rs')|)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:12:15] OK   /replace(script.js|b.classList.remove('rs-now'); |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:12:15] OK   /replace(script.js|if (window.QEMBED) return; |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:12:16] OK   /replace(script.js|type="button">' + (window.QGUEST && window.QGUEST.on() ? 'Upgrade' : 'Contribute') + '</button>' + (window.QGUEST && window.QGUEST.on() ? '' : '<div class="wc-st" aria-live="polite"></div>') + '</div>'|type="button"' + (window.QGUEST && window.QGUEST.on() ? '>Upgrade' : ' disabled>Contribute') + '</button></div>')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:12:16] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261201_121216.css
+[2026-12-01 12:12:16] OK   /delete(style.css|.qw-t{margin:0 0 8px)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:12:17] OK   /delete(style.css|.wc-st{position:absolute)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:12:17] OK   /delete(style.css|.wc-ic{width:72px)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:12:18] OK   /delete(style.css|.sc-body:has(>.qw-frame))
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:12:18] OK   /replace(style.css|.wc-card{position:relative;overflow:hidden} .wc-card>:not(.wc-st){transition:opacity .3s ease,visibility .3s ease} .wc-card.busy>:not(.wc-st){opacity:0;visibility:hidden;pointer-events:none}|.wc-card{position:relative;overflow:hidden})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-01 12:12:18] DONE /auto(1)
+    -> 23/23 applied
+[2026-12-01 12:17:24] RUN  /auto(1)
+    -> 21 planner command(s)
+[2026-12-01 12:17:24] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_121724.js
+[2026-12-01 12:17:24] OK   /replace(script.js|if (['all', 'qastdat', 'images', 'videos', 'audios', 'accounts'].indexOf(x[0]) < 0) {|if (['qastdat'].indexOf(x[0]) < 0) {)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:17:25] OK   /delete(script.js|const ORDER = ['qastdat', 'all', 'images', 'videos', 'audios', 'accounts'], MINE =)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:17:25] OK   /replace(script.js| \p\p window.QEMBED|)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:17:26] OK   /replace(script.js|qd-go" type="button">Contribute</button>|qd-go" type="button" disabled>Contribute</button>)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:17:26] OK   [auto] /backup(index.html)
+    -> Backup saved: Materials/Backups/HTML/index_20261201_121726.html
+[2026-12-01 12:17:26] OK   /delete(index.html|<link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>)
+    -> Deleted 1 line(s) from index.html
+[2026-12-01 12:17:27] OK   /replace(index.html| https://upload.wikimedia.org; frame-src https:;|; frame-src https://challenges.cloudflare.com;)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-01 12:17:27] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261201_121727.css
+[2026-12-01 12:17:27] OK   /delete(style.css|.qm{position:absolute;top:0;left:0;right:0;bottom:0;z-index:2)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:28] OK   /delete(style.css|.sc-body>.rs{margin:0 auto;width:100%;max-width:640px)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:28] OK   /delete(style.css|.rs-sk{display:contents})
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:29] OK   /delete(style.css|.sc-body>.rs{row-gap:0})
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:29] OK   /delete(style.css|.rs-s{pointer-events:none})
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:29] OK   /delete(style.css|.rs-s .rs-fav,.rs-sl{background:)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:30] OK   /delete(style.css|.rs-sl{display:block;height:12px)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:30] OK   /delete(style.css|.rs-sl.rs-sm{width:55%})
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:31] OK   /delete(style.css|@keyframes rsPulse)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:31] OK   /delete(style.css|@keyframes rsIn)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:32] OK   /delete(style.css|.qb-world-loader.rs-lo{)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:32] OK   /delete(style.css|@keyframes rsLo)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:33] OK   /delete(style.css|.sc-body.rs-now{)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:33] OK   /delete(style.css|.rs-in{animation:rsIn)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:34] OK   /delete(style.css|@media (prefers-reduced-motion:reduce){.rs-s .rs-fav)
+    -> Deleted 1 line(s) from style.css
+[2026-12-01 12:17:34] DONE /auto(1)
+    -> 21/21 applied

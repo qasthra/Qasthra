@@ -131,7 +131,7 @@ def write(path, text):
 
 
 def unesc(s):
-    return s.replace("\\n", "\n").replace("\\t", "\t")
+    return s.replace("\\n", "\n").replace("\\t", "\t").replace("\\p", "|")
 
 
 def planner_commands():
@@ -415,7 +415,7 @@ Usage:  python Manager/operator.py "/command(data)"
 Commands
   /find(text)               search every html/css/js file
   /find(file|text)          search one file
-  /replace(file|old|new)    replace every occurrence (\n and \t work)
+  /replace(file|old|new)    replace every occurrence (\n \t work, \p is a pipe)
   /append(file|text)        add text at the end of a file
   /delete(file|text)        delete every line containing text
   /backup(file)             copy a file into Materials/Backups
