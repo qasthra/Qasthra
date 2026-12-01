@@ -6079,3 +6079,525 @@
     -> Deleted 1 line(s) from style.css
 [2026-12-01 12:17:34] DONE /auto(1)
     -> 21/21 applied
+[2026-12-01 12:31:32] RUN  /auto(1)
+    -> 8 planner command(s)
+[2026-12-01 12:31:32] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_123132.js
+[2026-12-01 12:31:32] OK   /replace(script.js|const title = (w) => { const e = ent(w); return e.k === 'universe' ? 'Qasthra' : e.k === 'coord' ? (ctext(e.c) === QZ ? 'Qasthra' : e.q) : e.q; };|const title = () => QZ; const isQ = (w) => { const e = ent(w); return e.k === 'universe' ? true : e.k === 'coord' && ctext(e.c) === QZ; }; window.QBLANK = () => isQ(cur());)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:31:33] OK   /replace(script.js|title(x) === 'Qasthra'|isQ(x))
+    -> Replaced 5 occurrence(s) in script.js
+[2026-12-01 12:31:33] OK   /replace(script.js|title(w) === 'Qasthra'|isQ(w))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:31:33] OK   /replace(script.js|title(cur()) !== 'Qasthra'|!isQ(cur()))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:31:34] OK   /replace(script.js|title(st.worlds[0]) === 'Qasthra'|isQ(st.worlds[0]))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:31:34] OK   /replace(script.js|siteTitle(e.c) : title(w), q: e.q|siteTitle(e.c) : e.q, q: e.q)
+    -> Replaced 2 occurrence(s) in script.js
+[2026-12-01 12:31:35] OK   /replace(script.js|rec('world', ent(w).q \p\p title(w))|rec('world', ent(w).q))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:31:35] OK   /replace(script.js|t.textContent.trim() === 'Qasthra' && !q('.sc')|window.QBLANK && window.QBLANK() && !q('.sc'))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:31:35] DONE /auto(1)
+    -> 8/8 applied
+[2026-12-01 12:33:09] RUN  /auto(1)
+    -> 1 planner command(s)
+[2026-12-01 12:33:11] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_123311.js
+[2026-12-01 12:33:13] OK   /replace(script.js|const title = () => QZ; const isQ = (w) => { const e = ent(w); return e.k === 'universe' ? true : e.k === 'coord' && ctext(e.c) === QZ; };|const isQ = (w) => { const e = ent(w); return e.k === 'universe' ? true : e.k === 'coord' && ctext(e.c) === QZ; }; const title = (w) => (isQ(w) ? 'Qasthra' : QZ);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:33:13] DONE /auto(1)
+    -> 1/1 applied
+[2026-12-01 12:49:32] RUN  /auto(1)
+    -> 25 planner command(s)
+[2026-12-01 12:49:32] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_124932.js
+[2026-12-01 12:49:33] OK   /replace(script.js|const SITES = {}, ICONS = {}, SC = new Map(), FAV =|const FAV =)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:33] OK   /delete(script.js|const favOf = (x) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:49:34] OK   /delete(script.js|const favDraw = () =>)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:49:34] OK   /replace(script.js|esc(favOf(x))|esc(FAV))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:34] OK   /replace(script.js|let ctlOn = false, ctlT = 0, lkT = 0, sgT = 0, RS = { q: '', r: [] };|let ctlOn = false, ctlT = 0;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:35] OK   /replace(script.js|QC = { gap: 0, hits: [], lock: 0, db: [], fly: 0 }|QC = { gap: 0, hits: [], lock: 0 })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:35] OK   /replace(script.js| const dbOk = () => { const t = Date.now(); QC.db = QC.db.filter((x) => t - x < 60000); if (QC.fly >= 3 \p\p QC.db.length >= 30 \p\p t - (QC.db[QC.db.length - 1] \p\p 0) < 150) return false; QC.db.push(t); return true; }; const fnCall = async (body) => { try { const ac = new AbortController(), tm = setTimeout(() => ac.abort(), 6000); const q = await fetch('https://hwffsxhonbymzwomhoyd.supabase.co/functions/v1/search-sites', { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: 'sb_publishable_Rqtyo62gG01MIWkF5Jz8Qw_Xe-UoXCZ' }, body: JSON.stringify(body), signal: ac.signal }); clearTimeout(tm); if (!q.ok) return null; return await q.json(); } catch (e) { return null; } }; const siteFind = async (q, n) => { if (!window.db) return []; const t = clean(q, 60).trim(); if (!t) return []; const key = n + ':' + t.toLowerCase(); const hit = SC.get(key); if (hit && Date.now() - hit.t < 60000) return hit.r; if (!dbOk()) return hit ? hit.r : []; QC.fly++; try { const j = await fnCall({ op: 'find', q: t, n: n }); const a = { data: j && Array.isArray(j.r) ? j.r : [] }, b = { data: [] }; const r = (a.data ? a.data : []).concat(b.data ? b.data : []).slice(0, n); r.forEach((s) => { SITES[s.coord] = s.name; ICONS[s.coord] = /^https:/i.test(s.icon) ? s.icon : ''; }); if (SC.size > 200) SC.clear(); SC.set(key, { t: Date.now(), r: r }); return r; } catch (e) { return []; } finally { QC.fly--; } };|)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:36] OK   /delete(script.js|const bumpSite = (id) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:49:36] OK   /delete(script.js|const lookupName = (c) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:49:37] OK   /delete(script.js|const siteSug = (v) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:49:37] OK   /delete(script.js|const lbl = (q) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:49:38] OK   /delete(script.js|const siteName = (c) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:49:38] OK   /delete(script.js|const siteTitle = (c) =>)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 12:49:39] OK   /replace(script.js|if (e.k === 'coord') lookupName(e.c); |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:39] OK   /replace(script.js|prof ? e.q : siteName(e.c)|prof ? e.q : 'unknown')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:40] OK   /replace(script.js|const rs = RS.q === i.value.trim().toLowerCase() ? RS.r : []; const r = show ? rs.concat(sugs(i.value)).slice(0, 8) : []; if (show) siteSug(i.value); |const r = show ? sugs(i.value).slice(0, 8) : []; )
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:40] OK   /replace(script.js|data-pick="' + esc(s.site ? s.site : s.q) + '"' + (s.id ? ' data-sid="' + esc(s.id) + '"' : '') + '>|data-pick="' + esc(s.q) + '">)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:40] OK   /replace(script.js|if (b.dataset.sid) bumpSite(b.dataset.sid); |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:41] OK   /replace(script.js|esc(lbl(h.q))|esc(h.q))
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:41] OK   /replace(script.js|title: e.k === 'coord' ? siteTitle(e.c) : e.q, q: e.q|title: e.q, q: e.q)
+    -> Replaced 2 occurrence(s) in script.js
+[2026-12-01 12:49:42] OK   /replace(script.js|{ bump: bumpSite, go: go }|{ go: go })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:42] OK   /replace(script.js|MAXQ = 5000, |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:43] OK   /replace(script.js|const done = (res) => {|const done = () => {)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:43] OK   /replace(script.js|if (res && res.text) { if (res.name) SITES[res.k] = res.name; qSeen = res.k; window.QST = { coord: res.k, text: res.text }; window.QCARD.show(ov, res.text, res); const t = $('.qb-w[aria-selected="true"] span'), i = $('.qb-omni input'); if (t) t.textContent = title(cur()); if (i && document.activeElement !== i) i.value = ''; dispDraw(); keep(); return; } const bar = $('.qb-omni input'); if (res && !res.text) { if (res.name) SITES[res.k] = res.name; qSeen = res.k; window.QST = null; window.QCARD.show(ov, '', res); const t2 = $('.qb-w[aria-selected="true"] span'); if (t2) t2.textContent = title(cur()); if (bar) bar.value = ''; dispDraw(); keep(); return; } |)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:44] OK   /replace(script.js|const job = async () => { const c = e.c \p\p null; const k = ctext(c), r2 = await fnCall({ op: 'coord', coord: k, full: true }).then((j) => ({ data: j ? j.r : null, error: j ? null : 1 })); if (r2.error \p\p !r2.data) return null; return { c: c, k: k, url: typeof r2.data.url === 'string' ? r2.data.url : '', locked: r2.data.locked === true, name: r2.data.name \p\p '', text: typeof r2.data.qst === 'string' ? r2.data.qst.trim().slice(0, MAXQ) : '' }; }; if (!window.db) { done(null); return; } Promise.race([job().catch(() => null), new Promise((r) => setTimeout(() => r(null), LOAD))]).then(done); };|done(); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 12:49:44] DONE /auto(1)
+    -> 25/25 applied
+[2026-12-01 16:55:51] RUN  /auto(1)
+    -> 200 planner command(s)
+[2026-12-01 16:55:51] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_165551.js
+[2026-12-01 16:55:51] OK   /replace(script.js| disabled>Contribute'|>Contribute')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 16:55:52] OK   /append(script.js|;(() => {)
+    -> Appended to script.js
+[2026-12-01 16:55:52] OK   /append(script.js|  const FN = 'https://hwffsxhonbymzwomhoyd.supabase.co/functions/v1/contribute';)
+    -> Appended to script.js
+[2026-12-01 16:55:53] OK   /append(script.js|  const KEY = 'sb_publishable_Rqtyo62gG01MIWkF5Jz8Qw_Xe-UoXCZ';)
+    -> Appended to script.js
+[2026-12-01 16:55:53] OK   /append(script.js|  const LIVE = false;)
+    -> Appended to script.js
+[2026-12-01 16:55:53] OK   /append(script.js|  const NAME = 'qasthra.json', MAX = 16384, MIN_LOAD = 1500, HOLD = 5000, FADE = 300;)
+    -> Appended to script.js
+[2026-12-01 16:55:54] OK   /append(script.js|  const CATS = ['World', 'Image', 'Video', 'Audio', 'Article', 'Market', 'Board', 'News'];)
+    -> Appended to script.js
+[2026-12-01 16:55:54] OK   /append(script.js|  const TOP = ['github', 'version', 'properties', 'category', 'labels', 'access', 'privacy'];)
+    -> Appended to script.js
+[2026-12-01 16:55:55] OK   /append(script.js|  const PROP = ['coordinates', 'title', 'description', 'favicon', 'authors'];)
+    -> Appended to script.js
+[2026-12-01 16:55:55] OK   /append(script.js|  const BAD = /[<>{}\[\]`\u0000-\u001f\u007f-\u009f\u00ad\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u206f\ufeff]/;)
+    -> Appended to script.js
+[2026-12-01 16:55:56] OK   /append(script.js|  const HID = /[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u206f\ufeff]/;)
+    -> Appended to script.js
+[2026-12-01 16:55:56] OK   /append(script.js|  const SCHEME = /\b(javascript|vbscript)\s*:|\bdata:[a-z]+\//i;)
+    -> Appended to script.js
+[2026-12-01 16:55:57] OK   /append(script.js|  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));)
+    -> Appended to script.js
+[2026-12-01 16:55:57] OK   /append(script.js|  const bad = (m) => { const e = new Error(m); e.user = true; return e; };)
+    -> Appended to script.js
+[2026-12-01 16:55:58] OK   /append(script.js|  const need = (c, m) => { if (!c) throw bad(m); };)
+    -> Appended to script.js
+[2026-12-01 16:55:58] OK   /append(script.js|  const isObj = (v) => !!v && typeof v === 'object' && !Array.isArray(v);)
+    -> Appended to script.js
+[2026-12-01 16:55:59] OK   /append(script.js|  const walk = (v, d) => {)
+    -> Appended to script.js
+[2026-12-01 16:55:59] OK   /append(script.js|    if (Array.isArray(v)) { need(d <= 3 && v.length <= 20, 'The file is nested too deeply or a list is too long.'); v.forEach((x) => walk(x, d + 1)); return; })
+    -> Appended to script.js
+[2026-12-01 16:55:59] OK   /append(script.js|    if (isObj(v)) {)
+    -> Appended to script.js
+[2026-12-01 16:56:00] OK   /append(script.js|      const k = Object.keys(v);)
+    -> Appended to script.js
+[2026-12-01 16:56:00] OK   /append(script.js|      need(d <= 3 && k.length <= 12, 'The file is nested too deeply or has too many fields.');)
+    -> Appended to script.js
+[2026-12-01 16:56:01] OK   /append(script.js|      k.forEach((n) => { need(n !== '__proto__' && n !== 'constructor' && n !== 'prototype', 'The file contains a blocked key.'); walk(v[n], d + 1); });)
+    -> Appended to script.js
+[2026-12-01 16:56:01] OK   /append(script.js|    })
+    -> Appended to script.js
+[2026-12-01 16:56:02] OK   /append(script.js|  };)
+    -> Appended to script.js
+[2026-12-01 16:56:02] OK   /append(script.js|  const txt = (v, n, label) => {)
+    -> Appended to script.js
+[2026-12-01 16:56:03] OK   /append(script.js|    need(typeof v === 'string', label + ' must be text.');)
+    -> Appended to script.js
+[2026-12-01 16:56:03] OK   /append(script.js|    need(!BAD.test(v) && !SCHEME.test(v), label + ' contains characters that are not allowed.');)
+    -> Appended to script.js
+[2026-12-01 16:56:04] OK   /append(script.js|    const s = v.normalize('NFC').trim();)
+    -> Appended to script.js
+[2026-12-01 16:56:04] OK   /append(script.js|    need(s.length >= 1 && s.length <= n, label + ' must be 1 to ' + n + ' characters.');)
+    -> Appended to script.js
+[2026-12-01 16:56:05] OK   /append(script.js|    return s;)
+    -> Appended to script.js
+[2026-12-01 16:56:05] OK   /append(script.js|  };)
+    -> Appended to script.js
+[2026-12-01 16:56:06] OK   /append(script.js|  const link = (v, label) => {)
+    -> Appended to script.js
+[2026-12-01 16:56:06] OK   /append(script.js|    need(typeof v === 'string' && v.length <= 200, label + ' must be a link of at most 200 characters.');)
+    -> Appended to script.js
+[2026-12-01 16:56:06] OK   /append(script.js|    need(/^https:\/\/[A-Za-z0-9._~\/%?=&#+-]+$/.test(v) && !/%(0[0-9a-f]|1[0-9a-f]|7f)/i.test(v), label + ' must be a clean https link.');)
+    -> Appended to script.js
+[2026-12-01 16:56:07] OK   /append(script.js|    let u = null;)
+    -> Appended to script.js
+[2026-12-01 16:56:07] OK   /append(script.js|    try { u = new URL(v); } catch (e) {})
+    -> Appended to script.js
+[2026-12-01 16:56:08] OK   /append(script.js|    need(u && u.protocol === 'https:' && !u.username && !u.password && !u.port, label + ' is not a valid link.');)
+    -> Appended to script.js
+[2026-12-01 16:56:08] OK   /append(script.js|    return u;)
+    -> Appended to script.js
+[2026-12-01 16:56:09] OK   /append(script.js|  };)
+    -> Appended to script.js
+[2026-12-01 16:56:09] OK   /append(script.js|  const kind = (u) => { const h = u.hostname.toLowerCase(); return h === 'github.com' ? 'repo' : /^[a-z0-9][a-z0-9-]{0,38}\.github\.io$/.test(h) ? 'pages' : ''; };)
+    -> Appended to script.js
+[2026-12-01 16:56:10] OK   /append(script.js|  const coord = (v) => {)
+    -> Appended to script.js
+[2026-12-01 16:56:10] OK   /append(script.js|    need(Array.isArray(v) && v.length === 3, 'Coordinates must be three values: X, Y and Z.');)
+    -> Appended to script.js
+[2026-12-01 16:56:11] OK   /append(script.js|    v.forEach((s, i) => need(typeof s === 'string' && s.length <= 60 && s.charAt(0) === 'XYZ'.charAt(i) && /^[XYZ]=[+-]?[0-9{}]+(\.[0-9{}]+)?$/.test(s), 'Coordinate ' + 'XYZ'.charAt(i) + ' is not valid.'));)
+    -> Appended to script.js
+[2026-12-01 16:56:11] OK   /append(script.js|    need(v.join(', ') !== 'X=0, Y=0, Z=0', 'X=0, Y=0, Z=0 is reserved for Qasthra.');)
+    -> Appended to script.js
+[2026-12-01 16:56:12] OK   /append(script.js|    return v.slice();)
+    -> Appended to script.js
+[2026-12-01 16:56:12] OK   /append(script.js|  };)
+    -> Appended to script.js
+[2026-12-01 16:56:13] OK   /append(script.js|  const authors = (v, me) => {)
+    -> Appended to script.js
+[2026-12-01 16:56:13] OK   /append(script.js|    need(Array.isArray(v) && v.length >= 1 && v.length <= 10, 'Authors must list 1 to 10 usernames.');)
+    -> Appended to script.js
+[2026-12-01 16:56:14] OK   /append(script.js|    v.forEach((s) => need(typeof s === 'string' && /^@[a-z][a-z0-9_-]{4,24}$/.test(s), 'Authors must look like @username.'));)
+    -> Appended to script.js
+[2026-12-01 16:56:14] OK   /append(script.js|    need(new Set(v).size === v.length, 'Authors must not repeat.');)
+    -> Appended to script.js
+[2026-12-01 16:56:14] OK   /append(script.js|    need(v.indexOf('@' + me) >= 0, 'You must be one of the authors.');)
+    -> Appended to script.js
+[2026-12-01 16:56:15] OK   /append(script.js|    return v.slice();)
+    -> Appended to script.js
+[2026-12-01 16:56:15] OK   /append(script.js|  };)
+    -> Appended to script.js
+[2026-12-01 16:56:16] OK   /append(script.js|  const labels = (v) => {)
+    -> Appended to script.js
+[2026-12-01 16:56:16] OK   /append(script.js|    if (v === undefined || v === null) return [];)
+    -> Appended to script.js
+[2026-12-01 16:56:17] OK   /append(script.js|    need(Array.isArray(v) && v.length <= 10, 'Labels must be a list of up to 10 words.');)
+    -> Appended to script.js
+[2026-12-01 16:56:17] OK   /append(script.js|    v.forEach((s) => need(typeof s === 'string' && /^[\p{L}\p{N}][\p{L}\p{N} _-]{0,23}$/u.test(s), 'Labels must be 1 to 24 letters, numbers, spaces, _ or -.'));)
+    -> Appended to script.js
+[2026-12-01 16:56:18] OK   /append(script.js|    return Array.from(new Set(v.map((s) => s.toLowerCase())));)
+    -> Appended to script.js
+[2026-12-01 16:56:18] OK   /append(script.js|  };)
+    -> Appended to script.js
+[2026-12-01 16:56:19] OK   /append(script.js|  const access = (v) => {)
+    -> Appended to script.js
+[2026-12-01 16:56:19] OK   /append(script.js|    if (v === undefined || v === null) return null;)
+    -> Appended to script.js
+[2026-12-01 16:56:20] OK   /append(script.js|    need(typeof v === 'string' && v.length >= 8 && v.length <= 72 && !HID.test(v), 'Access must be null or a password of 8 to 72 characters.');)
+    -> Appended to script.js
+[2026-12-01 16:56:20] OK   /append(script.js|    return v;)
+    -> Appended to script.js
+[2026-12-01 16:56:21] OK   /append(script.js|  };)
+    -> Appended to script.js
+[2026-12-01 16:56:21] OK   /append(script.js|  const check = (raw, me) => {)
+    -> Appended to script.js
+[2026-12-01 16:56:21] OK   /append(script.js|    let d = null;)
+    -> Appended to script.js
+[2026-12-01 16:56:22] OK   /append(script.js|    try { d = JSON.parse(raw); } catch (e) { throw bad('That file is not valid JSON.'); })
+    -> Appended to script.js
+[2026-12-01 16:56:22] OK   /append(script.js|    need(isObj(d), 'The file must hold one JSON object.');)
+    -> Appended to script.js
+[2026-12-01 16:56:23] OK   /append(script.js|    walk(d, 0);)
+    -> Appended to script.js
+[2026-12-01 16:56:23] OK   /append(script.js|    Object.keys(d).forEach((k) => need(TOP.indexOf(k) >= 0, 'The file has an unknown field: ' + k.slice(0, 24) + '.'));)
+    -> Appended to script.js
+[2026-12-01 16:56:24] OK   /append(script.js|    need(Array.isArray(d.properties) && d.properties.length === 1 && isObj(d.properties[0]), 'Properties must hold exactly one entry.');)
+    -> Appended to script.js
+[2026-12-01 16:56:24] OK   /append(script.js|    const p = d.properties[0];)
+    -> Appended to script.js
+[2026-12-01 16:56:25] OK   /append(script.js|    Object.keys(p).forEach((k) => need(PROP.indexOf(k) >= 0, 'Properties has an unknown field: ' + k.slice(0, 24) + '.'));)
+    -> Appended to script.js
+[2026-12-01 16:56:25] OK   /append(script.js|    const u = link(d.github, 'The github link');)
+    -> Appended to script.js
+[2026-12-01 16:56:26] OK   /append(script.js|    const where = kind(u);)
+    -> Appended to script.js
+[2026-12-01 16:56:26] OK   /append(script.js|    need(where, 'The github link must be on github.io or github.com.');)
+    -> Appended to script.js
+[2026-12-01 16:56:27] OK   /append(script.js|    need(CATS.indexOf(d.category) >= 0, 'Category must be one of: ' + CATS.join(', ') + '.');)
+    -> Appended to script.js
+[2026-12-01 16:56:27] OK   /append(script.js|    need(where !== 'pages' || d.category === 'World', 'A github.io site can only be a World.');)
+    -> Appended to script.js
+[2026-12-01 16:56:28] OK   /append(script.js|    need(typeof d.version === 'number' && isFinite(d.version) && d.version > 0 && d.version <= 1000000, 'Version must be a number above 0.');)
+    -> Appended to script.js
+[2026-12-01 16:56:28] OK   /append(script.js|    need(d.privacy === 'public' || d.privacy === 'private', 'Privacy must be public or private.');)
+    -> Appended to script.js
+[2026-12-01 16:56:28] OK   /append(script.js|    let fav = null;)
+    -> Appended to script.js
+[2026-12-01 16:56:29] OK   /append(script.js|    if (p.favicon !== undefined && p.favicon !== null) { link(p.favicon, 'The favicon'); fav = p.favicon; })
+    -> Appended to script.js
+[2026-12-01 16:56:29] OK   /append(script.js|    return { github: d.github, version: d.version, category: d.category, privacy: d.privacy, labels: labels(d.labels), access: access(d.access), properties: [{ coordinates: coord(p.coordinates), title: txt(p.title, 60, 'Title'), description: txt(p.description, 300, 'Description'), favicon: fav, authors: authors(p.authors, me) }] };)
+    -> Appended to script.js
+[2026-12-01 16:56:30] OK   /append(script.js|  };)
+    -> Appended to script.js
+[2026-12-01 16:56:30] OK   /append(script.js|  const who = async () => {)
+    -> Appended to script.js
+[2026-12-01 16:56:31] OK   /append(script.js|    try {)
+    -> Appended to script.js
+[2026-12-01 16:56:31] OK   /append(script.js|      const s = window.QAUTH ? await window.QAUTH.session() : null;)
+    -> Appended to script.js
+[2026-12-01 16:56:32] OK   /append(script.js|      const m = s && s.user && s.user.user_metadata ? s.user.user_metadata : null;)
+    -> Appended to script.js
+[2026-12-01 16:56:32] OK   /append(script.js|      return { name: m && m.username ? String(m.username) : '', token: s && s.access_token ? s.access_token : '' };)
+    -> Appended to script.js
+[2026-12-01 16:56:33] OK   /append(script.js|    } catch (e) { return { name: '', token: '' }; })
+    -> Appended to script.js
+[2026-12-01 16:56:33] OK   /append(script.js|  };)
+    -> Appended to script.js
+[2026-12-01 16:56:34] OK   /append(script.js|  const send = async (man, tok) => {)
+    -> Appended to script.js
+[2026-12-01 16:56:34] OK   /append(script.js|    if (!LIVE) { await sleep(300); return { ok: true, title: 'Success', message: 'Checks passed. The server is not connected yet, so nothing was saved.' }; })
+    -> Appended to script.js
+[2026-12-01 16:56:35] OK   /append(script.js|    need(tok, 'Sign in to contribute.');)
+    -> Appended to script.js
+[2026-12-01 16:56:35] OK   /append(script.js|    const ctl = new AbortController();)
+    -> Appended to script.js
+[2026-12-01 16:56:36] OK   /append(script.js|    const t = setTimeout(() => ctl.abort(), 15000);)
+    -> Appended to script.js
+[2026-12-01 16:56:36] OK   /append(script.js|    try {)
+    -> Appended to script.js
+[2026-12-01 16:56:36] OK   /append(script.js|      const r = await fetch(FN, { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: KEY, Authorization: 'Bearer ' + tok }, body: JSON.stringify({ manifest: man }), signal: ctl.signal });)
+    -> Appended to script.js
+[2026-12-01 16:56:37] OK   /append(script.js|      let j = null;)
+    -> Appended to script.js
+[2026-12-01 16:56:37] OK   /append(script.js|      try { j = await r.json(); } catch (e) {})
+    -> Appended to script.js
+[2026-12-01 16:56:38] OK   /append(script.js|      const msg = j && typeof j.message === 'string' ? j.message.slice(0, 200) : '';)
+    -> Appended to script.js
+[2026-12-01 16:56:38] OK   /append(script.js|      need(r.ok && j && j.ok === true, msg || 'The server could not accept this file.');)
+    -> Appended to script.js
+[2026-12-01 16:56:39] OK   /append(script.js|      return { ok: true, title: 'Success', message: msg || 'Your World was added.' };)
+    -> Appended to script.js
+[2026-12-01 16:56:39] OK   /append(script.js|    } catch (e) {)
+    -> Appended to script.js
+[2026-12-01 16:56:40] OK   /append(script.js|      if (e && e.user) throw e;)
+    -> Appended to script.js
+[2026-12-01 16:56:40] OK   /append(script.js|      throw bad('Could not reach the server. Try again later.');)
+    -> Appended to script.js
+[2026-12-01 16:56:41] OK   /append(script.js|    } finally { clearTimeout(t); })
+    -> Appended to script.js
+[2026-12-01 16:56:41] OK   /append(script.js|  };)
+    -> Appended to script.js
+[2026-12-01 16:56:42] OK   /append(script.js|  const work = async (f) => {)
+    -> Appended to script.js
+[2026-12-01 16:56:42] OK   /append(script.js|    need(f.name === NAME, 'Only a file named exactly ' + NAME + ' is accepted.');)
+    -> Appended to script.js
+[2026-12-01 16:56:42] OK   /append(script.js|    need(f.size > 0 && f.size <= MAX, 'The file must be between 1 byte and 16 KB.');)
+    -> Appended to script.js
+[2026-12-01 16:56:43] OK   /append(script.js|    need(f.type === '' || f.type === 'application/json', 'The file must be JSON.');)
+    -> Appended to script.js
+[2026-12-01 16:56:43] OK   /append(script.js|    const raw = await f.text();)
+    -> Appended to script.js
+[2026-12-01 16:56:44] OK   /append(script.js|    need(raw.length <= MAX, 'The file is too large.');)
+    -> Appended to script.js
+[2026-12-01 16:56:44] OK   /append(script.js|    const me = await who();)
+    -> Appended to script.js
+[2026-12-01 16:56:45] OK   /append(script.js|    need(me.name, 'Sign in to contribute.');)
+    -> Appended to script.js
+[2026-12-01 16:56:45] OK   /append(script.js|    return send(check(raw, me.name.toLowerCase()), me.token);)
+    -> Appended to script.js
+[2026-12-01 16:56:46] OK   /append(script.js|  };)
+    -> Appended to script.js
+[2026-12-01 16:56:46] OK   /append(script.js|  const pickFile = () => new Promise((res) => {)
+    -> Appended to script.js
+[2026-12-01 16:56:47] OK   /append(script.js|    const i = document.createElement('input');)
+    -> Appended to script.js
+[2026-12-01 16:56:47] OK   /append(script.js|    i.type = 'file';)
+    -> Appended to script.js
+[2026-12-01 16:56:48] OK   /append(script.js|    i.accept = '.json,application/json';)
+    -> Appended to script.js
+[2026-12-01 16:56:48] OK   /append(script.js|    i.style.cssText = 'position:fixed;left:-9999px;opacity:0';)
+    -> Appended to script.js
+[2026-12-01 16:56:49] OK   /append(script.js|    const done = (f) => { i.remove(); res(f); };)
+    -> Appended to script.js
+[2026-12-01 16:56:49] OK   /append(script.js|    i.addEventListener('change', () => done(i.files && i.files[0] ? i.files[0] : null));)
+    -> Appended to script.js
+[2026-12-01 16:56:49] OK   /append(script.js|    i.addEventListener('cancel', () => done(null));)
+    -> Appended to script.js
+[2026-12-01 16:56:50] OK   /append(script.js|    document.body.appendChild(i);)
+    -> Appended to script.js
+[2026-12-01 16:56:50] OK   /append(script.js|    i.click();)
+    -> Appended to script.js
+[2026-12-01 16:56:51] OK   /append(script.js|  });)
+    -> Appended to script.js
+[2026-12-01 16:56:51] OK   /append(script.js|  const view = (ok, title, msg) => {)
+    -> Appended to script.js
+[2026-12-01 16:56:52] OK   /append(script.js|    const s = document.createElement('div');)
+    -> Appended to script.js
+[2026-12-01 16:56:52] OK   /append(script.js|    s.className = 'wc-r ' + (ok ? 'ok' : 'no');)
+    -> Appended to script.js
+[2026-12-01 16:56:53] OK   /append(script.js|    s.innerHTML = '<svg class="wc-ic" viewBox="0 0 24 24" aria-hidden="true">' + (ok ? '<circle pathLength="1" cx="12" cy="12" r="10"/><path class="d2" pathLength="1" d="M7.5 12.5l3 3 6-6.5"/>' : '<circle pathLength="1" cx="12" cy="12" r="10"/><path class="d2" pathLength="1" d="M8.5 8.5l7 7"/><path class="d3" pathLength="1" d="M15.5 8.5l-7 7"/>') + '</svg><h2 class="wc-t"></h2><p class="wc-d"></p>';)
+    -> Appended to script.js
+[2026-12-01 16:56:53] OK   /append(script.js|    s.children[1].textContent = title;)
+    -> Appended to script.js
+[2026-12-01 16:56:54] OK   /append(script.js|    s.children[2].textContent = msg;)
+    -> Appended to script.js
+[2026-12-01 16:56:54] OK   /append(script.js|    return s;)
+    -> Appended to script.js
+[2026-12-01 16:56:54] OK   /append(script.js|  };)
+    -> Appended to script.js
+[2026-12-01 16:56:55] OK   /append(script.js|  let busy = false;)
+    -> Appended to script.js
+[2026-12-01 16:56:55] OK   /append(script.js|  const go = async (card, btn, f) => {)
+    -> Appended to script.js
+[2026-12-01 16:56:56] OK   /append(script.js|    if (busy || !card) return;)
+    -> Appended to script.js
+[2026-12-01 16:56:56] OK   /append(script.js|    busy = true;)
+    -> Appended to script.js
+[2026-12-01 16:56:57] OK   /append(script.js|    btn.disabled = true;)
+    -> Appended to script.js
+[2026-12-01 16:56:57] OK   /append(script.js|    const live = () => card.isConnected;)
+    -> Appended to script.js
+[2026-12-01 16:56:58] OK   /append(script.js|    card.style.minHeight = card.offsetHeight + 'px';)
+    -> Appended to script.js
+[2026-12-01 16:56:58] OK   /append(script.js|    card.dataset.st = 'out';)
+    -> Appended to script.js
+[2026-12-01 16:56:58] OK   /append(script.js|    await sleep(FADE);)
+    -> Appended to script.js
+[2026-12-01 16:56:59] OK   /append(script.js|    if (!live()) { busy = false; return; })
+    -> Appended to script.js
+[2026-12-01 16:56:59] OK   /append(script.js|    const stage = document.createElement('div');)
+    -> Appended to script.js
+[2026-12-01 16:57:00] OK   /append(script.js|    stage.className = 'wc-x';)
+    -> Appended to script.js
+[2026-12-01 16:57:00] OK   /append(script.js|    stage.setAttribute('role', 'status');)
+    -> Appended to script.js
+[2026-12-01 16:57:01] OK   /append(script.js|    stage.setAttribute('aria-live', 'polite');)
+    -> Appended to script.js
+[2026-12-01 16:57:01] OK   /append(script.js|    const img = document.createElement('img');)
+    -> Appended to script.js
+[2026-12-01 16:57:02] OK   /append(script.js|    img.className = 'wc-load';)
+    -> Appended to script.js
+[2026-12-01 16:57:02] OK   /append(script.js|    img.alt = 'Loading';)
+    -> Appended to script.js
+[2026-12-01 16:57:03] OK   /append(script.js|    img.src = window.QGIF ? window.QGIF.url('Sources/Videos/Qasthra.webp') : 'Sources/Videos/Qasthra.webp';)
+    -> Appended to script.js
+[2026-12-01 16:57:03] OK   /append(script.js|    stage.appendChild(img);)
+    -> Appended to script.js
+[2026-12-01 16:57:04] OK   /append(script.js|    card.appendChild(stage);)
+    -> Appended to script.js
+[2026-12-01 16:57:04] OK   /append(script.js|    requestAnimationFrame(() => stage.classList.add('on'));)
+    -> Appended to script.js
+[2026-12-01 16:57:05] OK   /append(script.js|    const t0 = Date.now();)
+    -> Appended to script.js
+[2026-12-01 16:57:05] OK   /append(script.js|    let res;)
+    -> Appended to script.js
+[2026-12-01 16:57:05] OK   /append(script.js|    try { res = await work(f); } catch (e) { res = { ok: false, title: 'Failed', message: e && e.user ? e.message : 'Something went wrong. Try again.' }; })
+    -> Appended to script.js
+[2026-12-01 16:57:06] OK   /append(script.js|    const w = MIN_LOAD - (Date.now() - t0);)
+    -> Appended to script.js
+[2026-12-01 16:57:06] OK   /append(script.js|    if (w > 0) await sleep(w);)
+    -> Appended to script.js
+[2026-12-01 16:57:07] OK   /append(script.js|    if (!live()) { busy = false; return; })
+    -> Appended to script.js
+[2026-12-01 16:57:07] OK   /append(script.js|    stage.classList.remove('on');)
+    -> Appended to script.js
+[2026-12-01 16:57:08] OK   /append(script.js|    await sleep(FADE);)
+    -> Appended to script.js
+[2026-12-01 16:57:08] OK   /append(script.js|    if (!live()) { busy = false; return; })
+    -> Appended to script.js
+[2026-12-01 16:57:09] OK   /append(script.js|    stage.textContent = '';)
+    -> Appended to script.js
+[2026-12-01 16:57:09] OK   /append(script.js|    stage.appendChild(view(res.ok, res.title, res.message));)
+    -> Appended to script.js
+[2026-12-01 16:57:10] OK   /append(script.js|    requestAnimationFrame(() => stage.classList.add('on'));)
+    -> Appended to script.js
+[2026-12-01 16:57:10] OK   /append(script.js|    await sleep(HOLD);)
+    -> Appended to script.js
+[2026-12-01 16:57:11] OK   /append(script.js|    if (!live()) { busy = false; return; })
+    -> Appended to script.js
+[2026-12-01 16:57:11] OK   /append(script.js|    stage.classList.remove('on');)
+    -> Appended to script.js
+[2026-12-01 16:57:11] OK   /append(script.js|    await sleep(FADE);)
+    -> Appended to script.js
+[2026-12-01 16:57:12] OK   /append(script.js|    stage.remove();)
+    -> Appended to script.js
+[2026-12-01 16:57:12] OK   /append(script.js|    delete card.dataset.st;)
+    -> Appended to script.js
+[2026-12-01 16:57:13] OK   /append(script.js|    await sleep(FADE);)
+    -> Appended to script.js
+[2026-12-01 16:57:13] OK   /append(script.js|    card.style.minHeight = '';)
+    -> Appended to script.js
+[2026-12-01 16:57:14] OK   /append(script.js|    btn.disabled = false;)
+    -> Appended to script.js
+[2026-12-01 16:57:14] OK   /append(script.js|    busy = false;)
+    -> Appended to script.js
+[2026-12-01 16:57:15] OK   /append(script.js|  };)
+    -> Appended to script.js
+[2026-12-01 16:57:15] OK   /append(script.js|  document.addEventListener('click', (e) => {)
+    -> Appended to script.js
+[2026-12-01 16:57:16] OK   /append(script.js|    const b = e.target.closest ? e.target.closest('.wc-go') : null;)
+    -> Appended to script.js
+[2026-12-01 16:57:16] OK   /append(script.js|    if (!b || busy) return;)
+    -> Appended to script.js
+[2026-12-01 16:57:17] OK   /append(script.js|    if (window.QGUEST && window.QGUEST.on()) return;)
+    -> Appended to script.js
+[2026-12-01 16:57:17] OK   /append(script.js|    pickFile().then((f) => { if (f) go(b.closest('.wc-card'), b, f); });)
+    -> Appended to script.js
+[2026-12-01 16:57:17] OK   /append(script.js|  });)
+    -> Appended to script.js
+[2026-12-01 16:57:18] OK   /append(script.js|})();)
+    -> Appended to script.js
+[2026-12-01 16:57:18] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261201_165718.css
+[2026-12-01 16:57:18] OK   /append(style.css|.wc-card>*{transition:opacity .3s ease})
+    -> Appended to style.css
+[2026-12-01 16:57:19] OK   /append(style.css|.wc-card[data-st]>:not(.wc-x){opacity:0;pointer-events:none})
+    -> Appended to style.css
+[2026-12-01 16:57:19] OK   /append(style.css|.wc-x{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;opacity:0;transition:opacity .3s ease})
+    -> Appended to style.css
+[2026-12-01 16:57:20] OK   /append(style.css|.wc-x.on{opacity:1})
+    -> Appended to style.css
+[2026-12-01 16:57:20] OK   /append(style.css|.wc-load{display:block;width:min(40vw,160px);height:auto;max-height:45%;object-fit:contain;border-radius:12px})
+    -> Appended to style.css
+[2026-12-01 16:57:21] OK   /append(style.css|.wc-r{display:flex;flex-direction:column;align-items:center})
+    -> Appended to style.css
+[2026-12-01 16:57:21] OK   /append(style.css|.wc-ic{display:block;width:64px;height:64px;margin:0 auto 4px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;overflow:visible})
+    -> Appended to style.css
+[2026-12-01 16:57:22] OK   /append(style.css|.wc-r.no .wc-ic{stroke:#e5484d})
+    -> Appended to style.css
+[2026-12-01 16:57:22] OK   /append(style.css|.wc-ic>*{stroke-dasharray:1 2;stroke-dashoffset:1;animation:wcDraw .55s cubic-bezier(.2,.8,.2,1) forwards})
+    -> Appended to style.css
+[2026-12-01 16:57:23] OK   /append(style.css|.wc-ic .d2{animation-delay:.35s})
+    -> Appended to style.css
+[2026-12-01 16:57:23] OK   /append(style.css|.wc-ic .d3{animation-delay:.6s})
+    -> Appended to style.css
+[2026-12-01 16:57:24] OK   /append(style.css|@keyframes wcDraw{to{stroke-dashoffset:0}})
+    -> Appended to style.css
+[2026-12-01 16:57:24] DONE /auto(1)
+    -> 200/200 applied
+[2026-12-01 18:55:19] RUN  /auto(1)
+    -> 1 planner command(s)
+[2026-12-01 18:55:20] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_185520.js
+[2026-12-01 18:55:22] OK   /replace(script.js|const LIVE = false;|const LIVE = true;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 18:55:22] DONE /auto(1)
+    -> 1/1 applied
+[2026-12-01 19:00:31] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-12-01 19:00:32] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_190032.js
+[2026-12-01 19:00:32] OK   /delete(script.js|Labels must be 1 to 24 letters)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 19:00:34] OK   /replace(script.js|need(Array.isArray(v) && v.length <= 10, 'Labels must be a list of up to 10 words.');|need(Array.isArray(v) && v.length <= 10, 'Labels must be a list of up to 10 words.');\n    v.forEach((s) => need(typeof s === 'string' && /^[\p{L}\p{N}][\p{L}\p{N} _-]{0,23}$/u.test(s), 'Each label must be 1 to 24 letters, numbers, spaces, _ or -.'));)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 19:00:34] DONE /auto(1)
+    -> 2/2 applied
+[2026-12-01 19:07:59] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-12-01 19:08:00] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261201_190800.js
+[2026-12-01 19:08:00] OK   /delete(script.js|Each label must be 1 to 24)
+    -> Deleted 1 line(s) from script.js
+[2026-12-01 19:08:02] OK   /replace(script.js|need(Array.isArray(v) && v.length <= 10, 'Labels must be a list of up to 10 words.');|need(Array.isArray(v) && v.length <= 10, 'Labels must be a list of up to 10 words.');\n    v.forEach((s) => need(typeof s === 'string' && /^[A-Za-z0-9][A-Za-z0-9 _-]{0,23}$/.test(s), 'Labels may use letters, numbers, spaces, _ or - (up to 24).'));)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-01 19:08:02] DONE /auto(1)
+    -> 2/2 applied
