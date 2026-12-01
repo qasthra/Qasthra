@@ -6958,3 +6958,37 @@
     -> Replaced 1 occurrence(s) in style.css
 [2026-12-02 07:27:39] DONE /auto(1)
     -> 3/3 applied
+[2026-12-02 07:36:18] RUN  /auto(1)
+    -> 6 planner command(s)
+[2026-12-02 07:36:18] FAIL /replace(style.css|.qb-strip{flex:1;min-width:0;align-self:stretch;display:flex;align-items:flex-end;gap:2px;overflow-x:auto;scrollbar-width:none}|.qb-strip{flex:1;min-width:0;align-self:stretch;display:flex;align-items:flex-end;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
+    -> planner line 1: '/replace(style.css|.qb-strip{flex:1;min-width:0...' is not in the /command(data) format.
+    -> fix: Write it like /replace(file|old|new) and use /help to see every format.
+[2026-12-02 07:36:18] STOP /auto(1)
+    -> invalid line, nothing was applied
+[2026-12-02 07:36:24] RUN  /auto(1)
+    -> 6 planner command(s)
+[2026-12-02 07:36:24] FAIL /replace(style.css|.qb-strip{flex:1;min-width:0;align-self:stretch;display:flex;align-items:flex-end;gap:2px;overflow-x:auto;scrollbar-width:none}|.qb-strip{flex:1;min-width:0;align-self:stretch;display:flex;align-items:flex-end;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
+    -> planner line 1: '/replace(style.css|.qb-strip{flex:1;min-width:0...' is not in the /command(data) format.
+    -> fix: Write it like /replace(file|old|new) and use /help to see every format.
+[2026-12-02 07:36:24] STOP /auto(1)
+    -> invalid line, nothing was applied
+[2026-12-02 07:36:47] RUN  /auto(1)
+    -> 6 planner command(s)
+[2026-12-02 07:36:47] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261202_073647.css
+[2026-12-02 07:36:47] OK   /replace(style.css|.qb-strip{flex:1;min-width:0;align-self:stretch;display:flex;align-items:flex-end;gap:2px;overflow-x:auto;scrollbar-width:none}|.qb-strip{flex:1;min-width:0;align-self:stretch;display:flex;align-items:flex-end;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 07:36:48] OK   /replace(style.css|.qb-worlds>.qb-ic[data-a="add"]:hover:not(:disabled){opacity:1;background:color-mix(in srgb,var(--gray) 22%,transparent)}|)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 07:36:48] OK   /replace(style.css|.qb-worlds>.qb-ic[data-a="add"]:focus{background:transparent;opacity:.7;transition:none;|.qb-worlds>.qb-ic[data-a="add"]:focus,.qb-worlds>.qb-ic[data-a="add"]:focus-visible{background:transparent;outline:0;box-shadow:none;opacity:.7;transition:none;)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 07:36:49] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261202_073649.js
+[2026-12-02 07:36:49] OK   /replace(script.js|const drop = (el) => {|let gone = 0; const drop = (el) => {)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 07:36:50] OK   /replace(script.js|if (blank()) { if (c && !c.classList.contains('out')) return;|if (blank()) { if (gone) return; if (c && !c.classList.contains('out')) return;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 07:36:50] OK   /replace(script.js|} else { if (q('.sc', v)) drop(c);|} else { if (q('.sc', v)) { gone = 1; drop(c); })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 07:36:50] DONE /auto(1)
+    -> 6/6 applied
