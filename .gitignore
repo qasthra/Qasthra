@@ -1,34 +1,4 @@
-# Ignore everything
-*
-
-# Folders (with contents)
-!Sources/
-!Sources/**
-!Language/
-!Language/**
-!Manager/
-!Manager/**
-
-# ---
-Manager/planner.txt
-
-# Materials: show only the folder
-!Materials/
-Materials/*
-!Materials/.gitkeep
-
-# Files
-!system.py
-!datahub.db
-# ---
-!index.html
-!style.css
-!script.js
-!.gitignore
-!README.md
-# ---
-!core-unit.zip
-!manifest.webmanifest
-!pwa.js
-!sw.js
-!crypt.js
+Manager/
+Manager/**
+Materials/
+Materials/**
