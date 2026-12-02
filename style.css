@@ -796,6 +796,8 @@ body[data-view] .foot{display:none}
 .qd-pop[hidden]{display:none}
 .qd-ver{margin:4px 0 0;padding:10px 10px 6px;border-top:1px solid var(--line);text-align:center;color:var(--gray);font:500 12px/1 var(--font)}
 .qd-dt{font:inherit}
+.qd-h .qd-ct{flex:1 1 auto;min-width:0}
+.qd-rp{flex:none;display:inline-flex;align-items:center;height:30px;color:var(--gray);font:600 13px/1 var(--font)}
 
 .qd-v{display:inline-flex;align-items:center;gap:6px;color:var(--gray);font:600 13px/1 var(--font)}
 .qd-vb{display:inline-flex;padding:6px;border:0;background:none;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}

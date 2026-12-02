@@ -1,16 +1,7 @@
-# i button: leaves the author line and sits at the far top right of the title row
-/replace(script.js|const au = el('p', 'qd-au', 'Author: ' + x.author), ib = el('button', 'qd-i'); ib.type = 'button'; ib.setAttribute('aria-label', 'Information'); ib.setAttribute('aria-haspopup', 'true'); ib.setAttribute('aria-expanded', 'false'); ib.innerHTML = '<span aria-hidden="true">i</span>'; au.appendChild(ib); sc.appendChild(au);|sc.appendChild(el('p', 'qd-au', 'Author: ' + x.author));)
-/replace(script.js|const h = el('div', 'qd-h');|const ib = el('button', 'qd-i'); ib.type = 'button'; ib.setAttribute('aria-label', 'Information'); ib.setAttribute('aria-haspopup', 'true'); ib.setAttribute('aria-expanded', 'false'); ib.innerHTML = '<span aria-hidden="true">i</span>'; const h = el('div', 'qd-h');)
-/replace(script.js|if (can) h.appendChild(mkVote()); sc.appendChild(h);|if (can) h.appendChild(mkVote()); h.appendChild(ib); sc.appendChild(h);)
-/replace(style.css|.qd-i{display:inline-block;margin:-4px 0 -4px 2px;|.qd-i{flex:none;display:block;margin:2px -6px 0 0;)
-/replace(style.css|font:italic 600 1em/1 Georgia|font:italic 600 14px/1 Georgia)
-/replace(style.css|-webkit-tap-highlight-color:transparent;vertical-align:baseline}|-webkit-tap-highlight-color:transparent})
-# Article spacing: even gaps now that the tags row is gone
-/replace(style.css|.qd-au{margin:2px 0 10px;|.qd-au{margin:2px 0 14px;)
-/replace(style.css|.qd-ds{margin:0 0 12px;|.qd-ds{margin:0 0 16px;)
-# Cache: results per search term kept in memory for 1 hour, cleared on sign in or out
-/replace(script.js|const ls = el('div', 'qd-ls'); rows.forEach((x) => ls.appendChild(card(x, can && !x.mine))); const ld0 = p.querySelector('.qd-ld'); if (ld0) ld0.remove(); const old = p.querySelector('.qd-in'); if (old) old.remove(); p.classList.add('qd-r'); p.appendChild(ls); };|if (CACHE.size > 50) CACHE.delete(CACHE.keys().next().value); CACHE.set(t, { at: Date.now(), rows: rows, can: can }); mount(p, rows, can); };)
-/replace(script.js|let rows = null; try { const r = await window.db.rpc('browse_qasdats'|const hit = CACHE.get(t); if (hit && Date.now() - hit.at < TTL) { if (!p.isConnected) return; if (!hit.rows.length) { idle(p); return; } mount(p, hit.rows, hit.can); return; } let rows = null; try { const r = await window.db.rpc('browse_qasdats')
-/replace(script.js|rows = r.error ? null : r.data; } catch (e) {}|rows = r.error ? null : r.data; } catch (e) {} const okq = Array.isArray(rows);)
-/replace(script.js|if (!rows.length && p.isConnected) { idle(p); return; }|if (!rows.length && p.isConnected) { if (okq) CACHE.set(t, { at: Date.now(), rows: [], can: false }); idle(p); return; })
-/replace(script.js|const idle = (p) => {|const CACHE = new Map(), TTL = 3600000; (function w() { if (window.db && window.db.auth) window.db.auth.onAuthStateChange(() => CACHE.clear()); else setTimeout(w, 400); })(); const mount = (p, rows, can) => { const ls = el('div', 'qd-ls'); rows.forEach((x) => ls.appendChild(card(x, can && !x.mine))); const ld0 = p.querySelector('.qd-ld'); if (ld0) ld0.remove(); const old = p.querySelector('.qd-in'); if (old) old.remove(); p.classList.add('qd-r'); p.appendChild(ls); }; const idle = (p) => {)
+# Read-only credibility % for authors (no arrows), title takes the free space so vote, % and i stay at the far right
+/replace(script.js|if (can) h.appendChild(mkVote()); h.appendChild(ib); sc.appendChild(h);|if (can) h.appendChild(mkVote()); else if (x.mine && x.votes != null) { const rp = el('span', 'qd-rp', pct(x)); rp.setAttribute('aria-label', 'Credibility'); h.appendChild(rp); } h.appendChild(ib); sc.appendChild(h);)
+/replace(style.css|.qd-dt{font:inherit}|.qd-dt{font:inherit}\n.qd-h .qd-ct{flex:1 1 auto;min-width:0}\n.qd-rp{flex:none;display:inline-flex;align-items:center;height:30px;color:var(--gray);font:600 13px/1 var(--font)})
+# Cache refreshes after 5 minutes
+/replace(script.js|TTL = 3600000|TTL = 300000)
+# Votes: accept either row or list from the server and log failures instead of failing silently
+/replace(script.js|if (!r.error && r.data) { x.votes = r.data.votes; x.credibility = r.data.credibility; x.my_vote = r.data.my_vote; paintV(c, x); } } catch (err) {}|const d = Array.isArray(r.data) ? r.data[0] : r.data; if (!r.error && d) { x.votes = d.votes; x.credibility = d.credibility; x.my_vote = d.my_vote; paintV(c, x); } else console.error('vote_qasdat', r.error); } catch (err) { console.error('vote_qasdat', err); })
