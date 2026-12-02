@@ -428,7 +428,9 @@ html:has(#qload:not(.out)) body{overflow:hidden}
 
 }
 
-.qb-world-loader{display:block;width:min(42vw,220px);max-width:70%;height:auto;max-height:45vh;object-fit:contain;margin:0 auto 18px;border-radius:12px}
+.qb-world-loader,.qd-ld{display:block;width:min(42vw,220px);max-width:70%;height:auto;max-height:45vh;object-fit:contain;margin:0 auto 18px;border-radius:12px}
+.qd-ld{margin:0}
+.qd-in[hidden]{display:none}
 
 #app{transition:opacity .5s ease,visibility .5s} html[data-screen-transition="1"] #app{opacity:0;visibility:hidden} html[data-motion="reduce"] #app{transition:none}
 html[data-screen-transition="1"] #qload{visibility:visible}

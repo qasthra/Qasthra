@@ -7098,3 +7098,23 @@
     -> Replaced 1 occurrence(s) in style.css
 [2026-12-02 12:12:47] DONE /auto(1)
     -> 8/8 applied
+[2026-12-02 12:16:13] RUN  /auto(1)
+    -> 6 planner command(s)
+[2026-12-02 12:16:13] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261202_121613.js
+[2026-12-02 12:16:13] OK   /replace(script.js|p.innerHTML = '<div class="qd-in"><svg|p.innerHTML = '<img class="qd-ld" alt="Loading" src="' + (window.QGIF ? window.QGIF.url('Sources/Videos/Qasthra.webp') : 'Sources/Videos/Qasthra.webp') + '"><div class="qd-in" hidden><svg)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 12:16:14] OK   /replace(script.js|const fill = async (p) => { const t =|const idle = (p) => { const l = p.querySelector('.qd-ld'); if (l) l.remove(); const n = p.querySelector('.qd-in'); if (n) n.hidden = false; }; const fill = async (p) => { const t =)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 12:16:14] OK   /replace(script.js|!window.db) return; let rows = null;|!window.db) { idle(p); return; } let rows = null;)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 12:16:15] OK   /replace(script.js|x.status === 'published'); if (!rows.length|x.status === 'published'); if (!rows.length && p.isConnected) { idle(p); return; } if (!rows.length)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 12:16:15] OK   /replace(script.js|const old = p.querySelector('.qd-in'); if (old) old.remove(); p.classList.add('qd-r');|const ld0 = p.querySelector('.qd-ld'); if (ld0) ld0.remove(); const old = p.querySelector('.qd-in'); if (old) old.remove(); p.classList.add('qd-r');)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 12:16:16] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261202_121616.css
+[2026-12-02 12:16:16] OK   /replace(style.css|.qb-world-loader{display:block;width:min(42vw,220px);max-width:70%;height:auto;max-height:45vh;object-fit:contain;margin:0 auto 18px;border-radius:12px}|.qb-world-loader,.qd-ld{display:block;width:min(42vw,220px);max-width:70%;height:auto;max-height:45vh;object-fit:contain;margin:0 auto 18px;border-radius:12px}\n.qd-ld{margin:0}\n.qd-in[hidden]{display:none})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 12:16:16] DONE /auto(1)
+    -> 6/6 applied
