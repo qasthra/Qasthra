@@ -1,2 +1,11 @@
-# Read-only credibility % for everyone who cannot vote (guests, signed out, authors)
-/replace(script.js|else if (x.mine && x.votes != null) {|else if (x.votes != null) {)
+# Orb: cheaper render + pause while typing in the search box
+/replace(script.js|r = new T.WebGLRenderer({ canvas: cv, alpha: true, antialias: true })|r = new T.WebGLRenderer({ canvas: cv, alpha: true, antialias: false, powerPreference: 'low-power' }))
+/replace(script.js|r.setPixelRatio(Math.min(window.devicePixelRatio, 1.5)); r.setSize(112, 112, false);|r.setPixelRatio(1); r.setSize(112, 112, false);)
+/replace(script.js|new T.SphereGeometry(1, 56, 40)|new T.SphereGeometry(1, 32, 24))
+/replace(script.js|now - last < 30) return;|now - last < 50) return; if (document.activeElement && document.activeElement.closest && document.activeElement.closest('.qb-omni')) { last = now; return; })
+/delete(script.js|vec3 q=refract(-vV,vN,0.72))
+/delete(script.js|float inn=(L(p2.x)
+/replace(script.js|clamp(fr+inn,0.0,1.0)|clamp(fr,0.0,1.0))
+# Qasdat i-icon: fade in/out popup
+/replace(script.js|const shut = () => { pp.hidden = true; ib.setAttribute('aria-expanded', 'false'); }; c.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('.qd-i')) { const o = pp.hidden; pp.hidden = !o; ib.setAttribute('aria-expanded', String(o)); if (o) place(); return; } if (!pp.hidden && !(e.target.closest && e.target.closest('.qd-pop'))) shut(); });|const shut = () => { if (!pp.classList.contains('on')) return; ib.setAttribute('aria-expanded', 'false'); pp.classList.remove('on'); clearTimeout(pp._t); pp._t = setTimeout(() => { pp.hidden = true; }, 180); }; const show = () => { clearTimeout(pp._t); pp.hidden = false; place(); ib.setAttribute('aria-expanded', 'true'); void pp.offsetWidth; pp.classList.add('on'); }; c.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('.qd-i')) { if (pp.classList.contains('on')) shut(); else show(); return; } if (pp.classList.contains('on') && !(e.target.closest && e.target.closest('.qd-pop'))) shut(); });)
+/replace(style.css|box-shadow:0 18px 40px rgba(0,0,0,.35)}\n.qd-pop[hidden]{display:none}|box-shadow:0 18px 40px rgba(0,0,0,.35);opacity:0;transform:translateY(-6px) scale(.97);transform-origin:top center;transition:opacity .18s ease,transform .18s ease}\n.qd-pop.on{opacity:1;transform:none}\n.qd-pop[hidden]{display:none}\nhtml[data-motion="reduce"] .qd-pop{transition:none})
