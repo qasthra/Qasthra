@@ -7344,3 +7344,57 @@
     -> Deleted 1 line(s) from index.js
 [2026-12-02 22:41:14] DONE /auto(1)
     -> 2/2 applied
+[2026-12-02 23:02:54] RUN  /auto(1)
+    -> 17 planner command(s)
+[2026-12-02 23:02:54] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261202_230254.js
+[2026-12-02 23:02:54] OK   /replace(index.js|<button class="qs-pill" type="button" data-do="signout" aria-label="Switch account">' + ic('user') + '<span>Switch</span></button><span class="qs-cg">' + (window.QBUG ? window.QBUG.btn() : '') + '' + (window.QGUEST && window.QGUEST.on() ? '<button class="qs-pill" type="button" data-do="manage" aria-label="Upgrade"><span>Upgrade</span></button>' : '<button class="qs-pill qs-circ" type="button" data-do="manage" aria-label="Edit">' + ic('pencil') + '</button>') + '</span></div>'|' + (window.QGUEST && window.QGUEST.on() ? '<button class="qs-pill" type="button" data-do="manage" aria-label="Upgrade"><span>Upgrade</span></button>' : '<button class="qs-pill" type="button" data-do="signout" aria-label="Switch account">' + ic('user') + '<span>Switch</span></button>') + '<span class="qs-cg">' + (window.QBUG ? window.QBUG.btn() : '') + (window.QGUEST && window.QGUEST.on() ? '' : '<button class="qs-pill qs-circ" type="button" data-do="manage" aria-label="Edit">' + ic('pencil') + '</button>') + '</span></div>')
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 23:02:55] OK   /replace(index.js|window.QBUG = { btn: btn, box: box };|const show = (bx, on) => { clearTimeout(bx._t); if (on) { bx.hidden = false; void bx.offsetWidth; bx.classList.add('in'); } else { bx.classList.remove('in'); bx._t = setTimeout(() => { bx.hidden = true; }, 220); } }; window.QBUG = { btn: btn, box: box };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 23:02:55] OK   /replace(index.js|const on = bx.hidden; bx.hidden = !on;|const on = !bx.classList.contains('in'); show(bx, on);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 23:02:56] OK   /replace(index.js|setTimeout(() => { bx.hidden = true; const bb = card.querySelector('[data-do="bug"]');|setTimeout(() => { show(bx, false); const bb = card.querySelector('[data-do="bug"]');)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 23:02:56] OK   /replace(index.js|placeholder="Whats the topic?"|placeholder="Short topic")
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 23:02:56] OK   /replace(index.js|placeholder="Describe..."|placeholder="Describe the issue")
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 23:02:57] OK   /replace(index.js|const xw = $('.qb-wipe'); if (xw) xw.hidden = !(i.value \p\p on);|const xw = $('.qb-wipe'); if (xw) xw.hidden = !(i.value \p\p on); const rl = $('.qb-omni [data-a="reload"]'); if (rl) { const off = e.k === 'universe'; rl.classList.toggle('qb-off', off); rl.inert = off; })
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 23:02:57] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261202_230257.css
+[2026-12-02 23:02:57] OK   /replace(index.css|.qs-bug{display:grid;padding-top:12px;border-top:1px solid var(--line);animation:pageIn .2s ease}.qs-bug[hidden]{display:none}|.qs-bug{display:grid;gap:10px;margin:12px 6px 6px;padding:14px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--gray) 6%,transparent);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top center;transition:opacity .2s ease,transform .22s cubic-bezier(.2,.8,.2,1)}.qs-bug.in{opacity:1;transform:none}.qs-bug[hidden]{display:none})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 23:02:58] OK   /replace(index.css|.qs-bug{margin:0 6px 6px;padding:12px 0 0;gap:10px}|)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 23:02:58] OK   /replace(index.css|@media (prefers-reduced-motion:reduce) and (min-width:99999px){.qs-bug{animation:none}}|)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 23:02:59] OK   /replace(index.css|.qs-bi{box-sizing:border-box;width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--mono);font:500 16px/1.4 var(--font);outline:0}|.qs-bi{box-sizing:border-box;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--mono);font:500 16px/1.4 var(--font);outline:0;transition:border-color .15s ease,box-shadow .15s ease})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 23:02:59] OK   /replace(index.css|.qs-bi:focus{border-color:var(--gray)}|.qs-bi:focus{border-color:var(--mono);box-shadow:0 0 0 3px color-mix(in srgb,var(--mono) 10%,transparent)})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 23:03:00] OK   /replace(index.css|.qs-bt{height:132px;|.qs-bt{height:104px;)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 23:03:00] OK   /replace(index.css|.qs-bs{padding:8px 16px}|.qs-bs{padding:9px 18px;border-radius:10px;border-color:var(--mono);background:var(--mono);color:var(--bg)}.qs-bs:hover{border-color:var(--mono);opacity:.88})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 23:03:01] OK   /replace(index.css|select.qs-bi{-webkit-appearance:none;|select.qs-bi{order:-1;-webkit-appearance:none;)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 23:03:01] OK   /replace(index.css|.qs-bm{margin-top:2px}.qs-bc{margin-left:12px}.qs-bn{padding:0 12px}|.qs-bm{margin-top:2px}.qs-bc{margin-left:2px}.qs-bn{padding:0 2px})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 23:03:02] OK   /append(index.css|.qb-omni .qb-ic[data-a="reload"]{overflow:hidden;transition:width .24s cubic-bezier(.2,.8,.2,1),margin .24s cubic-bezier(.2,.8,.2,1),opacity .18s ease,transform .24s cubic-bezier(.2,.8,.2,1)!important}.qb-omni .qb-ic[data-a="reload"].qb-off{width:0!important;margin-left:-2px;opacity:0;transform:scale(.4);pointer-events:none})
+    -> Appended to index.css
+[2026-12-02 23:03:02] DONE /auto(1)
+    -> 17/17 applied
+[2026-12-02 23:05:42] RUN  /auto(1)
+    -> 3 planner command(s)
+[2026-12-02 23:05:43] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261202_230543.js
+[2026-12-02 23:05:43] OK   /replace(index.js|['Search', '/', 'Ctrl K'], ['Panels', 'H', 'U', ',']];|['Search', '/', 'Ctrl K', 'Cmd K'], ['History', 'H'], ['Transfer', 'U'], ['Settings', ','], ['Close or cancel', 'Esc']];)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 23:05:44] OK   /replace(index.js|if (e.ctrlKey && e.key.toLowerCase() === 'k') {|if (e.key.toLowerCase() === 'k') {)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 23:05:45] OK   /replace(index.js|r: reloadWorld, p: flip,|r: () => { if (ent(cur()).k !== 'universe') reloadWorld(); }, p: flip,)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 23:05:45] DONE /auto(1)
+    -> 3/3 applied
