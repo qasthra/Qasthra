@@ -7312,3 +7312,13 @@
     -> Replaced 1 occurrence(s) in index.js
 [2026-12-02 21:52:13] DONE /auto(1)
     -> 20/20 applied
+[2026-12-02 22:18:11] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-12-02 22:18:12] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261202_221812.js
+[2026-12-02 22:18:13] OK   /replace(index.js|if (noLoad) { qStop(); return; } const e = ent(w); if (e.k === 'universe') { qTok++; qSeen = ''; window.QST = null; $('.qb-ov', s).innerHTML = ''; return; } qOpen(e); };|const e = ent(w); if (e.k === 'universe') { qTok++; qSeen = ''; window.QST = null; $('.qb-ov', s).innerHTML = ''; return; } if (noLoad) { qStop(); return; } qOpen(e); };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 22:18:14] OK   /replace(index.js|window.QBLANK() && !q('.sc'); };|window.QBLANK() && !q('.qb-ov .sc'); };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 22:18:14] DONE /auto(1)
+    -> 2/2 applied
