@@ -1020,27 +1020,27 @@ const FS = [
 ].join('');
 const ball = (cv, S) => {
 const T = window.THREE; let r;
-try { r = new T.WebGLRenderer({ canvas: cv, alpha: true, antialias: false, powerPreference: 'low-power' }); } catch (e) { return; }
-r.setPixelRatio(1); r.setSize(112, 112, false); r.setClearColor(0x000000, 0);
+try { r = new T.WebGLRenderer({ canvas: cv, alpha: true, antialias: true }); } catch (e) { return; }
+r.setPixelRatio(Math.min(window.devicePixelRatio, 2)); r.setSize(128, 128, false); r.setClearColor(0x000000, 0);
 const sc = new T.Scene(), cam = new T.PerspectiveCamera(30, 1, 0.1, 20), grp = new T.Group();
 cam.position.z = 4.6; sc.add(grp);
 const U = { uA: { value: 0 }, uT: { value: 0 }, uC: { value: new T.Color(0xf2f2f4) } };
 const mat = new T.ShaderMaterial({ uniforms: U, transparent: true, depthWrite: false, vertexShader: VS, fragmentShader: FS });
-grp.add(new T.Mesh(new T.SphereGeometry(1, 32, 24), mat));
-const P = [], N = 40, V = (x, y, z) => new T.Vector3(x, y, z), TAU = Math.PI * 2;
+grp.add(new T.Mesh(new T.SphereGeometry(1, 64, 48), mat));
+const P = [], N = 72, V = (x, y, z) => new T.Vector3(x, y, z), TAU = Math.PI * 2;
 for (let la = -60; la <= 60; la += 30) { const y = Math.sin(la * Math.PI / 180), q = Math.cos(la * Math.PI / 180); for (let i = 0; i < N; i++) { const u = i / N * TAU, w = (i + 1) / N * TAU; P.push(V(q * Math.cos(u), y, q * Math.sin(u)), V(q * Math.cos(w), y, q * Math.sin(w))); } }
 for (let lo = 0; lo < 6; lo++) { const p = lo * Math.PI / 6; for (let i = 0; i < N; i++) { const u = i / N * TAU, w = (i + 1) / N * TAU; P.push(V(Math.cos(u) * Math.cos(p), Math.sin(u), Math.cos(u) * Math.sin(p)), V(Math.cos(w) * Math.cos(p), Math.sin(w), Math.cos(w) * Math.sin(p))); } }
 const lm = new T.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0 });
 const ln = new T.LineSegments(new T.BufferGeometry().setFromPoints(P), lm); ln.scale.setScalar(1.004); grp.add(ln);
 const km = new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0 });
 const rm = new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0, side: T.DoubleSide });
-const kn = new T.Mesh(new T.SphereGeometry(0.13, 24, 16), km), rg = new T.Mesh(new T.RingGeometry(0.27, 0.3, 40), rm);
-const gm = new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0, depthWrite: false }), gl = new T.Mesh(new T.SphereGeometry(0.3, 24, 16), gm); sc.add(gl); sc.add(kn); sc.add(rg);
+const kn = new T.Mesh(new T.SphereGeometry(0.13, 32, 24), km), rg = new T.Mesh(new T.RingGeometry(0.27, 0.3, 64), rm);
+const gm = new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0, depthWrite: false }), gl = new T.Mesh(new T.SphereGeometry(0.3, 32, 24), gm); sc.add(gl); sc.add(kn); sc.add(rg);
 let g = 0, rx = 0, ry = 0, spin = 0, tt = 0, kx = 0, ky = 0, last = performance.now();
 const loop = (now) => {
 if (!document.body.contains(cv)) { r.dispose(); return; }
-requestAnimationFrame(loop); if (document.hidden || document.getElementById('qload') || now - last < 50) return; if (document.activeElement && document.activeElement.closest && document.activeElement.closest('.qb-omni')) { last = now; return; }
-if (!cv.offsetParent) { last = now; return; } const HC = document.documentElement.classList; if (HC.contains('qs-open') ? true : (HC.contains('pop-open') || !!document.querySelector('.qm'))) { last = now; return; } if (!S.act && now - last < 120) return; const dt = Math.min(0.1, (now - last) / 1000), d = dark(); last = now;
+requestAnimationFrame(loop); if (document.hidden || document.getElementById('qload') || now - last < 14) return;
+if (!cv.offsetParent) { last = now; return; } const HC = document.documentElement.classList; if (HC.contains('qs-open') ? true : (HC.contains('pop-open') || !!document.querySelector('.qm'))) { last = now; return; } const dt = Math.min(0.1, (now - last) / 1000), d = dark(); last = now;
 g += (S.act - g) * 0.12; spin += dt * 0.16; tt += dt * 0.5;
 rx += (S.tx - rx) * 0.15; ry += (S.ty - ry) * 0.15; kx += (S.kx - kx) * 0.3; ky += (S.ky - ky) * 0.3;
 U.uA.value = 0; U.uT.value = tt; U.uC.value.setHex(d ? 0xf2f2f4 : 0x1a1a1d);

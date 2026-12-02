@@ -7264,3 +7264,51 @@
     -> Replaced 1 occurrence(s) in sw.js
 [2026-12-02 21:30:05] DONE /auto(1)
     -> 4/4 applied
+[2026-12-02 21:52:03] RUN  /auto(1)
+    -> 20 planner command(s)
+[2026-12-02 21:52:04] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261202_215204.css
+[2026-12-02 21:52:04] OK   /replace(index.css|@property --wa{syntax:"<angle>";inherits:false;initial-value:0deg} .qb-stage{z-index:1} .wb::before,.wb::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none} .wb::before{--wa:169deg;background:conic-gradient(from var(--wa) at 50% calc(43% - var(--r1)),transparent 0deg,color-mix(in srgb,var(--mono) 18%,transparent) 5deg,color-mix(in srgb,var(--mono) 95%,transparent) 11deg,color-mix(in srgb,var(--mono) 18%,transparent) 17deg,transparent 24deg,transparent 360deg);-webkit-mask-image:radial-gradient(circle var(--r1) at 50% calc(43% - var(--r1)),transparent 0,transparent 94%,#000 99.3%,transparent 100%);mask-image:radial-gradient(circle var(--r1) at 50% calc(43% - var(--r1)),transparent 0,transparent 94%,#000 99.3%,transparent 100%);animation:wl-t 4s ease-in-out infinite alternate} .wb::after{--wa:-11deg;background:conic-gradient(from var(--wa) at 50% calc(59% + var(--r2h)),transparent 0deg,color-mix(in srgb,var(--mono) 14%,transparent) 5deg,color-mix(in srgb,var(--mono) 80%,transparent) 11deg,color-mix(in srgb,var(--mono) 14%,transparent) 17deg,transparent 24deg,transparent 360deg);-webkit-mask-image:radial-gradient(ellipse var(--r2) var(--r2h) at 50% calc(59% + var(--r2h)),transparent 0,transparent 93%,#000 98.4%,transparent 100%);mask-image:radial-gradient(ellipse var(--r2) var(--r2h) at 50% calc(59% + var(--r2h)),transparent 0,transparent 93%,#000 98.4%,transparent 100%);animation:wl-b 4s ease-in-out -2s infinite alternate-reverse} @keyframes wl-t{from{--wa:124deg}to{--wa:214deg}} @keyframes wl-b{from{--wa:-50deg}to{--wa:30deg}} :root[data-motion="reduce"] .wb::before,:root[data-motion="reduce"] .wb::after{animation:none} @media (prefers-reduced-motion:reduce) and (min-width:99999px){.wb::before,.wb::after{animation:none}}|.qb-stage{z-index:1})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 21:52:04] OK   /replace(index.css|.wb::before,.wb::after{display:none!important;animation:none!important}|)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 21:52:05] OK   /replace(index.css|@media (prefers-reduced-motion:reduce) and (min-width:99999px){.wt i{animation:none;transform:rotate(45deg)}.wl i{animation:none;transform:rotate(39deg)}}|)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 21:52:05] OK   /replace(index.css|width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E|width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='3' stitchTiles='stitch'/%3E)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 21:52:06] OK   /replace(index.css|%3Crect width='160' height='160' filter='url(%23n)' opacity='.06'/%3E|%3Crect width='200' height='200' filter='url(%23n)' opacity='.07'/%3E)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 21:52:06] OK   /replace(index.css|transparent 0,transparent 55%,color-mix(in srgb,var(--mono) 7%,transparent) 82%,color-mix(in srgb,var(--mono) 24%,transparent) 97%,color-mix(in srgb,var(--mono) 70%,transparent) 99.3%,transparent 100%|transparent 0,transparent 55%,color-mix(in srgb,var(--mono) 1.5%,transparent) 68%,color-mix(in srgb,var(--mono) 7%,transparent) 82%,color-mix(in srgb,var(--mono) 13%,transparent) 91%,color-mix(in srgb,var(--mono) 24%,transparent) 97%,color-mix(in srgb,var(--mono) 45%,transparent) 98.8%,color-mix(in srgb,var(--mono) 70%,transparent) 99.4%,color-mix(in srgb,var(--mono) 22%,transparent) 99.8%,transparent 100%)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 21:52:07] OK   /replace(index.css|transparent 0,transparent 70%,color-mix(in srgb,var(--gray) 14%,transparent) 90%,color-mix(in srgb,var(--gray) 34%,transparent) 98.4%,transparent 100%|transparent 0,transparent 70%,color-mix(in srgb,var(--gray) 5%,transparent) 80%,color-mix(in srgb,var(--gray) 14%,transparent) 90%,color-mix(in srgb,var(--gray) 24%,transparent) 96%,color-mix(in srgb,var(--gray) 34%,transparent) 98.4%,color-mix(in srgb,var(--gray) 10%,transparent) 99.4%,transparent 100%)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 21:52:07] OK   /replace(index.css|transparent 0,transparent 94%,#000 99.3%,transparent 100%|transparent 0,transparent 94%,rgba(0,0,0,.18) 97.5%,rgba(0,0,0,.6) 99%,#000 99.4%,rgba(0,0,0,.25) 99.8%,transparent 100%)
+    -> Replaced 2 occurrence(s) in index.css
+[2026-12-02 21:52:08] OK   /replace(index.css|transparent 0,transparent 93%,#000 98.4%,transparent 100%|transparent 0,transparent 93%,rgba(0,0,0,.18) 96.8%,rgba(0,0,0,.6) 98.1%,#000 98.5%,rgba(0,0,0,.25) 99.1%,transparent 100%)
+    -> Replaced 2 occurrence(s) in index.css
+[2026-12-02 21:52:08] OK   /replace(index.css|conic-gradient(from 124deg,transparent 0deg,color-mix(in srgb,var(--mono) 18%,transparent) 5deg,color-mix(in srgb,var(--mono) 95%,transparent) 11deg,color-mix(in srgb,var(--mono) 18%,transparent) 17deg,transparent 24deg,transparent 360deg)|conic-gradient(from 124deg,transparent 0deg,color-mix(in srgb,var(--mono) 2.7%,transparent) 2deg,color-mix(in srgb,var(--mono) 18%,transparent) 5deg,color-mix(in srgb,var(--mono) 56%,transparent) 8deg,color-mix(in srgb,var(--mono) 95%,transparent) 11deg,color-mix(in srgb,var(--mono) 56%,transparent) 14deg,color-mix(in srgb,var(--mono) 18%,transparent) 17deg,color-mix(in srgb,var(--mono) 2.7%,transparent) 20deg,transparent 24deg,transparent 360deg))
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 21:52:09] OK   /replace(index.css|conic-gradient(from -50deg,transparent 0deg,color-mix(in srgb,var(--mono) 14%,transparent) 5deg,color-mix(in srgb,var(--mono) 80%,transparent) 11deg,color-mix(in srgb,var(--mono) 14%,transparent) 17deg,transparent 24deg,transparent 360deg)|conic-gradient(from -50deg,transparent 0deg,color-mix(in srgb,var(--mono) 2.1%,transparent) 2deg,color-mix(in srgb,var(--mono) 14%,transparent) 5deg,color-mix(in srgb,var(--mono) 47%,transparent) 8deg,color-mix(in srgb,var(--mono) 80%,transparent) 11deg,color-mix(in srgb,var(--mono) 47%,transparent) 14deg,color-mix(in srgb,var(--mono) 14%,transparent) 17deg,color-mix(in srgb,var(--mono) 2.1%,transparent) 20deg,transparent 24deg,transparent 360deg))
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-02 21:52:09] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261202_215209.js
+[2026-12-02 21:52:09] OK   /replace(index.js|antialias: false, powerPreference: 'low-power' });|antialias: true });)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 21:52:09] OK   /replace(index.js|r.setPixelRatio(1); r.setSize(112, 112, false);|r.setPixelRatio(Math.min(window.devicePixelRatio, 2)); r.setSize(128, 128, false);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 21:52:10] OK   /replace(index.js|new T.SphereGeometry(1, 32, 24)|new T.SphereGeometry(1, 64, 48))
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 21:52:10] OK   /replace(index.js|const P = [], N = 40,|const P = [], N = 72,)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 21:52:11] OK   /replace(index.js|new T.SphereGeometry(0.13, 24, 16)|new T.SphereGeometry(0.13, 32, 24))
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 21:52:11] OK   /replace(index.js|new T.RingGeometry(0.27, 0.3, 40)|new T.RingGeometry(0.27, 0.3, 64))
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 21:52:12] OK   /replace(index.js|new T.SphereGeometry(0.3, 24, 16)|new T.SphereGeometry(0.3, 32, 24))
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 21:52:12] OK   /replace(index.js|now - last < 50) return; if (document.activeElement && document.activeElement.closest && document.activeElement.closest('.qb-omni')) { last = now; return; }|now - last < 14) return;)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 21:52:13] OK   /replace(index.js| if (!S.act && now - last < 120) return;|)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-02 21:52:13] DONE /auto(1)
+    -> 20/20 applied
