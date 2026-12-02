@@ -1,3 +1,87 @@
+(async () => {
+  // ---- encryption (formerly crypt.js): must finish before the app starts ----
+  await (() => {
+  const KEYS = ['hist', 'saved', 'worlds', 'outbox'], P = 'qb:', F = 'enc1.', mem = {}, run = {};
+  let on = false, kp = null, lost = 0;
+  const lg = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const ls = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+  const b64 = (u) => { let s = ''; for (let i = 0; i < u.length; i += 8192) s += String.fromCharCode.apply(null, u.subarray(i, i + 8192)); return btoa(s); };
+  const unb = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+  const rq = (r) => new Promise((ok, no) => { r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
+  const idb = () => new Promise((ok, no) => { const r = indexedDB.open('qcrypt', 1); r.onupgradeneeded = () => r.result.createObjectStore('k'); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
+  const key = (make) => {
+    if (kp) return kp;
+    kp = (async () => {
+      const d = await idb();
+      try {
+        let k = await rq(d.transaction('k').objectStore('k').get('main'));
+        if (!k && make) {
+          k = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+          await rq(d.transaction('k', 'readwrite').objectStore('k').put(k, 'main'));
+        }
+        if (!k) throw new Error('no key');
+        return k;
+      } finally { d.close(); }
+    })();
+    kp.catch(() => { kp = null; });
+    return kp;
+  };
+  const isE = (t) => typeof t === 'string' && t.indexOf(F) === 0;
+  const enc = async (t) => {
+    const k = await key(true), iv = crypto.getRandomValues(new Uint8Array(12));
+    const c = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, k, new TextEncoder().encode(t)));
+    return F + b64(iv) + '.' + b64(c);
+  };
+  const dec = async (t) => {
+    const p = String(t).slice(F.length).split('.'), k = await key(false);
+    return new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unb(p[0]) }, k, unb(p[1])));
+  };
+  // write one stored key encrypted; writes are queued so the newest data always lands last
+  const persist = (k) => {
+    run[k] = (run[k] || Promise.resolve()).then(async () => {
+      if (!on || mem[k] == null) return;
+      const v = await enc(mem[k]);
+      if (on && mem[k] != null) ls(P + k, v);
+    }).catch(() => {});
+  };
+  window.QCRYPT = {
+    get: (k) => (KEYS.indexOf(k) < 0 ? lg(P + k) : mem[k] == null ? null : mem[k]),
+    set: (k, v) => {
+      if (KEYS.indexOf(k) < 0) { ls(P + k, v); return; }
+      mem[k] = v;
+      if (on) persist(k); else ls(P + k, v);
+    },
+    mode: (v) => {
+      on = !!v;
+      KEYS.forEach((k) => { if (mem[k] == null) return; if (on) persist(k); else ls(P + k, mem[k]); });
+    },
+    wipe: () => { KEYS.forEach((k) => { delete mem[k]; }); },
+    e: async (t) => (on && t ? enc(String(t)) : t),
+    d: async (t) => (isE(t) ? dec(t) : t),
+    rows: async (rs) => {
+      for (const r of rs || []) {
+        for (const f of ['title', 'q']) {
+          if (!isE(r[f])) continue;
+          try { r[f] = await dec(r[f]); } catch (e) { r.bad = true; }
+        }
+      }
+    },
+  };
+  return (async () => {
+    try {
+      let m = null;
+      try { m = JSON.parse(lg(P + 'acstatus')); } catch (e) {}
+      on = m === 'Encrypted' || m === 'Private';
+      for (const k of KEYS) {
+        const raw = lg(P + k);
+        if (isE(raw)) { try { mem[k] = await dec(raw); } catch (e) { if (e && (e.message === 'no key' || e.name === 'OperationError')) { lost = 1; try { localStorage.removeItem(P + k); } catch (e2) {} } } } else if (raw != null) mem[k] = raw;
+      }
+      if (on) KEYS.forEach((k) => { if (mem[k] != null && !isE(lg(P + k))) persist(k); });
+    } catch (e) {}
+    window.QCRYPT.lost = lost;
+  })();
+  })();
+  // ---- app ----
 (() => {
   const app = document.getElementById('app');
   if (!app) return;
@@ -1460,3 +1544,29 @@ try { if (navigator.virtualKeyboard) navigator.virtualKeyboard.overlaysContent =
 })();
 ;(() => { const HST = /^https:\/\/[a-z0-9][a-z0-9-]{0,38}\.github\.io(\/[A-Za-z0-9._~\/%?=&#+-]*)?$/; const look = async (t) => { try { if (!window.db) return { why: 'The database is not ready.' }; const r = await window.db.rpc('get_world', { c: t }); return r.error ? { why: 'Lookup failed: ' + String(r.error.message || r.error.code || 'unknown error').slice(0, 120) } : { d: r.data }; } catch (e) { return { why: 'Lookup failed: ' + String((e && e.message) || e).slice(0, 120) }; } }; const lk = (t) => Promise.race([look(t), new Promise((r) => setTimeout(() => r({ why: 'Lookup timed out. Try again.' }), 8000))]); const PEND = new WeakMap(); let N = 0; const mark = (en, x, n) => { if (!en || en.ls !== n) return; const d = x.d; if (d && typeof d.github === 'string' && HST.test(d.github)) { en.wt = String(d.title || '').slice(0, 60); } else { delete en.wt; } if (window.QWT) window.QWT(); }; window.QWORLD = { busy: (en) => !!en && PEND.has(en), pre: (t, en) => { const c = en && PEND.get(en); if (c && c.t === t) return c.p; const n = ++N; if (en) en.ls = n; const p = lk(t).then((x) => { const q = en && PEND.get(en); if (q && q.p === p) PEND.delete(en); mark(en, x, n); return x; }); if (en) PEND.set(en, { t: t, p: p }); return p; }, find: async (o, t, live, en, pre) => { if (!window.QCARD) return false; const x = await (pre || lk(t)); if (!live()) return true; if (x.why) { window.QCARD.show(o, x.why); return true; } const d = x.d; if (!d) return false; if (typeof d.github !== 'string' || !HST.test(d.github)) { window.QCARD.show(o, 'This World has a link that is not allowed.'); return true; } const b = window.QCARD.seo(o); const w = document.createElement('div'); w.className = 'qw'; const f = document.createElement('iframe'); f.className = 'qw-f'; f.title = String(d.title || 'World'); f.setAttribute('sandbox', 'allow-scripts'); f.referrerPolicy = 'no-referrer'; f.src = d.github; w.appendChild(f); b.appendChild(w); return true; } }; })();
 ;(() => { const app = document.getElementById('app'); if (!app) return; const fill = () => { const f = document.getElementById('footSoc'); if (!f || f.firstChild) return; document.querySelectorAll('.nav .nav-soc').forEach((a) => { const c = a.cloneNode(true); c.classList.remove('nav-soc', 'btn-nav'); c.classList.add('foot-soc'); const l = c.querySelector('.menu-label'); if (l) l.remove(); f.appendChild(c); }); }; new MutationObserver(fill).observe(app, { childList: true }); fill(); })();
+})();
+
+// ---- PWA (formerly pwa.js): registers sw.js, reloads when a new version takes over ----
+;(() => {
+  if (!('serviceWorker' in navigator)) return;
+  let had = !!navigator.serviceWorker.controller, calm = true, fresh = false;
+  const idle = () => { calm = false; };
+  ['pointerdown', 'keydown', 'touchstart'].forEach(t => window.addEventListener(t, idle, { passive: true }));
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!had) { had = true; return; }
+    if (document.hidden) { location.reload(); return; }
+    if (calm) { location.reload(); return; }
+    fresh = true;
+  });
+  const reg = () => {
+    navigator.serviceWorker.register('sw.js', { scope: './', updateViaCache: 'none' }).then(r => { window.addEventListener('online', () => { r.update().catch(() => {}); });
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) return;
+        calm = true;
+        if (fresh) { location.reload(); return; }
+        r.update().catch(() => {});
+      });
+    }).catch(() => {});
+  };
+  if (document.readyState === 'complete') reg(); else window.addEventListener('load', reg);
+})();
