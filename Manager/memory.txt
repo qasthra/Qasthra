@@ -7144,3 +7144,37 @@
     -> Replaced 1 occurrence(s) in style.css
 [2026-12-02 12:23:50] DONE /auto(1)
     -> 9/9 applied
+[2026-12-02 12:30:03] RUN  /auto(1)
+    -> 13 planner command(s)
+[2026-12-02 12:30:04] OK   [auto] /backup(script.js)
+    -> Backup saved: Materials/Backups/JS/script_20261202_123004.js
+[2026-12-02 12:30:04] OK   /replace(script.js|const au = el('p', 'qd-au', 'Author: ' + x.author), ib = el('button', 'qd-i'); ib.type = 'button'; ib.setAttribute('aria-label', 'Information'); ib.setAttribute('aria-haspopup', 'true'); ib.setAttribute('aria-expanded', 'false'); ib.innerHTML = '<span aria-hidden="true">i</span>'; au.appendChild(ib); sc.appendChild(au);|sc.appendChild(el('p', 'qd-au', 'Author: ' + x.author));)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 12:30:04] OK   /replace(script.js|const h = el('div', 'qd-h');|const ib = el('button', 'qd-i'); ib.type = 'button'; ib.setAttribute('aria-label', 'Information'); ib.setAttribute('aria-haspopup', 'true'); ib.setAttribute('aria-expanded', 'false'); ib.innerHTML = '<span aria-hidden="true">i</span>'; const h = el('div', 'qd-h');)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 12:30:05] OK   /replace(script.js|if (can) h.appendChild(mkVote()); sc.appendChild(h);|if (can) h.appendChild(mkVote()); h.appendChild(ib); sc.appendChild(h);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 12:30:05] OK   [auto] /backup(style.css)
+    -> Backup saved: Materials/Backups/CSS/style_20261202_123005.css
+[2026-12-02 12:30:05] OK   /replace(style.css|.qd-i{display:inline-block;margin:-4px 0 -4px 2px;|.qd-i{flex:none;display:block;margin:2px -6px 0 0;)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 12:30:06] OK   /replace(style.css|font:italic 600 1em/1 Georgia|font:italic 600 14px/1 Georgia)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 12:30:06] OK   /replace(style.css|-webkit-tap-highlight-color:transparent;vertical-align:baseline}|-webkit-tap-highlight-color:transparent})
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 12:30:07] OK   /replace(style.css|.qd-au{margin:2px 0 10px;|.qd-au{margin:2px 0 14px;)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 12:30:07] OK   /replace(style.css|.qd-ds{margin:0 0 12px;|.qd-ds{margin:0 0 16px;)
+    -> Replaced 1 occurrence(s) in style.css
+[2026-12-02 12:30:07] OK   /replace(script.js|const ls = el('div', 'qd-ls'); rows.forEach((x) => ls.appendChild(card(x, can && !x.mine))); const ld0 = p.querySelector('.qd-ld'); if (ld0) ld0.remove(); const old = p.querySelector('.qd-in'); if (old) old.remove(); p.classList.add('qd-r'); p.appendChild(ls); };|if (CACHE.size > 50) CACHE.delete(CACHE.keys().next().value); CACHE.set(t, { at: Date.now(), rows: rows, can: can }); mount(p, rows, can); };)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 12:30:08] OK   /replace(script.js|let rows = null; try { const r = await window.db.rpc('browse_qasdats'|const hit = CACHE.get(t); if (hit && Date.now() - hit.at < TTL) { if (!p.isConnected) return; if (!hit.rows.length) { idle(p); return; } mount(p, hit.rows, hit.can); return; } let rows = null; try { const r = await window.db.rpc('browse_qasdats')
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 12:30:08] OK   /replace(script.js|rows = r.error ? null : r.data; } catch (e) {}|rows = r.error ? null : r.data; } catch (e) {} const okq = Array.isArray(rows);)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 12:30:09] OK   /replace(script.js|if (!rows.length && p.isConnected) { idle(p); return; }|if (!rows.length && p.isConnected) { if (okq) CACHE.set(t, { at: Date.now(), rows: [], can: false }); idle(p); return; })
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 12:30:09] OK   /replace(script.js|const idle = (p) => {|const CACHE = new Map(), TTL = 3600000; (function w() { if (window.db && window.db.auth) window.db.auth.onAuthStateChange(() => CACHE.clear()); else setTimeout(w, 400); })(); const mount = (p, rows, can) => { const ls = el('div', 'qd-ls'); rows.forEach((x) => ls.appendChild(card(x, can && !x.mine))); const ld0 = p.querySelector('.qd-ld'); if (ld0) ld0.remove(); const old = p.querySelector('.qd-in'); if (old) old.remove(); p.classList.add('qd-r'); p.appendChild(ls); }; const idle = (p) => {)
+    -> Replaced 1 occurrence(s) in script.js
+[2026-12-02 12:30:09] DONE /auto(1)
+    -> 13/13 applied
