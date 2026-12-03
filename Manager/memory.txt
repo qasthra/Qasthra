@@ -7516,3 +7516,23 @@
     -> Replaced 1 occurrence(s) in index.css
 [2026-12-03 08:59:08] DONE /auto(1)
     -> 14/14 applied
+[2026-12-03 09:47:40] RUN  /auto(1)
+    -> 6 planner command(s)
+[2026-12-03 09:47:41] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261203_094741.js
+[2026-12-03 09:47:41] OK   /replace(index.js|const ls = el('div', 'sr-l sr-la'); p.classList.add('qd-r');|const ls = el('div', 'sr-l sr-la'); ls.style.setProperty('--n', String(Math.max(1, Math.min(rows.length, 6)))); p.classList.add('qd-r');)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-03 09:47:42] OK   /replace(index.js|if (ok(x.cover_url)) b.appendChild(img('sr-cv', x.cover_url)); const r = el('div', 'sr-r');|b.appendChild(ok(x.cover_url) ? img('sr-cv', x.cover_url) : el('div', 'sr-cv sr-c0')); const r = el('div', 'sr-r');)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-03 09:47:42] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261203_094742.css
+[2026-12-03 09:47:42] OK   /replace(index.css|height:calc((100% - 5 * var(--g,10px)) / 6);|height:calc((100% - (var(--n,6) - 1) * var(--g,10px)) / var(--n,6));)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-03 09:47:43] OK   /replace(index.css|.sr-cv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.18;pointer-events:none}|.sr-cv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.18;pointer-events:none}\n.sr-c0{display:none;background:color-mix(in srgb,var(--gray) 18%,transparent)})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-03 09:47:43] OK   /replace(index.css|width:62cqh;height:62cqh;|width:clamp(40px,62cqh,76px);height:clamp(40px,62cqh,76px);)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-03 09:47:44] OK   /replace(index.css|@container sra (min-height:84px){.sr-a .sr-d{display:-webkit-box}}|@container sra (min-height:84px){.sr-a .sr-d{display:-webkit-box}}\n@container sra (min-height:280px){\n.sr-cv{inset:0 0 auto 0;height:38cqh;opacity:1}\n.sr-c0{display:block}\n.sr-r{flex-direction:column;align-items:center;align-self:stretch;height:100%;gap:0;padding-top:calc(38cqh - clamp(64px,26cqh,168px) / 2);text-align:center}\n.sr-av{width:clamp(64px,26cqh,168px);height:clamp(64px,26cqh,168px);font-size:clamp(26px,10cqh,64px);border-width:3px}\n.sr-tx{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;width:100%;padding:0 4px}\n.sr-tx b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;white-space:normal;overflow-wrap:anywhere;font-size:clamp(18px,min(5.5cqh,7cqw),30px)}\n.sr-tx>span{font-size:clamp(13px,3.6cqh,18px)}\n.sr-a .sr-m{flex-wrap:wrap;justify-content:center;white-space:normal;margin-top:6px;font-size:clamp(12px,3.2cqh,16px)}\n.sr-a .sr-d{display:-webkit-box;-webkit-line-clamp:4;margin-top:8px;font-size:clamp(13px,3.4cqh,17px)}\n})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-03 09:47:44] DONE /auto(1)
+    -> 6/6 applied
