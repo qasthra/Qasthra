@@ -7576,3 +7576,29 @@
     -> Replaced 1 occurrence(s) in index.js
 [2026-12-03 18:14:06] DONE /auto(1)
     -> 1/1 applied
+[2026-12-04 07:55:49] RUN  /auto(1)
+    -> 9 planner command(s)
+[2026-12-04 07:55:49] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_075549.js
+[2026-12-04 07:55:50] OK   /replace(index.js|const wItem = (x) => { const b = el('button', 'sr-i'); b.type = 'button'; const h = el('div', 'sr-h'); if (ok(x.favicon)) h.appendChild(img('sr-fv', x.favicon)); h.appendChild(el('b', 'sr-t', x.title)); b.appendChild(h); if (Array.isArray(x.authors) && x.authors.length) b.appendChild(el('p', 'sr-d sr-by', 'by ' + x.authors.join(', '))); if (x.description) b.appendChild(el('p', 'sr-d', x.description)); const m = el('div', 'sr-m'); m.appendChild(el('span', '', x.coords)); m.appendChild(el('span', 'sr-n', String(x.visits == null ? 0 : x.visits))); b.appendChild(m); b.onclick = () => { if (window.QFIND) window.QFIND.go(x.coords); }; return b; };|const wItem = (x) => { const b = el('button', 'sr-i sr-a'); b.type = 'button'; b.appendChild(el('div', 'sr-cv sr-c0')); const r = el('div', 'sr-r'); r.appendChild(ok(x.favicon) ? img('sr-av', x.favicon) : el('div', 'sr-av', String(x.title == null ? '?' : x.title).charAt(0).toUpperCase())); const tx = el('div', 'sr-tx'); tx.appendChild(el('b', '', x.title)); tx.appendChild(el('span', '', x.coords)); const m = el('div', 'sr-m'); if (Array.isArray(x.authors) && x.authors.length) m.appendChild(el('span', '', 'by ' + x.authors.join(', '))); m.appendChild(el('span', '', String(x.visits == null ? 0 : x.visits) + ' visits')); tx.appendChild(m); if (x.description) tx.appendChild(el('p', 'sr-d', x.description)); r.appendChild(tx); b.appendChild(r); b.onclick = () => { if (window.QFIND) window.QFIND.go(x.coords); }; return b; };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 07:55:50] OK   /replace(index.js|const ls = el('div', 'sr-l'); b.appendChild(ls); paged(ls, rows, (o) => qW(t, o), wItem, (x) => x.coords); };|const ls = el('div', 'sr-l sr-la sr-lw'); ls.style.setProperty('--n', String(Math.max(1, Math.min(rows.length, 6)))); b.appendChild(ls); paged(ls, rows, (o) => qW(t, o), wItem, (x) => x.coords); };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 07:55:50] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261204_075550.css
+[2026-12-04 07:55:51] OK   /replace(index.css|.qd.qd-r>.sr-l{height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding-bottom:24px}|.qd.qd-r>.sr-l,.sc-body>.sr-lw{height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding-bottom:24px})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 07:55:51] OK   /replace(index.css|.sc-body>.sr-l{margin:0;flex:none}|.sc-body>.sr-l{margin:0;flex:none} .sc-body>.sr-lw{position:absolute;inset:0})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 07:55:52] OK   /replace(index.css|.sr-h{display:flex;align-items:center;gap:10px;min-width:0}\n.sr-fv{flex:none;width:20px;height:20px;border-radius:5px;object-fit:cover}\n.sr-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:700 16px/1.25 var(--font)}\n|)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 07:55:52] OK   /replace(index.css|.sr-n{margin-left:auto;font-variant-numeric:tabular-nums;text-align:right}\n.sr-by{margin-top:2px;-webkit-line-clamp:1}\n|)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 07:55:52] OK   /replace(index.js|const mount = (p, rows, can) => {|const ad = () => { const a = el('aside', 'qd-ad', 'Ad space'); a.setAttribute('aria-label', 'Advertisement'); return a; }; const mount = (p, rows, can) => {)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 07:55:53] OK   /replace(index.js|old.remove(); p.classList.add('qd-r'); p.appendChild(ls); };|old.remove(); p.classList.add('qd-r', 'qd-q'); p.appendChild(ad()); p.appendChild(ls); };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 07:55:53] OK   /replace(index.css|.qd.qd-r{display:block;padding:0}|.qd.qd-r{display:block;padding:0} .qd.qd-q{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);align-items:stretch;justify-content:normal} .qd-q>.qd-ls{height:auto;min-height:0} .qd-ad{justify-self:center;align-self:start;display:flex;align-items:center;justify-content:center;width:calc(100% - 2 * var(--sbx,24px));max-width:728px;height:clamp(50px,9vh,90px);margin-top:10px;border:1px dashed var(--line);border-radius:12px;background:color-mix(in srgb,var(--gray) 8%,var(--bg));color:var(--gray);font:600 12px/1 var(--font);letter-spacing:.06em;text-transform:uppercase})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 07:55:53] DONE /auto(1)
+    -> 9/9 applied
