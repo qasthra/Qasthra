@@ -7536,3 +7536,43 @@
     -> Replaced 1 occurrence(s) in index.css
 [2026-12-03 09:47:44] DONE /auto(1)
     -> 6/6 applied
+[2026-12-03 18:12:22] RUN  /auto(1)
+    -> 12 planner command(s)
+[2026-12-03 18:12:22] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261203_181222.css
+[2026-12-03 18:12:22] OK   /replace(index.css|.qd-d{margin:0 0 24px;|.qd-d{margin:0;)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-03 18:12:23] OK   /replace(index.css|.qd-go{min-width:160px;padding:14px 28px} @keyframes qdTilt|@keyframes qdTilt)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-03 18:12:23] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261203_181223.js
+[2026-12-03 18:12:23] OK   /replace(index.js|"><div class="qd-in" hidden><svg class="qd-ic" viewBox="0 0 24 24" width="72" height="72" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><h3 class="qd-t">Empty</h3><p class="qd-d">Qastdat is empty for your search. No one has contributed, be the first!</p><button class="btn btn-second qd-go" type="button">' + (window.QGUEST && window.QGUEST.on() ? 'Upgrade' : 'Contribute') + '</button></div>'; return p; };|">' + emptyHtml('Qastdat is empty for your search. No one has contributed, be the first!', true); return p; };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-03 18:12:24] OK   /replace(index.js|const el = (t, c, s) => { const n = document.createElement(t); if (c) n.className = c; if (s != null) n.textContent = s; return n; }; const chev|const emptyHtml = (d, h) => '<div class="qd-in"' + (h ? ' hidden' : '') + '><svg class="qd-ic" viewBox="0 0 24 24" width="72" height="72" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><h3 class="qd-t">Empty</h3><p class="qd-d">' + d + '</p></div>'; const el = (t, c, s) => { const n = document.createElement(t); if (c) n.className = c; if (s != null) n.textContent = s; return n; }; const chev)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-03 18:12:24] OK   /replace(index.js|d.textContent = m; const g = p.querySelector('.qd-go'); if (g) g.remove(); };|d.textContent = m; };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-03 18:12:25] OK   /replace(index.js|b.appendChild(el('div', 'qb-qtext', 'No Worlds found.')); return;|b.insertAdjacentHTML('beforeend', emptyHtml('No Worlds match your search.', false)); return;)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-03 18:12:25] OK   /replace(index.js|closest('.wc-go, .qd-go')|closest('.wc-go'))
+    -> Replaced 2 occurrence(s) in index.js
+[2026-12-03 18:12:25] OK   /replace(index.js|go(b.closest('.wc-card, .qd'), b, f, b.classList.contains('qd-go'))|go(b.closest('.wc-card'), b, f))
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-03 18:12:26] OK   /replace(index.js|const go = async (card, btn, f, only) => {|const go = async (card, btn, f) => {)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-03 18:12:26] OK   /replace(index.js|res = await work(f, only);|res = await work(f);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-03 18:12:27] OK   /replace(index.js|const work = async (f, only) => {|const work = async (f) => {)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-03 18:12:27] OK   /replace(index.js|need(q \p\p (!only && f.name === NAME), only ? 'Only a file named exactly ' + QNAME + ' is accepted here.' : 'Only a file named exactly ' + NAME + ' or ' + QNAME + ' is accepted.');|need(q \p\p f.name === NAME, 'Only a file named exactly ' + NAME + ' or ' + QNAME + ' is accepted.');)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-03 18:12:27] DONE /auto(1)
+    -> 12/12 applied
+[2026-12-03 18:14:03] RUN  /auto(1)
+    -> 1 planner command(s)
+[2026-12-03 18:14:05] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261203_181405.js
+[2026-12-03 18:14:06] OK   /replace(index.js|emptyHtml('Qastdat is empty for your search. No one has contributed, be the first!', true)|emptyHtml('No Qastdat match your search.', true))
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-03 18:14:06] DONE /auto(1)
+    -> 1/1 applied
