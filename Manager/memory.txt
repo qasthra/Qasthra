@@ -7961,3 +7961,21 @@
     -> Replaced 1 occurrence(s) in index.css
 [2026-12-04 16:51:16] DONE /auto(1)
     -> 1/1 applied
+[2026-12-04 17:39:43] RUN  /auto(1)
+    -> 6 planner command(s)
+[2026-12-04 17:39:43] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_173943.js
+[2026-12-04 17:39:44] OK   /replace(index.js|const p = /^x[sg]-/.test(x[0]);|const p = x[0] !== 'mono';)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 17:39:44] OK   /replace(index.js|if (/^x[sg]-/.test(v)) {|if (v !== 'mono') {)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 17:39:45] OK   /replace(index.js|const PRE = /^x[sg]-/;|const PRE = /^(?!mono$)[a-z]/;)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 17:39:45] OK   /replace(index.js|const accRow = () => { const cur = get('accent');|const accRow = () => { const cur = html.dataset.accent || 'mono';)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 17:39:46] OK   /replace(index.js|accent: ACC.some((x) => x[0] === s.accent) ? s.accent : 'mono'|accent: ACC.some((x) => x[0] === s.accent) && window.QPLAN && window.QPLAN.pro() ? s.accent : 'mono')
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 17:39:46] OK   /replace(index.js|if (b.isConnected && b.dataset.v !== car._c) { car._c = b.dataset.v; b.click(); }|if (b.isConnected && b.dataset.v !== car._c) { car._c = b.dataset.v; if (!b.dataset.p || (window.QPLAN && window.QPLAN.pro())) b.click(); })
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 17:39:46] DONE /auto(1)
+    -> 6/6 applied
