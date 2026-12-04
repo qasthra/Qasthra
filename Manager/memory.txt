@@ -8009,3 +8009,35 @@
     -> Appended to index.css
 [2026-12-04 18:15:14] DONE /auto(1)
     -> 10/10 applied
+[2026-12-04 18:25:42] RUN  /auto(1)
+    -> 12 planner command(s)
+[2026-12-04 18:25:43] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_182543.js
+[2026-12-04 18:25:43] OK   /replace(index.js|if(window.QCOS)body.appendChild(window.QCOS.btn(d,st,paint,function(){if(window.QPFCHK)window.QPFCHK()}));|)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 18:25:43] OK   /replace(index.js|bd.appendChild(rm)}sh=sheet('Photo',bd)}|bd.appendChild(rm)}if(window.QCOS)bd.appendChild(window.QCOS.grid(kind==='cover'?['banner']:['avatar','frame'],d,st,paint,function(){if(window.QPFCHK)window.QPFCHK()}));sh=sheet('Photo',bd)})
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 18:25:44] OK   /replace(index.js|const open = (d, st, repaint, changed) => {|const grid = (kinds, d, st, repaint, changed) => { const o0 = { frame_id: d.frame_id || null, avatar_preset: d.avatar_preset || null, banner_preset: d.banner_preset || null }; const sel = Object.assign({}, st.cos || o0); const root = mk('div', 'cos-pk'); const draw = (cat) => { const sh = root.closest('.pfx-sh'), y = sh ? sh.scrollTop : 0; root.textContent = ''; if (cat === null) { root.appendChild(mk('p', 'pfx-hint', 'Loading...')); return; } if (!cat) { root.appendChild(mk('p', 'pfx-hint', 'Could not load your unlocks. Try again later.')); return; } const mg = mk('p', 'pfx-hint cos-mg', cat.pro ? 'Premium: everything is unlocked.' : 'You have ' + cat.partners + ' partner' + (cat.partners === 1 ? '' : 's') + ' and ' + cat.contributions + ' contribution' + (cat.contributions === 1 ? '' : 's') + '.'); mg.setAttribute('aria-live', 'polite'); root.appendChild(mg); kinds.forEach((tab) => { const sec = mk('div', 'cos-sec'), key = KEY[tab], gr = mk('div', 'cos-gr cos-g-' + tab); sec.appendChild(mk('b', 'cos-st', tab === 'frame' ? 'Frames' : tab === 'avatar' ? 'Avatars' : 'Banners')); [{ id: null }].concat(cat.items.filter((i) => i.kind === tab)).forEach((it) => { const b = mk('button', 'cos-t'), th = mk('span', 'cos-th'), nm = it.id ? NM[tab][parseInt(it.id.slice(1), 10) - 1] : 'None', lk = it.id && !it.ok; b.type = 'button'; b.setAttribute('aria-pressed', String((sel[key] || null) === it.id)); b.setAttribute('aria-label', nm + (lk ? ' (locked)' : '')); if (lk) b.className += ' cos-lk'; if (!it.id) th.textContent = 'None'; else if (tab === 'frame') { th.className += ' cos-thf'; const fr = frame(it.id); if (fr) th.appendChild(fr); } else th.style.backgroundImage = img(uri(tab, it.id)); b.appendChild(th); b.appendChild(mk('span', 'cos-n', nm)); if (lk) { const k = mk('span', 'cos-k'); k.innerHTML = LOCK; b.appendChild(k); } b.onclick = () => { if (lk) { mg.textContent = nm + ': ' + need(it) + '.'; return; } sel[key] = it.id; st.cos = KS.every((k) => (sel[k] || null) === (o0[k] || null)) ? null : Object.assign({}, sel); repaint(); changed(); draw(cat); }; gr.appendChild(b); }); sec.appendChild(gr); root.appendChild(sec); }); if (sh) sh.scrollTop = y; }; draw(null); (async () => { let cat; try { const r = await window.db.rpc('cos_list'); cat = r.error || !r.data ? false : r.data; } catch (e) { cat = false; } draw(cat); })(); return root; };\n/*QDEL*/const open = (d, st, repaint, changed) => {)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 18:25:44] OK   /replace(index.js|window.QCOS = { uri: uri, btn: (d, st, repaint, changed) => { const b = mk('button', 'btn btn-second pfx-b pfx-rm', 'Frame, avatar and banner'); b.type = 'button'; b.onclick = () => open(d, st, repaint, changed); return b; }, show:|\nwindow.QCOS = { uri: uri, grid: grid, frame: frame, show:)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 18:25:45] OK   /delete(index.js|/*QDEL*/)
+    -> Deleted 1 line(s) from index.js
+[2026-12-04 18:25:45] OK   /replace(index.js|P.ca=P.cc=P.cd=P.ct=0;P.busy=0;|P.ca=P.cc=P.cd=P.ct=P.cf=0;P.busy=0;)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 18:25:46] OK   /replace(index.js|av.style.backgroundImage='';av.classList.remove('has-img')}|av.style.backgroundImage='';av.classList.remove('has-img');var fo=av.querySelector('.cos-fr');if(fo)fo.remove()})
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 18:25:46] OK   /replace(index.js|av.classList.toggle('has-img',!!a);ct.style|av.classList.toggle('has-img',!!a);var fo=av.querySelector('.cos-fr');if(fo)fo.remove();if(P.cf&&window.QCOS){var fn=window.QCOS.frame(P.cf);if(fn)av.appendChild(fn)}ct.style)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 18:25:47] OK   /replace(index.js|P.cc=ok(x.data.cover_url);if(window.QCOS){|P.cc=ok(x.data.cover_url);P.cf=x.data.frame_id||null;if(window.QCOS){)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 18:25:47] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261204_182547.css
+[2026-12-04 18:25:47] OK   /replace(index.css|.pfx-eav>.cos-fr,.cos-pva>.cos-fr{inset:-4px}|.pfx-eav>.cos-fr{inset:-4px})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 18:25:48] OK   /replace(index.css|.cos-bd{gap:12px}.cos-pv{margin-bottom:34px}.cos-pvb{position:relative;height:110px;border-radius:12px;background:var(--line) center/cover no-repeat}.cos-pva{position:absolute;left:14px;bottom:-30px;width:72px;height:72px;border-radius:50%;border:4px solid var(--bg);background:var(--line) center/cover no-repeat}.cos-tabs{display:flex;gap:6px;padding:3px;border:1px solid var(--line);border-radius:12px}.cos-tab{flex:1;min-height:36px;border:0;border-radius:9px;background:none;color:var(--gray);font:inherit;font-weight:700;cursor:pointer}.cos-tab[aria-pressed="true"]{background:var(--mono);color:var(--mono-ink)}.cos-mg{min-height:18px}|.cos-pk{display:flex;flex-direction:column;gap:12px}.cos-sec+.cos-sec{margin-top:32px}.cos-st{display:block;margin-bottom:10px;font:700 13px/1.2 var(--font);color:var(--gray)}.cos-mg{min-height:18px})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 18:25:48] OK   /replace(index.css|.qs-card .qs-av{flex:none;width:52px;height:52px;font-size:18px}|.qs-card .qs-av{flex:none;position:relative;width:52px;height:52px;font-size:18px}.qs-av>.cos-fr{inset:-2px}.qs-av.has-img>.cos-fr svg{display:block})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 18:25:48] DONE /auto(1)
+    -> 12/12 applied
