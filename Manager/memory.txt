@@ -8163,3 +8163,25 @@
     -> Replaced 1 occurrence(s) in index.js
 [2026-12-04 20:24:29] DONE /auto(1)
     -> 6/6 applied
+[2026-12-04 20:46:15] RUN  /auto(1)
+    -> 7 planner command(s)
+[2026-12-04 20:46:16] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_204616.js
+[2026-12-04 20:46:16] OK   /replace(index.js|'Premium only'|'Premium')
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:46:16] OK   /replace(index.js|const P = { sun: |const P = { fx: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>', sun: )
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:46:17] OK   /replace(index.js|music: '1', vol: '8'|music: '1', fx: '1', vol: '8')
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:46:17] OK   /replace(index.js|Motion: 'Animations.',|Motion: 'Animations.', Effects: 'Button sounds.',)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:46:18] OK   /replace(index.js|th()), accRow()|th()), tog('fx', 'Effects', 'fx', get('fx') === '1'), accRow())
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:46:18] OK   /append(index.js|(() => { const AC = window.AudioContext || window.webkitAudioContext; let cx = null, lt = 0; const enabled = () => { try { return !(window.QSET && window.QSET.get('fx') === '0'); } catch (e) { return true; } }; const ctx = () => { if (!AC) return null; if (!cx) { try { cx = new AC(); } catch (e) { return null; } } if (cx.state === 'suspended') { try { cx.resume(); } catch (e) {} } return cx; }; const tone = (c, f, t, d, type, g, f2) => { const o = c.createOscillator(), v = c.createGain(); o.type = type; o.frequency.setValueAtTime(f, t); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + d); v.gain.setValueAtTime(0.0001, t); v.gain.exponentialRampToValueAtTime(g, t + 0.008); v.gain.exponentialRampToValueAtTime(0.0001, t + d); o.connect(v); v.connect(c.destination); o.start(t); o.stop(t + d + 0.03); }; const FX = { tap: (c, t) => tone(c, 520, t, 0.07, 'sine', 0.08, 380), on: (c, t) => { tone(c, 440, t, 0.09, 'triangle', 0.09); tone(c, 660, t + 0.07, 0.12, 'triangle', 0.09); }, off: (c, t) => { tone(c, 660, t, 0.09, 'triangle', 0.09); tone(c, 440, t + 0.07, 0.12, 'triangle', 0.09); }, ok: (c, t) => { [523, 659, 784].forEach((f, i) => tone(c, f, t + i * 0.07, 0.14, 'sine', 0.08)); }, err: (c, t) => { tone(c, 220, t, 0.16, 'square', 0.05, 150); tone(c, 165, t + 0.12, 0.2, 'square', 0.05, 110); } }; const play = (n, force) => { if (!force && !enabled()) return; const now = Date.now(); if (now - lt < 40) return; lt = now; const c = ctx(); if (!c || !FX[n]) return; try { FX[n](c, c.currentTime + 0.005); } catch (e) {} }; window.QFX = { play: play }; document.addEventListener('click', (e) => { const t = e.target && e.target.closest ? e.target.closest('button,a,[role=button],[role=switch],[role=radio],[role=tab],[data-tr],[data-do],.qs-hit') : null; if (!t || t.disabled || t.getAttribute('aria-disabled') === 'true') return; const row = t.closest('[data-tr]'); const sw = t.getAttribute('role') === 'switch' ? t : (row ? row.querySelector('[role=switch]') : null); if (sw) { play(sw.getAttribute('aria-checked') === 'true' ? 'off' : 'on', row && row.dataset.tr === 'fx'); return; } play('tap'); }, true); const bad = /fail|error|wrong|could not|couldn't|invalid|denied|try again|not allowed|crash/i; const seen = new WeakMap(); const toastFx = (el) => { if (!el || !el.className || typeof el.className !== 'string' || !/toast/i.test(el.className) || !el.classList.contains('on')) return; const k = el.textContent || ''; if (!k || seen.get(el) === k + el.className) return; seen.set(el, k + el.className); play(bad.test(k) ? 'err' : 'ok'); }; try { new MutationObserver((ms) => { ms.forEach((m) => { if (m.type === 'attributes') toastFx(m.target); else m.addedNodes.forEach((n) => { if (n.nodeType === 1) toastFx(n); }); }); }).observe(document.documentElement, { attributes: true, attributeFilter: ['class'], childList: true, subtree: true }); } catch (e) {} })();)
+    -> Appended to index.js
+[2026-12-04 20:46:18] OK   [auto] /backup(index.html)
+    -> Backup saved: Materials/Backups/HTML/index_20261204_204618.html
+[2026-12-04 20:46:19] OK   /replace(index.html|index.js?v=3|index.js?v=4)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-04 20:46:19] DONE /auto(1)
+    -> 7/7 applied
