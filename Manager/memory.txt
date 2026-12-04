@@ -8041,3 +8041,29 @@
     -> Replaced 1 occurrence(s) in index.css
 [2026-12-04 18:25:48] DONE /auto(1)
     -> 12/12 applied
+[2026-12-04 18:31:44] OK   /find(index.js|window.QCOS.grid)
+    -> 1 match(es) for 'window.QCOS.grid'
+[2026-12-04 18:31:45] OK   /find(index.js|QDEL)
+    -> 0 match(es) for 'QDEL'
+[2026-12-04 18:34:11] RUN  /auto(1)
+    -> 5 planner command(s)
+[2026-12-04 18:34:12] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_183412.js
+[2026-12-04 18:34:12] OK   /replace(index.js|b.appendChild(ok(x.cover_url) ? img('sr-cv', x.cover_url) : el('div', 'sr-cv sr-c0')); const r = el('div', 'sr-r'); r.appendChild(ok(x.avatar_url) ? img('sr-av', x.avatar_url) : el('div', 'sr-av', String(x.username).charAt(0).toUpperCase())); const tx = el('div', 'sr-tx'); if (x.full_name)|const qc = window.QCOS, bp = qc ? qc.uri('banner', x.banner_preset) : '', ap = qc ? qc.uri('avatar', x.avatar_preset) : ''; let cvn, avn; if (bp) { cvn = el('div', 'sr-cv'); cvn.style.background = 'center/cover no-repeat url("' + bp + '")'; } else cvn = ok(x.cover_url) ? img('sr-cv', x.cover_url) : el('div', 'sr-cv sr-c0'); b.appendChild(cvn); const r = el('div', 'sr-r'); if (ap) { avn = el('div', 'sr-av'); avn.style.background = 'center/cover no-repeat url("' + ap + '")'; } else avn = ok(x.avatar_url) ? img('sr-av', x.avatar_url) : el('div', 'sr-av', String(x.username).charAt(0).toUpperCase()); const fr = qc ? qc.frame(x.frame_id) : null; if (fr) { const wr = el('div', 'sr-avw'); wr.appendChild(avn); wr.appendChild(fr); r.appendChild(wr); } else r.appendChild(avn); const tx = el('div', 'sr-tx'); if (x.full_name))
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 18:34:12] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261204_183412.css
+[2026-12-04 18:34:13] OK   /replace(index.css|.sr-r{position:relative;display:flex;align-items:center;gap:12px;width:100%;min-width:0}|.sr-r{position:relative;display:flex;align-items:center;gap:12px;width:100%;min-width:0}.sr-avw{position:relative;flex:none;display:flex}.sr-avw>.cos-fr{inset:0})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 18:34:13] OK   [auto] /backup(index.html)
+    -> Backup saved: Materials/Backups/HTML/index_20261204_183413.html
+[2026-12-04 18:34:13] OK   /replace(index.html|<script src="index.js"></script>|<script src="index.js?v=2"></script>)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-04 18:34:14] OK   /replace(index.html|<link rel="stylesheet" href="index.css">|<link rel="stylesheet" href="index.css?v=2">)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-04 18:34:14] OK   [auto] /backup(service.js)
+    -> Backup saved: Materials/Backups/JS/service_20261204_183414.js
+[2026-12-04 18:34:14] OK   /replace(service.js|const CACHE = 'qasthra-offline-v17';|const CACHE = 'qasthra-offline-v18';)
+    -> Replaced 1 occurrence(s) in service.js
+[2026-12-04 18:34:14] DONE /auto(1)
+    -> 5/5 applied
