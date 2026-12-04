@@ -8099,3 +8099,31 @@
     -> Replaced 1 occurrence(s) in service.js
 [2026-12-04 18:45:05] DONE /auto(1)
     -> 10/10 applied
+[2026-12-04 20:13:52] RUN  /auto(1)
+    -> 10 planner command(s)
+[2026-12-04 20:13:52] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261204_201352.css
+[2026-12-04 20:13:53] OK   /replace(index.css|.qa-lk{display:none;position:absolute;top:6px;right:6px;width:20px;height:20px;place-items:center;|.qa-lk{display:none;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:30px;height:30px;place-items:center;)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 20:13:53] OK   /replace(index.css|.qa-lk svg{width:12px;height:12px}|.qa-lk svg{width:16px;height:16px})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 20:13:53] OK   /replace(index.css|.cos-k{position:absolute;top:6px;right:8px;display:grid;place-items:center;width:20px;height:20px;|.cos-w{position:relative;display:grid;place-items:center}.cos-g-banner .cos-w{width:100%}.cos-k svg{width:16px;height:16px}.cos-k{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:30px;height:30px;)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 20:13:54] OK   /replace(index.css|.cos-mg{min-height:18px}|.cos-mg{min-height:18px;text-align:center})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 20:13:54] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_201354.js
+[2026-12-04 20:13:54] OK   /replace(index.js|b.appendChild(th); b.appendChild(mk('span', 'cos-n', nm)); if (lk) { const k = mk('span', 'cos-k'); k.innerHTML = LOCK; b.appendChild(k); }|const w = mk('span', 'cos-w'); w.appendChild(th); if (lk) { const k = mk('span', 'cos-k'); k.innerHTML = LOCK; w.appendChild(k); } b.appendChild(w); b.appendChild(mk('span', 'cos-n', nm));)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:13:55] OK   /replace(index.js|function sheet(title,body,onSave){|function sheet(title,body,onSave,lbl){)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:13:55] OK   /replace(index.js|cx=mk('button','pfx-link','Cancel'),sv=mk('button','pfx-link pfx-sv','Save');|cx=mk('button','pfx-link','Cancel'),sv=mk('button','pfx-link pfx-sv',lbl\p\p'Save');)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:13:56] OK   /replace(index.js|if(f)f.focus();return shut}|if(f)f.focus();shut._sv=sv;return shut})
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:13:56] OK   /replace(index.js|var bd=mk('div','pfx-form'),sh;var x=mk('button','btn btn-second pfx-b pfx-rm','Replace');|var bd=mk('div','pfx-form'),sh,dn,b0,dirty=function(){return (st[kind]?1:0)+'\p'+(st.cos?JSON.stringify(st.cos):'')},tick=function(){if(dn)dn.disabled=dirty()===b0};var x=mk('button','btn btn-second pfx-b pfx-rm','Replace');)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:13:57] OK   /replace(index.js|paint,function(){if(window.QPFCHK)window.QPFCHK()}));sh=sheet('Photo',bd)};|paint,function(){if(window.QPFCHK)window.QPFCHK();tick()}));sh=sheet('Photo',bd,function(c){c()},'Done');dn=sh._sv;b0=dirty();tick()};)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:13:57] DONE /auto(1)
+    -> 10/10 applied
