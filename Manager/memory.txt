@@ -8226,3 +8226,27 @@
     -> Replaced 1 occurrence(s) in index.js
 [2026-12-04 21:05:15] DONE /auto(1)
     -> 10/10 applied
+[2026-12-04 21:10:09] RUN  /auto(1)
+    -> 9 planner command(s)
+[2026-12-04 21:10:09] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_211009.js
+[2026-12-04 21:10:10] OK   /replace(index.js|let Y = [], dead = false, ready = false, rq = 0, gw = 300, sel = null; const t = 1500;|let Y = [], t = 1500, dead = false, ready = false, vis = true, raf = 0, last = 0, rq = 0, gw = 300, sel = null;)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 21:10:10] OK   /replace(index.js|const hh = (i) =>|const still = () => document.documentElement.dataset.motion === 'reduce'; const hh = (i) =>)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 21:10:11] OK   /replace(index.js|const refresh = () => { say(); draw(); };|const live = () => ready && vis && !document.hidden && !still() && box.isConnected; const tick = (now) => { raf = 0; if (dead || !live()) return; if (now - last >= 33) { t += Math.min(now - last, 100); last = now; draw(); } raf = requestAnimationFrame(tick); }; const start = () => { if (raf || dead || !live()) return; last = performance.now(); raf = requestAnimationFrame(tick); }; const refresh = () => { say(); draw(); start(); };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 21:10:11] OK   /replace(index.js|document.removeEventListener('pointerdown', away); try { ro.disconnect(); }|cancelAnimationFrame(raf); document.removeEventListener('pointerdown', away); document.removeEventListener('visibilitychange', start); try { io.disconnect(); ro.disconnect(); })
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 21:10:12] OK   /replace(index.js|const ro = new ResizeObserver(() => { if (rq) return;|const io = new IntersectionObserver((a) => { vis = a[a.length - 1].isIntersecting; start(); }); const ro = new ResizeObserver(() => { if (rq) return;)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 21:10:12] OK   /replace(index.js|ro.observe(box); reg.add(me); document.addEventListener('pointerdown', away);|io.observe(box); ro.observe(box); reg.add(me); document.addEventListener('pointerdown', away); document.addEventListener('visibilitychange', start);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 21:10:13] OK   /replace(index.js|ready = true; draw(); }|ready = true; draw(); start(); })
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 21:10:13] OK   /replace(index.js|anchor.after(box);|const hd = anchor.querySelector('.pfx-act'); if (hd) hd.after(box); else anchor.after(box);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 21:10:13] OK   /replace(index.js|cv.tabIndex = 0;|cv.style.height = H + 'px'; cv.tabIndex = 0;)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 21:10:13] DONE /auto(1)
+    -> 9/9 applied
