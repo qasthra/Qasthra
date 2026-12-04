@@ -1334,7 +1334,7 @@ try { if (navigator.virtualKeyboard) navigator.virtualKeyboard.overlaysContent =
   const FN = 'https://hwffsxhonbymzwomhoyd.supabase.co/functions/v1/contribute';
   const KEY = 'sb_publishable_Rqtyo62gG01MIWkF5Jz8Qw_Xe-UoXCZ';
   const LIVE = true;
-  const QNAME = 'qasdat.json', QMAX = 51200, QFN = FN + '-qasdat', QLIVE = true;
+  const QNAME = 'qastdat.json', QMAX = 51200, QFN = FN + '-qasdat', QLIVE = true;
   const NAME = 'qasthra.json', MAX = 16384, MIN_LOAD = 1500, HOLD = 5000, FADE = 300;
   const CATS = ['World'];
   const TOP = ['github', 'version', 'properties', 'category', 'labels', 'privacy'];
