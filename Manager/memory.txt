@@ -7610,3 +7610,37 @@
     -> Replaced 1 occurrence(s) in index.js
 [2026-12-04 08:04:18] DONE /auto(1)
     -> 1/1 applied
+[2026-12-04 08:23:15] RUN  /auto(1)
+    -> 13 planner command(s)
+[2026-12-04 08:23:15] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_082315.js
+[2026-12-04 08:23:15] OK   /replace(index.js|const qW = async (t, off) => {|const qQ = async (t, off) => { try { const r = await window.db.rpc('browse_qasdats', { p_query: t, p_limit: PG, p_offset: off }); return r.error ? null : r.data; } catch (e) { return null; } }; const qW = async (t, off) => {)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 08:23:16] OK   /replace(index.js|const mount = (p, rows, can) => { const ls = el('div', 'qd-ls'); rows.forEach((x) => ls.appendChild(card(x, can && !x.mine)));|const mount = (p, rows, can) => { const t = (window.QSEO && window.QSEO._k) \p\p ''; const ls = el('div', 'qd-ls'); ls.appendChild(ad());)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 08:23:16] OK   /replace(index.js|p.classList.add('qd-r', 'qd-q'); p.appendChild(ad()); p.appendChild(ls); };|p.classList.add('qd-r'); p.appendChild(ls); paged(ls, rows, (o) => qQ(t, o), (x) => (x.status === 'published' ? card(x, can && !x.mine) : document.createDocumentFragment()), (x) => x.id); };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 08:23:16] OK   /replace(index.js|if (!hit.rows.length) { idle(p); return; }|if (!hit.rows.some((x) => x.status === 'published')) { idle(p); return; })
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 08:23:17] OK   /replace(index.js|rows = (rows \p\p []).filter((x) => x && x.status === 'published'); if (!rows.length && p.isConnected) {|rows = (rows \p\p []).filter((x) => x); if (!rows.some((x) => x.status === 'published') && p.isConnected) {)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 08:23:17] OK   /replace(index.js|sc.addEventListener('scroll', shut, { passive: true }); if (can) { paintV(c, x);|if (can) { paintV(c, x);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 08:23:18] OK   /replace(index.js|const show = () => { clearTimeout(pp._t); pp.hidden = false; place();|const show = () => { clearTimeout(pp._t); pp.hidden = false; place(); const lsr = c.closest('.qd-ls'); if (lsr) lsr.addEventListener('scroll', shut, { passive: true, once: true });)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 08:23:18] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261204_082318.css
+[2026-12-04 08:23:18] OK   /replace(index.css|.qd-ls{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}|.qd-ls{display:flex;flex-direction:column;height:100%;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:none})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 08:23:19] OK   /replace(index.css|.qd-c{position:relative;flex:0 0 100%;min-width:0;height:100%;scroll-snap-align:start;container-type:inline-size;color:var(--mono)}|.qd-c{position:relative;flex:none;min-width:0;container-type:inline-size;color:var(--mono)} .qd-c+.qd-c{border-top:1px solid var(--line)})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 08:23:19] OK   /replace(index.css|.qd-sc{height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding:28px var(--sbx,24px) 84px;-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 76px),transparent calc(100% - 40px));mask-image:linear-gradient(to bottom,#000 calc(100% - 76px),transparent calc(100% - 40px))}\n.qd-sc::-webkit-scrollbar{display:none}\n|.qd-sc{padding:28px var(--sbx,24px)}\n)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 08:23:20] OK   /replace(index.css|.qd-ft{position:absolute;left:0;right:0;bottom:0;height:52px;padding:0 var(--sbx,24px);display:flex;align-items:center;justify-content:flex-end;pointer-events:none;background:none}\n.qd-ft>*{pointer-events:auto}\n|.qd-ft{display:none;align-items:center;justify-content:flex-end;padding:0 var(--sbx,24px) 20px}\n)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 08:23:20] OK   /replace(index.css|@container (min-width:560px){.qd-h .qd-v{display:none}.qd-ft .qd-v{display:inline-flex}}|@container (min-width:560px){.qd-h .qd-v{display:none}.qd-ft{display:flex}.qd-ft .qd-v{display:inline-flex}})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 08:23:20] OK   /replace(index.css|.qd.qd-q{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);align-items:stretch;justify-content:normal} .qd-q>.qd-ls{height:auto;min-height:0} .qd-ad{justify-self:center;align-self:start;display:flex;|.qd-ad{flex:none;align-self:center;display:flex;)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 08:23:20] DONE /auto(1)
+    -> 13/13 applied
