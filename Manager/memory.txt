@@ -7644,3 +7644,121 @@
     -> Replaced 1 occurrence(s) in index.css
 [2026-12-04 08:23:20] DONE /auto(1)
     -> 13/13 applied
+[2026-12-04 13:57:55] RUN  /auto(1)
+    -> 14 planner command(s)
+[2026-12-04 13:57:55] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_135755.js
+[2026-12-04 13:57:55] OK   /replace(index.js|.slice(0, 260)|.slice(0, window.QPLAN ? window.QPLAN.bio() : 260))
+    -> Replaced 3 occurrence(s) in index.js
+[2026-12-04 13:57:56] OK   /replace(index.js|bi.maxLength=260|bi.maxLength=window.QPLAN?window.QPLAN.bio():260)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 13:57:56] OK   /replace(index.js|cln(bi.value,260)|cln(bi.value,window.QPLAN?window.QPLAN.bio():260))
+    -> Replaced 2 occurrence(s) in index.js
+[2026-12-04 13:57:57] OK   /replace(index.js|bi.value.length+'/260'|bi.value.length+'/'+(window.QPLAN?window.QPLAN.bio():260))
+    -> Replaced 2 occurrence(s) in index.js
+[2026-12-04 13:57:57] OK   /replace(index.js|Math.max(0, 260 - (i ? i.value.length : 0|Math.max(0, (window.QPLAN ? window.QPLAN.bio() : 260) - (i ? i.value.length : 0)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 13:57:58] OK   /replace(index.js|bio: ['area', 260, 'off']|bio: Object.defineProperty(['area', 260, 'off'], 1, { get: () => (window.QPLAN ? window.QPLAN.bio() : 260) }))
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 13:57:58] OK   /replace(index.js|who.appendChild(mk('p','pfx-nm',|if(d.verified){var vb=mk('span','vfy');vb.innerHTML=window.QPLAN?window.QPLAN.badge():'';who.lastChild.appendChild(vb)}who.appendChild(mk('p','pfx-nm',)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 13:57:59] OK   /replace(index.js|m.appendChild(el('span', '', 'by ' + x.authors.join(', ')));|{ const by = el('span', '', 'by '); x.authors.forEach((a, i) => { if (i) by.appendChild(document.createTextNode(', ')); by.appendChild(document.createTextNode(String(a))); if (Array.isArray(x.verified) && x.verified.indexOf(String(a).replace(/^@/, '').toLowerCase()) >= 0) { const vb = el('i', 'vfy'); vb.innerHTML = window.QPLAN ? window.QPLAN.badge() : ''; by.appendChild(vb); } }); m.appendChild(by); })
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 13:57:59] OK   /replace(index.js|['pink', 'Pink', '#ec4899']];|['pink', 'Pink', '#ec4899'], ['xs-crimson', 'Crimson', '#e11d48'], ['xs-coral', 'Coral', '#ff6b57'], ['xs-gold', 'Gold', '#d4a017'], ['xs-lime', 'Lime', '#84cc16'], ['xs-emerald', 'Emerald', '#10b981'], ['xs-cyan', 'Cyan', '#06b6d4'], ['xs-azure', 'Azure', '#0ea5e9'], ['xs-violet', 'Violet', '#8b5cf6'], ['xs-magenta', 'Magenta', '#d946ef'], ['xs-graphite', 'Graphite', '#64748b'], ['xg-sunset', 'Sunset', 'linear-gradient(135deg,#f97316,#ec4899)'], ['xg-ocean', 'Ocean', 'linear-gradient(135deg,#06b6d4,#2563eb)'], ['xg-aurora', 'Aurora', 'linear-gradient(135deg,#34d399,#8b5cf6)'], ['xg-ember', 'Ember', 'linear-gradient(135deg,#facc15,#dc2626)'], ['xg-forest', 'Forest', 'linear-gradient(135deg,#84cc16,#0f766e)'], ['xg-dusk', 'Dusk', 'linear-gradient(135deg,#6366f1,#db2777)'], ['xg-candy', 'Candy', 'linear-gradient(135deg,#f472b6,#60a5fa)'], ['xg-steel', 'Steel', 'linear-gradient(135deg,#94a3b8,#1e293b)'], ['xg-lava', 'Lava', 'linear-gradient(135deg,#ef4444,#7c2d12)'], ['xg-nebula', 'Nebula', 'linear-gradient(135deg,#a855f7,#1d4ed8)']];)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 13:58:00] OK   /replace(index.js|accent: (a) => { set('accent', a.dataset.v); refresh(); }, pick:|accent: (a) => { if (window.QPLAN && !window.QPLAN.can(a.dataset.v)) return; set('accent', a.dataset.v); refresh(); }, pick:)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 13:58:00] OK   /append(index.js|(() => { const st = { pro: false }; const PRE = /^x[sg]-/; const ICON = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 12.5l2.7 2.7L16.2 9.5"/></svg>'; const html = document.documentElement; const apply = () => { html.classList.toggle('qpro', st.pro); const a = html.dataset.accent; if (!st.pro && a && PRE.test(a)) { try { localStorage.setItem('qs:accent', 'mono'); } catch (e) {} delete html.dataset.accent; window.dispatchEvent(new Event('themechange')); window.dispatchEvent(new Event('qsetchange')); } window.dispatchEvent(new Event('qplanchange')); }; const load = async () => { let pro = false; try { const s = window.QAUTH ? await window.QAUTH.session() : null; if (window.db && s && !s.guest && s.user && s.user.id) { const r = await window.db.from('subscriptions').select('status,expires_at').eq('user_id', s.user.id).maybeSingle(); const d = r && r.data; pro = !!(d && d.status === 'active' && (!d.expires_at || new Date(d.expires_at) > new Date())); } } catch (e) { pro = false; } st.pro = pro; apply(); }; window.QPLAN = { pro: () => st.pro, bio: () => (st.pro ? 500 : 260), can: (id) => st.pro || !PRE.test(String(id)), badge: () => ICON, load: load }; (function w() { if (window.db && window.db.auth) { window.db.auth.onAuthStateChange(() => setTimeout(load, 0)); load(); } else setTimeout(w, 400); })(); })();)
+    -> Appended to index.js
+[2026-12-04 13:58:00] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261204_135800.css
+[2026-12-04 13:58:01] OK   /append(index.css|html[data-accent="xs-crimson"]{--ad:#fb7185;--al:#be123c;--il:#fff}html[data-accent="xs-coral"]{--ad:#ff8a7a;--al:#c2412d;--il:#fff}html[data-accent="xs-gold"]{--ad:#fbbf24;--al:#a16207;--il:#fff}html[data-accent="xs-lime"]{--ad:#a3e635;--al:#4d7c0f;--il:#fff}html[data-accent="xs-emerald"]{--ad:#34d399;--al:#047857;--il:#fff}html[data-accent="xs-cyan"]{--ad:#22d3ee;--al:#0e7490;--il:#fff}html[data-accent="xs-azure"]{--ad:#38bdf8;--al:#0369a1;--il:#fff}html[data-accent="xs-violet"]{--ad:#a78bfa;--al:#6d28d9;--il:#fff}html[data-accent="xs-magenta"]{--ad:#e879f9;--al:#a21caf;--il:#fff}html[data-accent="xs-graphite"]{--ad:#94a3b8;--al:#334155;--il:#fff})
+    -> Appended to index.css
+[2026-12-04 13:58:01] OK   /append(index.css|html[data-accent="xg-sunset"]{--ad:#fb923c;--al:#c2410c;--il:#fff;--ag:linear-gradient(135deg,#f97316,#ec4899)}html[data-accent="xg-ocean"]{--ad:#22d3ee;--al:#1d4ed8;--il:#fff;--ag:linear-gradient(135deg,#06b6d4,#2563eb)}html[data-accent="xg-aurora"]{--ad:#34d399;--al:#6d28d9;--il:#fff;--ag:linear-gradient(135deg,#34d399,#8b5cf6)}html[data-accent="xg-ember"]{--ad:#facc15;--al:#b91c1c;--il:#fff;--ag:linear-gradient(135deg,#facc15,#dc2626)}html[data-accent="xg-forest"]{--ad:#a3e635;--al:#0f766e;--il:#fff;--ag:linear-gradient(135deg,#84cc16,#0f766e)}html[data-accent="xg-dusk"]{--ad:#818cf8;--al:#be185d;--il:#fff;--ag:linear-gradient(135deg,#6366f1,#db2777)}html[data-accent="xg-candy"]{--ad:#f472b6;--al:#2563eb;--il:#fff;--ag:linear-gradient(135deg,#f472b6,#60a5fa)}html[data-accent="xg-steel"]{--ad:#cbd5e1;--al:#1e293b;--il:#fff;--ag:linear-gradient(135deg,#94a3b8,#1e293b)}html[data-accent="xg-lava"]{--ad:#f87171;--al:#7c2d12;--il:#fff;--ag:linear-gradient(135deg,#ef4444,#7c2d12)}html[data-accent="xg-nebula"]{--ad:#c084fc;--al:#1d4ed8;--il:#fff;--ag:linear-gradient(135deg,#a855f7,#1d4ed8)})
+    -> Appended to index.css
+[2026-12-04 13:58:01] OK   /append(index.css|html:not(.qpro) .qs-ac[data-v^="xs-"],html:not(.qpro) .qs-ac[data-v^="xg-"]{opacity:.4}html[data-accent^="xg-"] .btn.btn-mono,html[data-accent^="xg-"] .qb-sw[aria-checked="true"]{background-image:var(--ag)}.vfy{display:inline-flex;vertical-align:-2px;margin-left:5px;color:inherit;font-style:normal}.vfy svg{display:block})
+    -> Appended to index.css
+[2026-12-04 13:58:01] DONE /auto(1)
+    -> 14/14 applied
+[2026-12-04 14:08:33] RUN  /auto(1)
+    -> 37 planner command(s)
+[2026-12-04 14:08:33] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_140833.js
+[2026-12-04 14:08:34] OK   /replace(index.js|const ACC = [|const QPAL = window.QPAL = [['xs-crimson', 'Crimson', '#e11d48'], ['xs-coral', 'Coral', '#ff6b57'], ['xs-gold', 'Gold', '#d4a017'], ['xs-lime', 'Lime', '#84cc16'], ['xs-emerald', 'Emerald', '#10b981'], ['xs-cyan', 'Cyan', '#06b6d4'], ['xs-azure', 'Azure', '#0ea5e9'], ['xs-violet', 'Violet', '#8b5cf6'], ['xs-magenta', 'Magenta', '#d946ef'], ['xs-graphite', 'Graphite', '#64748b'], ['xg-sunset', 'Sunset', 'linear-gradient(135deg,#f97316,#ec4899)'], ['xg-ocean', 'Ocean', 'linear-gradient(135deg,#06b6d4,#2563eb)'], ['xg-aurora', 'Aurora', 'linear-gradient(135deg,#34d399,#8b5cf6)'], ['xg-ember', 'Ember', 'linear-gradient(135deg,#facc15,#dc2626)'], ['xg-forest', 'Forest', 'linear-gradient(135deg,#84cc16,#0f766e)'], ['xg-dusk', 'Dusk', 'linear-gradient(135deg,#6366f1,#db2777)'], ['xg-candy', 'Candy', 'linear-gradient(135deg,#f472b6,#60a5fa)'], ['xg-steel', 'Steel', 'linear-gradient(135deg,#94a3b8,#1e293b)'], ['xg-lava', 'Lava', 'linear-gradient(135deg,#ef4444,#7c2d12)'], ['xg-nebula', 'Nebula', 'linear-gradient(135deg,#a855f7,#1d4ed8)']]; const ACC = [)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:34] OK   /replace(index.js|, ['xs-crimson', 'Crimson', '#e11d48'], ['xs-coral', 'Coral', '#ff6b57'], ['xs-gold', 'Gold', '#d4a017'], ['xs-lime', 'Lime', '#84cc16'], ['xs-emerald', 'Emerald', '#10b981'], ['xs-cyan', 'Cyan', '#06b6d4'], ['xs-azure', 'Azure', '#0ea5e9'], ['xs-violet', 'Violet', '#8b5cf6'], ['xs-magenta', 'Magenta', '#d946ef'], ['xs-graphite', 'Graphite', '#64748b'], ['xg-sunset', 'Sunset', 'linear-gradient(135deg,#f97316,#ec4899)'], ['xg-ocean', 'Ocean', 'linear-gradient(135deg,#06b6d4,#2563eb)'], ['xg-aurora', 'Aurora', 'linear-gradient(135deg,#34d399,#8b5cf6)'], ['xg-ember', 'Ember', 'linear-gradient(135deg,#facc15,#dc2626)'], ['xg-forest', 'Forest', 'linear-gradient(135deg,#84cc16,#0f766e)'], ['xg-dusk', 'Dusk', 'linear-gradient(135deg,#6366f1,#db2777)'], ['xg-candy', 'Candy', 'linear-gradient(135deg,#f472b6,#60a5fa)'], ['xg-steel', 'Steel', 'linear-gradient(135deg,#94a3b8,#1e293b)'], ['xg-lava', 'Lava', 'linear-gradient(135deg,#ef4444,#7c2d12)'], ['xg-nebula', 'Nebula', 'linear-gradient(135deg,#a855f7,#1d4ed8)']];|, ...QPAL];)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:35] OK   /replace(index.js|accent: (a) => { if (window.QPLAN && !window.QPLAN.can(a.dataset.v)) return; set('accent', a.dataset.v); refresh(); }, pick:|accent: async (a) => { const v = a.dataset.v; if (window.QPLAN) { if (/^x[sg]-/.test(v)) { if (!(await window.QPLAN.save(v))) return; } else if (window.QPLAN.pro()) window.QPLAN.save(null); } set('accent', v); refresh(); }, pick:)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:35] OK   /replace(index.js|const st = { pro: false };|const st = { pro: false, accent: null, uid: null };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:35] OK   /replace(index.js|const apply = () => { html.classList.toggle('qpro', st.pro); const a = html.dataset.accent; if (!st.pro && a && PRE.test(a)) { try { localStorage.setItem('qs:accent', 'mono'); } catch (e) {} delete html.dataset.accent; window.dispatchEvent(new Event('themechange')); window.dispatchEvent(new Event('qsetchange')); } window.dispatchEvent(new Event('qplanchange')); };|const apply = () => { html.classList.toggle('qpro', st.pro); let a = html.dataset.accent || ''; if (PRE.test(a) && a !== st.accent) { try { localStorage.setItem('qs:accent', 'mono'); } catch (e) {} delete html.dataset.accent; a = ''; window.dispatchEvent(new Event('themechange')); window.dispatchEvent(new Event('qsetchange')); } if (st.pro && st.accent && a !== st.accent) { try { localStorage.setItem('qs:accent', st.accent); } catch (e) {} html.dataset.accent = st.accent; window.dispatchEvent(new Event('themechange')); window.dispatchEvent(new Event('qsetchange')); } window.dispatchEvent(new Event('qplanchange')); };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:36] OK   /replace(index.js|const load = async () => { let pro = false;|const load = async () => { let pro = false, acc = null;)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:36] OK   /replace(index.js|pro = !!(d && d.status === 'active'|st.uid = s.user.id; pro = !!(d && d.status === 'active')
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:37] OK   /replace(index.js|> new Date()));|> new Date())); if (pro) { const q = await window.db.from('profiles').select('app_accent').eq('id', s.user.id).maybeSingle(); acc = q && q.data ? q.data.app_accent : null; })
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:37] OK   /replace(index.js|st.pro = pro; apply();|st.pro = pro; st.accent = acc; apply();)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:38] OK   /replace(index.js|window.QPLAN = { pro: () => st.pro,|const save = async (v) => { if (!st.pro || !st.uid || !window.db) return false; try { const r = await window.db.from('profiles').update({ app_accent: v }).eq('id', st.uid); if (r.error) return false; st.accent = v; return true; } catch (e) { return false; } }; const pal = (id) => { const x = (window.QPAL || []).find((p) => p[0] === id); if (!x) return ''; return /^linear-gradient/.test(x[2]) ? x[2] : 'linear-gradient(' + x[2] + ',' + x[2] + ')'; }; window.QPLAN = { pro: () => st.pro, save: save, pal: pal,)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:38] OK   /replace(index.js|if(cu)cv.style.backgroundImage='url("'+cu+'")';|if(cu)cv.style.backgroundImage='url("'+cu+'")';else if(d.banner&&window.QPLAN&&window.QPLAN.pal(d.banner))cv.style.backgroundImage=window.QPLAN.pal(d.banner);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:39] OK   /replace(index.js|inn.appendChild(av);inn.appendChild(ac);|if(d.ring&&window.QPLAN&&window.QPLAN.pal(d.ring)){inn.setAttribute('data-rg','');inn.style.setProperty('--rg',window.QPLAN.pal(d.ring))}if(d.p_accent&&window.QPLAN&&window.QPLAN.pal(d.p_accent))page.setAttribute('data-pa',d.p_accent);else page.removeAttribute('data-pa');inn.appendChild(av);inn.appendChild(ac);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:39] OK   /replace(index.js|cv.style.backgroundImage=c?'url("'+c+'")':'';|cv.style.backgroundImage=c?'url("'+c+'")':(pz&&pz.banner&&window.QPLAN?window.QPLAN.pal(pz.banner):'');if(pz&&pz.ring&&window.QPLAN&&window.QPLAN.pal(pz.ring)){cv.style.setProperty('--rg',window.QPLAN.pal(pz.ring));cv.setAttribute('data-rg','')}else cv.removeAttribute('data-rg');)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:39] OK   /replace(index.js|if(shown(d,o[0]))body.appendChild(field(o[1],iv[o[0]]))});body.appendChild(msg);|if(shown(d,o[0]))body.appendChild(field(o[1],iv[o[0]]))});var pz={banner:d.banner||null,ring:d.ring||null,p_accent:d.p_accent||null},pz0={banner:pz.banner,ring:pz.ring,p_accent:pz.p_accent};if(window.QPLAN&&window.QPLAN.pro()){body.appendChild(mk('div','pfx-gap'));[['banner','Banner'],['ring','Ring'],['p_accent','Accent']].forEach(function(r){var g=mk('div','qs-sw-g'),k=r[0],w=mk('div','pfx-fl');g.setAttribute('role','radiogroup');g.setAttribute('aria-label',r[1]);[['','None','transparent']].concat(window.QPAL||[]).forEach(function(x){var b=mk('button','qs-ac');b.type='button';b.setAttribute('role','radio');b.setAttribute('aria-label',x[1]);b.dataset.v=x[0];b.style.background=x[2];b.setAttribute('aria-checked',String((pz[k]||'')===x[0]));b.onclick=function(){pz[k]=x[0]||null;g.querySelectorAll('.qs-ac').forEach(function(y){y.setAttribute('aria-checked',String(y===b))});paint();chk()};g.appendChild(b)});w.appendChild(mk('span','',r[1]));w.appendChild(g);body.appendChild(w)})}body.appendChild(msg);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:40] OK   /replace(index.js|if(st.avatar)ch=true;b.disabled=!ch}|if(st.avatar)ch=true;if(pz.banner!==pz0.banner||pz.ring!==pz0.ring||pz.p_accent!==pz0.p_accent)ch=true;b.disabled=!ch})
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:40] OK   /replace(index.js|if(st.cover)o.cover_url=st.cover.gone?null:await put('covers',d.id,st.cover.blob);|if(window.QPLAN&&window.QPLAN.pro()){o.banner=pz.banner;o.ring=pz.ring;o.p_accent=pz.p_accent}if(st.cover)o.cover_url=st.cover.gone?null:await put('covers',d.id,st.cover.blob);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:08:41] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261204_140841.css
+[2026-12-04 14:08:41] OK   /replace(index.css|html[data-accent="xs-crimson"]{|html[data-accent="xs-crimson"],[data-pa="xs-crimson"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:41] OK   /replace(index.css|html[data-accent="xs-coral"]{|html[data-accent="xs-coral"],[data-pa="xs-coral"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:42] OK   /replace(index.css|html[data-accent="xs-gold"]{|html[data-accent="xs-gold"],[data-pa="xs-gold"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:42] OK   /replace(index.css|html[data-accent="xs-lime"]{|html[data-accent="xs-lime"],[data-pa="xs-lime"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:43] OK   /replace(index.css|html[data-accent="xs-emerald"]{|html[data-accent="xs-emerald"],[data-pa="xs-emerald"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:43] OK   /replace(index.css|html[data-accent="xs-cyan"]{|html[data-accent="xs-cyan"],[data-pa="xs-cyan"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:44] OK   /replace(index.css|html[data-accent="xs-azure"]{|html[data-accent="xs-azure"],[data-pa="xs-azure"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:44] OK   /replace(index.css|html[data-accent="xs-violet"]{|html[data-accent="xs-violet"],[data-pa="xs-violet"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:44] OK   /replace(index.css|html[data-accent="xs-magenta"]{|html[data-accent="xs-magenta"],[data-pa="xs-magenta"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:45] OK   /replace(index.css|html[data-accent="xs-graphite"]{|html[data-accent="xs-graphite"],[data-pa="xs-graphite"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:45] OK   /replace(index.css|html[data-accent="xg-sunset"]{|html[data-accent="xg-sunset"],[data-pa="xg-sunset"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:46] OK   /replace(index.css|html[data-accent="xg-ocean"]{|html[data-accent="xg-ocean"],[data-pa="xg-ocean"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:46] OK   /replace(index.css|html[data-accent="xg-aurora"]{|html[data-accent="xg-aurora"],[data-pa="xg-aurora"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:47] OK   /replace(index.css|html[data-accent="xg-ember"]{|html[data-accent="xg-ember"],[data-pa="xg-ember"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:47] OK   /replace(index.css|html[data-accent="xg-forest"]{|html[data-accent="xg-forest"],[data-pa="xg-forest"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:48] OK   /replace(index.css|html[data-accent="xg-dusk"]{|html[data-accent="xg-dusk"],[data-pa="xg-dusk"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:48] OK   /replace(index.css|html[data-accent="xg-candy"]{|html[data-accent="xg-candy"],[data-pa="xg-candy"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:48] OK   /replace(index.css|html[data-accent="xg-steel"]{|html[data-accent="xg-steel"],[data-pa="xg-steel"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:49] OK   /replace(index.css|html[data-accent="xg-lava"]{|html[data-accent="xg-lava"],[data-pa="xg-lava"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:49] OK   /replace(index.css|html[data-accent="xg-nebula"]{|html[data-accent="xg-nebula"],[data-pa="xg-nebula"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:08:50] OK   /append(index.css|.pfx[data-pa]{--accent:var(--ad);--accent-ink:#050505}@media (prefers-color-scheme:light){html:not([data-theme="dark"]) .pfx[data-pa]{--accent:var(--al);--accent-ink:var(--il)}}html[data-theme="light"] .pfx[data-pa]{--accent:var(--al);--accent-ink:var(--il)}.pfx[data-pa^="xg-"] .btn.btn-mono{background-image:var(--ag)}.pfx[data-pa] .vfy{color:var(--accent)}.pfx-in[data-rg]::before{content:"";position:absolute;top:-48px;left:-4px;width:104px;height:104px;border-radius:50%;background:var(--rg)}@media (min-width:900px){.pfx-in[data-rg]::before{top:-68px;width:136px;height:136px}}.pfx-ecv[data-rg]::before{content:"";position:absolute;left:10px;bottom:-38px;width:88px;height:88px;border-radius:50%;background:var(--rg)}.pfx-form .qs-sw-g{grid-template-columns:repeat(7,28px);column-gap:10px;row-gap:10px;padding:8px 0;justify-content:start})
+    -> Appended to index.css
+[2026-12-04 14:08:50] DONE /auto(1)
+    -> 37/37 applied
