@@ -8127,3 +8127,21 @@
     -> Replaced 1 occurrence(s) in index.js
 [2026-12-04 20:13:57] DONE /auto(1)
     -> 10/10 applied
+[2026-12-04 20:16:07] RUN  /auto(1)
+    -> 6 planner command(s)
+[2026-12-04 20:16:07] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_201607.js
+[2026-12-04 20:16:07] OK   /replace(index.js|function sheet(title,body,onSave,lbl){|function sheet(title,body,onSave,lbl,onX){)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:16:08] OK   /replace(index.js|function shut(){window.removeEventListener('keydown',esc,true);ov.remove()}|function shut(){window.removeEventListener('keydown',esc,true);ov.remove()}\nfunction bail(){if(onX)onX();shut()})
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:16:08] OK   /replace(index.js|if(e.key==='Escape'){e.stopPropagation();shut()}|if(e.key==='Escape'){e.stopPropagation();bail()})
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:16:09] OK   /replace(index.js|cx.onclick=shut;ov.addEventListener('click',function(e){if(e.target===ov)shut()});|cx.onclick=bail;ov.addEventListener('click',function(e){if(e.target===ov)bail()});)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:16:09] OK   /replace(index.js|var bd=mk('div','pfx-form'),sh,dn,b0,dirty=|var bd=mk('div','pfx-form'),sh,dn,b0,c0=st.cos,dirty=)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:16:10] OK   /replace(index.js|sh=sheet('Photo',bd,function(c){c()},'Done');|sh=sheet('Photo',bd,function(c){c()},'Done',function(){st.cos=c0;paint();if(window.QPFCHK)window.QPFCHK()});)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 20:16:10] DONE /auto(1)
+    -> 6/6 applied
