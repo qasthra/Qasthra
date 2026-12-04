@@ -7937,3 +7937,19 @@
     -> Appended to index.css
 [2026-12-04 16:42:39] DONE /auto(1)
     -> 4/4 applied
+[2026-12-04 16:46:13] RUN  /auto(1)
+    -> 4 planner command(s)
+[2026-12-04 16:46:14] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261204_164614.css
+[2026-12-04 16:46:14] OK   /replace(index.css|html[data-accent^="xg-"] .nav .nav-text.active,html[data-accent^="xg-"] .qb-w[aria-selected="true"]{|html[data-accent^="xg-"] .nav .nav-text.active{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:46:15] OK   /replace(index.css|scroll-snap-stop:always;|)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:46:15] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_164615.js
+[2026-12-04 16:46:16] OK   /delete(index.js|const kids = (car) =>)
+    -> Deleted 1 line(s) from index.js
+[2026-12-04 16:46:16] OK   /append(index.js|(() => { const root = document.documentElement; const kids = (car) => car._k || (car._k = car.querySelectorAll('.qa-c')); const geo = (car) => { const k = kids(car); car._s = k.length > 1 ? k[1].offsetLeft - k[0].offsetLeft : 0; return car._s; }; const lab = (car, i) => { const k = kids(car), w = car.parentNode, n = w.querySelector('.qa-nm'); if (n) n.textContent = (k[i].getAttribute('aria-label') || '').replace(' (premium)', ''); w.querySelectorAll('.qa-d').forEach((d) => d.classList.toggle('on', Number(d.dataset.i) === Math.floor(i / 6))); }; const live = (v) => { if (v === 'mono') delete root.dataset.accent; else root.dataset.accent = v; window.dispatchEvent(new Event('themechange')); }; const show = (car) => { const k = kids(car), s = car._s || geo(car); if (!car.clientWidth || !k.length || s <= 0) return null; const i = Math.max(0, Math.min(k.length - 1, Math.round(car.scrollLeft / s))); if (i !== car._i) { if (k[car._i]) k[car._i].setAttribute('aria-checked', 'false'); car._i = i; k[i].setAttribute('aria-checked', 'true'); lab(car, i); } return k[i]; }; const home = (car) => { const k = kids(car), s = geo(car); if (!car.clientWidth || s <= 0) return; let c = 0; k.forEach((x, j) => { if (x.getAttribute('aria-checked') === 'true') c = j; }); car.scrollLeft = c * s; car._i = c; car._c = k[c].dataset.v; lab(car, c); }; document.addEventListener('scroll', (e) => { const car = e.target; if (!car || !car.classList || !car.classList.contains('qa-car') || car._r) return; car._r = requestAnimationFrame(() => { car._r = 0; const p = car._i, b = show(car); if (!b) return; if (car._i !== p) live(b.dataset.v); clearTimeout(car._t); car._t = setTimeout(() => { if (b.isConnected && b.dataset.v !== car._c) { car._c = b.dataset.v; b.click(); } }, 140); }); }, true); document.addEventListener('click', (e) => { const d = e.target.closest && e.target.closest('.qa-d'); if (!d) return; const car = d.closest('.qa-w').querySelector('.qa-car'), s = car._s || geo(car); if (s > 0) car.scrollTo({ left: Number(d.dataset.i) * 6 * s, behavior: 'smooth' }); }); const ro = new ResizeObserver((es) => es.forEach((x) => { x.target._k = null; x.target._s = 0; home(x.target); })); const scan = () => document.querySelectorAll('.qa-car:not([data-q])').forEach((c) => { c.dataset.q = '1'; ro.observe(c); }); new MutationObserver(scan).observe(document.body, { childList: true, subtree: true }); scan(); })();)
+    -> Appended to index.js
+[2026-12-04 16:46:16] DONE /auto(1)
+    -> 4/4 applied
