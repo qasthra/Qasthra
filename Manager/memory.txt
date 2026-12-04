@@ -7876,3 +7876,18 @@
     -> Appended to index.css
 [2026-12-04 16:09:12] DONE /auto(1)
     -> 40/40 applied
+[2026-12-04 16:20:06] FAIL /auto(1)
+    -> The planner is empty.
+    -> fix: Add one command per line to Manager/planner.md, then run it again.
+[2026-12-04 16:20:28] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-12-04 16:20:29] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261204_162029.css
+[2026-12-04 16:20:29] OK   /append(index.css|.qa-w{min-width:0;padding:14px 16px 12px;border-bottom:1px solid var(--line)}\n.qs-sec .qs-row:has(+ .qa-w){border-bottom:0}\n.qa-car{position:relative;display:flex;gap:10px;overflow-x:auto;padding:6px;margin:-6px -6px 0;scroll-padding-left:6px;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}\n.qa-car::-webkit-scrollbar{display:none}\n.qa-c{position:relative;flex:0 0 calc((100% - 50px) / 6);min-width:0;aspect-ratio:1;padding:0;border:0;border-radius:50%;background:var(--c);cursor:pointer}\n.qa-c:nth-child(6n+1){scroll-snap-align:start}\n.qa-c[aria-checked="true"]{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent,var(--mono))}\n.qa-c[aria-checked="true"]::after{content:"";position:absolute;left:50%;top:48%;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:translate(-50%,-50%) rotate(45deg);filter:drop-shadow(0 0 2px rgba(0,0,0,.55))}\n.qa-c:focus-visible{outline:2px solid var(--mono);outline-offset:3px}\n.qa-lk{position:absolute;right:-3px;bottom:-3px;width:16px;height:16px;display:grid;place-items:center;border-radius:50%;background:var(--bg);color:var(--mono)}\n.qa-lk svg{width:12px;height:12px}\nhtml.qpro .qa-lk{display:none}\n.qa-ds{display:flex;justify-content:center;gap:6px;padding-top:12px}\n.qa-d{width:6px;height:6px;border-radius:50%;background:color-mix(in srgb,var(--gray) 40%,transparent);transition:background .2s,transform .2s}\n.qa-d.on{background:var(--mono);transform:scale(1.25)})
+    -> Appended to index.css
+[2026-12-04 16:20:30] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_162030.js
+[2026-12-04 16:20:31] OK   /append(index.js|(() => { let saved = -1; const step = (car) => car.children.length > 6 ? car.children[6].offsetLeft - car.children[0].offsetLeft : 0; const sync = (car) => { const s = step(car), i = s > 0 ? Math.round(car.scrollLeft / s) : 0; car.parentNode.querySelectorAll('.qa-d').forEach((d) => d.classList.toggle('on', Number(d.dataset.i) === i)); }; const boot = (car, n) => { if (!car.isConnected) return; if (!car.clientWidth) { if (n < 60) setTimeout(() => boot(car, n + 1), 250); return; } const s = step(car); if (saved < 0) { const on = car.querySelector('[aria-checked="true"]'); saved = on && s > 0 ? Math.floor(Array.prototype.indexOf.call(car.children, on) / 6) * s : 0; } car.scrollLeft = saved; sync(car); }; const scan = () => document.querySelectorAll('.qa-car:not([data-q])').forEach((c) => { c.dataset.q = '1'; boot(c, 0); }); document.addEventListener('scroll', (e) => { const t = e.target; if (t && t.classList && t.classList.contains('qa-car')) { saved = t.scrollLeft; sync(t); } }, true); new MutationObserver(scan).observe(document.body, { childList: true, subtree: true }); scan(); })();)
+    -> Appended to index.js
+[2026-12-04 16:20:31] DONE /auto(1)
+    -> 2/2 applied
