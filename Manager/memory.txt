@@ -7762,3 +7762,29 @@
     -> Appended to index.css
 [2026-12-04 14:08:50] DONE /auto(1)
     -> 37/37 applied
+[2026-12-04 14:55:23] RUN  /auto(1)
+    -> 9 planner command(s)
+[2026-12-04 14:55:24] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_145523.js
+[2026-12-04 14:55:24] OK   /replace(index.js|if(window.QPLAN&&window.QPLAN.pro()){o.banner=pz.banner;o.ring=pz.ring;o.p_accent=pz.p_accent}if(st.cover)|var oc=null;if(window.QPLAN&&window.QPLAN.pro()&&(pz.banner!==pz0.banner||pz.ring!==pz0.ring||pz.p_accent!==pz0.p_accent))oc={banner:pz.banner,ring:pz.ring,p_accent:pz.p_accent};if(st.cover))
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:55:24] OK   /replace(index.js|var r=await DB().from('profiles').update(o).eq('id',d.id);if(r.error)throw r.error;|var r=await DB().from('profiles').update(o).eq('id',d.id);if(r.error)throw r.error;if(oc){var r2=await DB().from('profiles').update(oc).eq('id',d.id);if(r2.error)throw r2.error})
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:55:25] OK   /replace(index.js|sv.disabled=false;msg.textContent='Could not save. Try again.'}})}|sv.disabled=false;var em=String(e&&e.message?e.message:'');msg.textContent=/premium_required/.test(em)?'Banner, ring and accent need a subscription.':/bio_limit/.test(em)?'That bio is too long.':'Could not save'+(e&&e.code?' ('+e.code+')':'')+'. Try again.'}})})
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:55:25] OK   /replace(index.js|window.QPLAN = { pro: () => st.pro, save: save, pal: pal,|const VC = new Map(); let VQ = [], VT = 0; const vfy = (n) => { const b = document.createElement('i'); b.className = 'vfy'; b.innerHTML = ICON; n.appendChild(b); }; const vflush = async () => { VT = 0; const q = VQ; VQ = []; const need = [...new Set(q.map((x) => x.k).filter((k) => !VC.has(k)))].slice(0, 50); if (need.length && window.db) { try { const r = await window.db.rpc('verified_of', { n: need }); if (r && !r.error && Array.isArray(r.data)) { const g = new Set(r.data); need.forEach((k) => VC.set(k, g.has(k))); } } catch (e) {} } q.forEach((x) => { if (VC.get(x.k) && x.n.isConnected && !x.n.querySelector('.vfy')) vfy(x.n); }); }; const mark = (n, name) => { const k = String(name || '').replace(/^@/, '').trim().toLowerCase(); if (!k || !n) return; VQ.push({ n: n, k: k }); if (!VT) VT = setTimeout(vflush, 40); }; window.QPLAN = { pro: () => st.pro, save: save, pal: pal, mark: mark,)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:55:26] OK   /replace(index.js|sc.appendChild(el('p', 'qd-au', 'Author: ' + x.author));|{ const au = el('p', 'qd-au', 'Author: ' + x.author); sc.appendChild(au); if (window.QPLAN) window.QPLAN.mark(au, x.author); })
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:55:26] OK   /replace(index.js|tx.appendChild(el('span', '', '@' + x.username));|{ const un = el('span', '', '@' + x.username); tx.appendChild(un); if (window.QPLAN) window.QPLAN.mark(un, x.username); })
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:55:26] OK   /replace(index.js|const ad = () => { const a = el('aside', 'qd-ad', 'Ad space'); a.setAttribute('aria-label', 'Advertisement'); return a; };|const ad = () => { const a = el('aside', 'qd-ad'); a.hidden = true; a.setAttribute('aria-label', 'Advertisement'); return a; };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 14:55:27] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261204_145527.css
+[2026-12-04 14:55:27] OK   /replace(index.css|html[data-accent^="xg-"] .btn.btn-mono,html[data-accent^="xg-"] .qb-sw[aria-checked="true"]{background-image:var(--ag)}|html:is([data-accent^="xs-"],[data-accent^="xg-"]) .btn.btn-mono{background-image:var(--ag,none);background-size:220% 220%;animation:qshim 7s ease-in-out infinite;box-shadow:0 8px 26px -10px var(--accent)}html:is([data-accent^="xs-"],[data-accent^="xg-"]) .qb-sw[aria-checked="true"]{background-image:var(--ag,none);box-shadow:0 0 14px -2px var(--accent)}html[data-accent^="xg-"] .nav .btn-nav.active,html[data-accent^="xg-"] .nav .nav-text.active,html[data-accent^="xg-"] .qb-w[aria-selected="true"]{background-image:var(--ag);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}html:is([data-accent^="xs-"],[data-accent^="xg-"]) .nav .nav-links .btn-nav.active{box-shadow:0 8px 14px -10px var(--accent)}html:is([data-accent^="xs-"],[data-accent^="xg-"]) .cs-f input:focus,html:is([data-accent^="xs-"],[data-accent^="xg-"]) .cs-f textarea:focus,html:is([data-accent^="xs-"],[data-accent^="xg-"]) .cs-f select:focus{box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 22%,transparent),0 0 22px -4px var(--accent)}html:is([data-accent^="xs-"],[data-accent^="xg-"]) .vfy{color:var(--accent);filter:drop-shadow(0 0 5px color-mix(in srgb,var(--accent) 55%,transparent))}html:is([data-accent^="xs-"],[data-accent^="xg-"]) body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(70% 38% at 50% -8%,color-mix(in srgb,var(--accent) 20%,transparent),transparent 72%)}@keyframes qshim{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}@media (prefers-reduced-motion:reduce){html:is([data-accent^="xs-"],[data-accent^="xg-"]) .btn.btn-mono{animation:none}})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 14:55:27] OK   /append(index.css|.qd-ad[hidden],html.qpro .qd-ad{display:none})
+    -> Appended to index.css
+[2026-12-04 14:55:27] DONE /auto(1)
+    -> 9/9 applied
