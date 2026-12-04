@@ -8067,3 +8067,35 @@
     -> Replaced 1 occurrence(s) in service.js
 [2026-12-04 18:34:14] DONE /auto(1)
     -> 5/5 applied
+[2026-12-04 18:45:00] RUN  /auto(1)
+    -> 10 planner command(s)
+[2026-12-04 18:45:00] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_184500.js
+[2026-12-04 18:45:00] OK   /replace(index.js|'<span class="qa-lk">' + (window.QPLAN ? window.QPLAN.badge() : '') + '</span>'|'<span class="qa-lk"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>')
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 18:45:01] OK   /replace(index.js|const lab = (car, i) => {|const lk = (b) => !!b.dataset.p && !(window.QPLAN && window.QPLAN.pro()); const lab = (car, i) => {)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 18:45:01] OK   /replace(index.js|if (n) n.textContent = (k[i].getAttribute('aria-label')|if (n) n.textContent = lk(k[i]) ? 'Premium Only' : (k[i].getAttribute('aria-label'))
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 18:45:02] OK   /replace(index.js|if (i !== car._i) { if (k[car._i]) k[car._i].setAttribute('aria-checked', 'false'); car._i = i; k[i].setAttribute('aria-checked', 'true'); lab(car, i); }|if (i !== car._i) { if (k[car._i]) { k[car._i].setAttribute('aria-checked', 'false'); k[car._i].removeAttribute('data-on'); } car._i = i; k[i].setAttribute('data-on', '1'); k[i].setAttribute('aria-checked', lk(k[i]) ? 'false' : 'true'); lab(car, i); })
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 18:45:02] OK   /replace(index.js|if (car._i !== p) live(b.dataset.v);|if (car._i !== p && !lk(b)) live(b.dataset.v);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 18:45:03] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261204_184502.css
+[2026-12-04 18:45:03] OK   /replace(index.css|.qa-lk{display:none;position:absolute;right:-4px;bottom:-4px;width:18px;height:18px;place-items:center;border-radius:50%;background:var(--bg);color:var(--mono)}|.qa-lk{display:none;position:absolute;top:6px;right:6px;width:20px;height:20px;place-items:center;border:1px solid var(--line);border-radius:50%;background:var(--bg);color:var(--mono)}html:not(.qpro) .qa-c[data-p]{opacity:1}html:not(.qpro) .qa-c[data-p]::before{content:"";position:absolute;inset:0;border-radius:inherit;background:var(--bg);opacity:.6;pointer-events:none}html:not(.qpro) .qa-c[data-p][data-on]{transform:scale(1)})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 18:45:03] OK   /replace(index.css|.qa-lk svg{width:14px;height:14px}|.qa-lk svg{width:12px;height:12px})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 18:45:03] OK   [auto] /backup(index.html)
+    -> Backup saved: Materials/Backups/HTML/index_20261204_184503.html
+[2026-12-04 18:45:04] OK   /replace(index.html|index.js?v=2|index.js?v=3)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-04 18:45:04] OK   /replace(index.html|index.css?v=2|index.css?v=3)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-04 18:45:04] OK   [auto] /backup(service.js)
+    -> Backup saved: Materials/Backups/JS/service_20261204_184504.js
+[2026-12-04 18:45:05] OK   /replace(service.js|qasthra-offline-v18|qasthra-offline-v19)
+    -> Replaced 1 occurrence(s) in service.js
+[2026-12-04 18:45:05] DONE /auto(1)
+    -> 10/10 applied
