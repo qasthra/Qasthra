@@ -7788,3 +7788,91 @@
     -> Appended to index.css
 [2026-12-04 14:55:27] DONE /auto(1)
     -> 9/9 applied
+[2026-12-04 16:08:54] RUN  /auto(1)
+    -> 40 planner command(s)
+[2026-12-04 16:08:54] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261204_160854.js
+[2026-12-04 16:08:54] OK   /replace(index.js|else if(d.banner&&window.QPLAN&&window.QPLAN.pal(d.banner))cv.style.backgroundImage=window.QPLAN.pal(d.banner);|else if(d.app_accent&&window.QPLAN&&window.QPLAN.pal(d.app_accent))cv.style.backgroundImage=window.QPLAN.pal(d.app_accent);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 16:08:55] OK   /replace(index.js|if(d.ring&&window.QPLAN&&window.QPLAN.pal(d.ring)){inn.setAttribute('data-rg','');inn.style.setProperty('--rg',window.QPLAN.pal(d.ring))}if(d.p_accent&&window.QPLAN&&window.QPLAN.pal(d.p_accent))page.setAttribute('data-pa',d.p_accent);else page.removeAttribute('data-pa');|if(d.app_accent&&window.QPLAN&&window.QPLAN.pal(d.app_accent)){inn.setAttribute('data-rg','');inn.style.setProperty('--rg',window.QPLAN.pal(d.app_accent))})
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 16:08:55] OK   /replace(index.js|(pz&&pz.banner&&window.QPLAN?window.QPLAN.pal(pz.banner):'');if(pz&&pz.ring&&window.QPLAN&&window.QPLAN.pal(pz.ring)){cv.style.setProperty('--rg',window.QPLAN.pal(pz.ring));cv.setAttribute('data-rg','')}else cv.removeAttribute('data-rg');|(d.app_accent&&window.QPLAN?window.QPLAN.pal(d.app_accent):'');if(d.app_accent&&window.QPLAN&&window.QPLAN.pal(d.app_accent)){cv.style.setProperty('--rg',window.QPLAN.pal(d.app_accent));cv.setAttribute('data-rg','')}else cv.removeAttribute('data-rg');)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 16:08:56] OK   /replace(index.js|var pz={banner:d.banner\p\pnull,ring:d.ring\p\pnull,p_accent:d.p_accent\p\pnull},pz0={banner:pz.banner,ring:pz.ring,p_accent:pz.p_accent};if(window.QPLAN&&window.QPLAN.pro()){body.appendChild(mk('div','pfx-gap'));[['banner','Banner'],['ring','Ring'],['p_accent','Accent']].forEach(function(r){var g=mk('div','qs-sw-g'),k=r[0],w=mk('div','pfx-fl');g.setAttribute('role','radiogroup');g.setAttribute('aria-label',r[1]);[['','None','transparent']].concat(window.QPAL\p\p[]).forEach(function(x){var b=mk('button','qs-ac');b.type='button';b.setAttribute('role','radio');b.setAttribute('aria-label',x[1]);b.dataset.v=x[0];b.style.background=x[2];b.setAttribute('aria-checked',String((pz[k]\p\p'')===x[0]));b.onclick=function(){pz[k]=x[0]\p\pnull;g.querySelectorAll('.qs-ac').forEach(function(y){y.setAttribute('aria-checked',String(y===b))});paint();chk()};g.appendChild(b)});w.appendChild(mk('span','',r[1]));w.appendChild(g);body.appendChild(w)})}body.appendChild(msg);|body.appendChild(msg);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 16:08:56] OK   /replace(index.js|if(pz.banner!==pz0.banner\p\ppz.ring!==pz0.ring\p\ppz.p_accent!==pz0.p_accent)ch=true;|)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 16:08:57] OK   /replace(index.js|var oc=null;if(window.QPLAN&&window.QPLAN.pro()&&(pz.banner!==pz0.banner\p\ppz.ring!==pz0.ring\p\ppz.p_accent!==pz0.p_accent))oc={banner:pz.banner,ring:pz.ring,p_accent:pz.p_accent};|)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 16:08:57] OK   /replace(index.js|if(oc){var r2=await DB().from('profiles').update(oc).eq('id',d.id);if(r2.error)throw r2.error}|)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 16:08:57] OK   /replace(index.js|/premium_required/.test(em)?'Banner, ring and accent need a subscription.':|)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 16:08:58] OK   /replace(index.js|const accRow = () => { const cur = get('accent'); return '<div class="qs-row"><i class="qs-ic">' + ic('sun') + '</i><div class="qs-tx"><b>Accent</b>' + dsc('Accent') + '</div></div><div class="qs-sw-g" role="radiogroup" aria-label="Accent">' + ACC.map((x) => '<button class="qs-ac" type="button" role="radio" aria-checked="' + (x[0] === cur) + '" aria-label="' + x[1] + '" data-do="accent" data-v="' + x[0] + '" style="background:' + x[2] + '"></button>').join('') + '</div>'; };|const accRow = () => { const cur = get('accent'); return '<div class="qs-row"><i class="qs-ic">' + ic('sun') + '</i><div class="qs-tx"><b>Accent</b>' + dsc('Accent') + '</div></div><div class="qa-w"><div class="qa-car" role="radiogroup" aria-label="Accent">' + ACC.map((x) => { const p = /^x[sg]-/.test(x[0]); return '<button class="qa-c" type="button" role="radio" aria-checked="' + (x[0] === cur) + '" aria-label="' + x[1] + (p ? ' (premium)' : '') + '" data-do="accent" data-v="' + x[0] + '"' + (p ? ' data-p="1"' : '') + ' style="--c:' + x[2] + '">' + (p ? '<span class="qa-lk">' + (window.QPLAN ? window.QPLAN.badge() : '') + '</span>' : '') + '</button>'; }).join('') + '</div><div class="qa-ds">' + Array.from({ length: Math.ceil(ACC.length / 6) }, (_, i) => '<i class="qa-d" data-i="' + i + '"></i>').join('') + '</div></div>'; };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-04 16:08:58] OK   /append(index.js|(() => { const ctr = (car, c, sm) => car.scrollTo({ left: c.offsetLeft - (car.clientWidth - c.offsetWidth) / 2, behavior: sm ? 'smooth' : 'auto' }); const upd = (car) => { const cs = car.children, mid = car.scrollLeft + car.clientWidth / 2; let b = 0, bd = 1e9; for (let i = 0; i < cs.length; i++) { const d = Math.abs(cs[i].offsetLeft + cs[i].offsetWidth / 2 - mid); if (d < bd) { bd = d; b = i; } } for (let i = 0; i < cs.length; i++) cs[i].classList.toggle('mid', i === b); const ds = car.parentNode.querySelectorAll('.qa-d'), pg = Math.min(ds.length - 1, Math.floor(b / 6)); ds.forEach((d, i) => d.classList.toggle('on', i === pg)); }; const init = (car) => { if (car.dataset.i) return; car.dataset.i = '1'; let raf = 0; car.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; upd(car); }); }, { passive: true }); const on = car.querySelector('[aria-checked="true"]') || car.firstElementChild; let done = false; const go = () => { if (done || !car.clientWidth) return; done = true; ctr(car, on, false); upd(car); }; go(); if (window.ResizeObserver) new ResizeObserver(go).observe(car); else setTimeout(go, 200); car.parentNode.addEventListener('click', (e) => { const d = e.target.closest && e.target.closest('.qa-d'); if (!d) return; const c = car.children[Number(d.dataset.i) * 6]; if (c) ctr(car, c, true); }); }; const scan = () => document.querySelectorAll('.qa-car').forEach(init); new MutationObserver(scan).observe(document.body, { childList: true, subtree: true }); scan(); document.addEventListener('click', (e) => { const c = e.target.closest && e.target.closest('.qa-c'); if (c) ctr(c.parentNode, c, true); }); })();)
+    -> Appended to index.js
+[2026-12-04 16:08:59] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261204_160859.css
+[2026-12-04 16:08:59] OK   /replace(index.css|.qs-sw-g{display:grid;grid-template-columns:repeat(5,28px);justify-content:center;column-gap:20px;row-gap:16px;padding:14px 20px 16px}|)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:08:59] OK   /replace(index.css|.qs-ac{width:28px;height:28px;padding:0;border:1px solid var(--line);border-radius:50%;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:box-shadow .15s ease}|)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:00] OK   /replace(index.css|.qs-ac[aria-checked="true"]{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--mono)}|)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:00] OK   /replace(index.css|html:not(.qpro) .qs-ac[data-v^="xs-"],html:not(.qpro) .qs-ac[data-v^="xg-"]{opacity:.4}|)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:01] OK   /replace(index.css|.pfx[data-pa]{--accent:var(--ad);--accent-ink:#050505}@media (prefers-color-scheme:light){html:not([data-theme="dark"]) .pfx[data-pa]{--accent:var(--al);--accent-ink:var(--il)}}html[data-theme="light"] .pfx[data-pa]{--accent:var(--al);--accent-ink:var(--il)}.pfx[data-pa^="xg-"] .btn.btn-mono{background-image:var(--ag)}.pfx[data-pa] .vfy{color:var(--accent)}|)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:01] OK   /replace(index.css|.pfx-form .qs-sw-g{grid-template-columns:repeat(7,28px);column-gap:10px;row-gap:10px;padding:8px 0;justify-content:start}|)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:02] OK   /replace(index.css|html[data-accent="xs-crimson"],[data-pa="xs-crimson"]{|html[data-accent="xs-crimson"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:02] OK   /replace(index.css|html[data-accent="xs-coral"],[data-pa="xs-coral"]{|html[data-accent="xs-coral"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:03] OK   /replace(index.css|html[data-accent="xs-gold"],[data-pa="xs-gold"]{|html[data-accent="xs-gold"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:03] OK   /replace(index.css|html[data-accent="xs-lime"],[data-pa="xs-lime"]{|html[data-accent="xs-lime"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:03] OK   /replace(index.css|html[data-accent="xs-emerald"],[data-pa="xs-emerald"]{|html[data-accent="xs-emerald"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:04] OK   /replace(index.css|html[data-accent="xs-cyan"],[data-pa="xs-cyan"]{|html[data-accent="xs-cyan"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:04] OK   /replace(index.css|html[data-accent="xs-azure"],[data-pa="xs-azure"]{|html[data-accent="xs-azure"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:05] OK   /replace(index.css|html[data-accent="xs-violet"],[data-pa="xs-violet"]{|html[data-accent="xs-violet"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:05] OK   /replace(index.css|html[data-accent="xs-magenta"],[data-pa="xs-magenta"]{|html[data-accent="xs-magenta"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:06] OK   /replace(index.css|html[data-accent="xs-graphite"],[data-pa="xs-graphite"]{|html[data-accent="xs-graphite"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:06] OK   /replace(index.css|html[data-accent="xg-sunset"],[data-pa="xg-sunset"]{|html[data-accent="xg-sunset"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:07] OK   /replace(index.css|html[data-accent="xg-ocean"],[data-pa="xg-ocean"]{|html[data-accent="xg-ocean"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:07] OK   /replace(index.css|html[data-accent="xg-aurora"],[data-pa="xg-aurora"]{|html[data-accent="xg-aurora"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:08] OK   /replace(index.css|html[data-accent="xg-ember"],[data-pa="xg-ember"]{|html[data-accent="xg-ember"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:08] OK   /replace(index.css|html[data-accent="xg-forest"],[data-pa="xg-forest"]{|html[data-accent="xg-forest"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:08] OK   /replace(index.css|html[data-accent="xg-dusk"],[data-pa="xg-dusk"]{|html[data-accent="xg-dusk"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:09] OK   /replace(index.css|html[data-accent="xg-candy"],[data-pa="xg-candy"]{|html[data-accent="xg-candy"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:09] OK   /replace(index.css|html[data-accent="xg-steel"],[data-pa="xg-steel"]{|html[data-accent="xg-steel"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:10] OK   /replace(index.css|html[data-accent="xg-lava"],[data-pa="xg-lava"]{|html[data-accent="xg-lava"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:10] OK   /replace(index.css|html[data-accent="xg-nebula"],[data-pa="xg-nebula"]{|html[data-accent="xg-nebula"]{)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:11] OK   /replace(index.css|.qs-op[aria-selected="true"] svg{color:var(--accent)}|.qs-op[aria-selected="true"] svg{color:var(--mono)})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:11] OK   /replace(index.css|background:conic-gradient(from 124deg,transparent 0deg,color-mix(in srgb,var(--mono) 2.7%,transparent) 2deg,color-mix(in srgb,var(--mono) 18%,transparent) 5deg,color-mix(in srgb,var(--mono) 56%,transparent) 8deg,color-mix(in srgb,var(--mono) 95%,transparent) 11deg,color-mix(in srgb,var(--mono) 56%,transparent) 14deg,color-mix(in srgb,var(--mono) 18%,transparent) 17deg,color-mix(in srgb,var(--mono) 2.7%,transparent) 20deg,transparent 24deg,transparent 360deg)|background:conic-gradient(from 124deg,transparent 0deg,color-mix(in srgb,var(--wt,var(--mono)) 2.7%,transparent) 2deg,color-mix(in srgb,var(--wt,var(--mono)) 18%,transparent) 5deg,color-mix(in srgb,var(--wt,var(--mono)) 56%,transparent) 8deg,color-mix(in srgb,var(--wt,var(--mono)) 95%,transparent) 11deg,color-mix(in srgb,var(--wt,var(--mono)) 56%,transparent) 14deg,color-mix(in srgb,var(--wt,var(--mono)) 18%,transparent) 17deg,color-mix(in srgb,var(--wt,var(--mono)) 2.7%,transparent) 20deg,transparent 24deg,transparent 360deg))
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:12] OK   /replace(index.css|background:conic-gradient(from -50deg,transparent 0deg,color-mix(in srgb,var(--mono) 2.1%,transparent) 2deg,color-mix(in srgb,var(--mono) 14%,transparent) 5deg,color-mix(in srgb,var(--mono) 47%,transparent) 8deg,color-mix(in srgb,var(--mono) 80%,transparent) 11deg,color-mix(in srgb,var(--mono) 47%,transparent) 14deg,color-mix(in srgb,var(--mono) 14%,transparent) 17deg,color-mix(in srgb,var(--mono) 2.1%,transparent) 20deg,transparent 24deg,transparent 360deg)|background:conic-gradient(from -50deg,transparent 0deg,color-mix(in srgb,var(--wt2,var(--wt,var(--mono))) 2.1%,transparent) 2deg,color-mix(in srgb,var(--wt2,var(--wt,var(--mono))) 14%,transparent) 5deg,color-mix(in srgb,var(--wt2,var(--wt,var(--mono))) 47%,transparent) 8deg,color-mix(in srgb,var(--wt2,var(--wt,var(--mono))) 80%,transparent) 11deg,color-mix(in srgb,var(--wt2,var(--wt,var(--mono))) 47%,transparent) 14deg,color-mix(in srgb,var(--wt2,var(--wt,var(--mono))) 14%,transparent) 17deg,color-mix(in srgb,var(--wt2,var(--wt,var(--mono))) 2.1%,transparent) 20deg,transparent 24deg,transparent 360deg))
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-04 16:09:12] OK   /append(index.css|html[data-accent] .wb{--wt:var(--accent);--wt2:var(--accent)}html[data-accent="xg-sunset"] .wb{--wt2:#ec4899}html[data-accent="xg-ocean"] .wb{--wt2:#2563eb}html[data-accent="xg-aurora"] .wb{--wt2:#8b5cf6}html[data-accent="xg-ember"] .wb{--wt2:#ef4444}html[data-accent="xg-forest"] .wb{--wt2:#14b8a6}html[data-accent="xg-dusk"] .wb{--wt2:#f472b6}html[data-accent="xg-candy"] .wb{--wt2:#60a5fa}html[data-accent="xg-steel"] .wb{--wt2:#64748b}html[data-accent="xg-lava"] .wb{--wt2:#fb923c}html[data-accent="xg-nebula"] .wb{--wt2:#60a5fa}.qa-car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain;padding:22px calc(50% - 52px) 14px}.qa-car::-webkit-scrollbar{display:none}.qa-c{position:relative;flex:none;display:grid;place-items:center;width:104px;height:104px;padding:0;border:1px solid color-mix(in srgb,var(--mono) 22%,transparent);border-radius:28px;background:var(--c);scroll-snap-align:center;cursor:pointer;transform:scale(.8);opacity:.62;transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .3s ease,box-shadow .3s ease;-webkit-tap-highlight-color:transparent}.qa-c.mid{transform:scale(1);opacity:1;box-shadow:inset 0 -22px 26px -22px rgba(255,255,255,.4),0 16px 30px -18px rgba(0,0,0,.55)}.qa-c[aria-checked="true"]{outline:2px solid var(--mono);outline-offset:3px}.qa-c:focus-visible{outline:2px solid var(--mono);outline-offset:3px}html:not(.qpro) .qa-c[data-p]{filter:grayscale(.55) brightness(.9);opacity:.5}html:not(.qpro) .qa-c[data-p].mid{opacity:.72}.qa-lk{display:none;color:#fff;filter:drop-shadow(0 1px 3px rgba(0,0,0,.6))}html:not(.qpro) .qa-c[data-p] .qa-lk{display:flex}.qa-lk svg{display:block;width:26px;height:26px}.qa-ds{display:flex;justify-content:center;gap:10px;padding:2px 0 16px}.qa-d{width:8px;height:8px;border-radius:50%;background:color-mix(in srgb,var(--mono) 22%,transparent);cursor:pointer;transition:background .2s ease,transform .2s ease}.qa-d.on{background:var(--mono);transform:scale(1.15)}html[data-motion="reduce"] .qa-c,html[data-motion="reduce"] .qa-d{transition:none})
+    -> Appended to index.css
+[2026-12-04 16:09:12] DONE /auto(1)
+    -> 40/40 applied
