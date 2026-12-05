@@ -74,7 +74,7 @@ def rpc(fn, body):
     if SB_KEY.startswith("eyJ"):
         h["Authorization"] = "Bearer " + SB_KEY
     r = requests.post(SB_URL + "/rest/v1/rpc/" + fn, json=body, headers=h, timeout=10)
-    r.raise_for_status()
+    print("SUPABASE ERROR:", r.status_code, r.text, flush=True); r.raise_for_status()
     return r.json()
 
 
