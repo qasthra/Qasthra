@@ -8332,3 +8332,29 @@
     -> Replaced 1 occurrence(s) in index.js
 [2026-12-05 10:17:29] DONE /auto(1)
     -> 4/4 applied
+[2026-12-05 17:14:11] RUN  /auto(1)
+    -> 8 planner command(s)
+[2026-12-05 17:14:11] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261205_171411.js
+[2026-12-05 17:14:12] OK   /replace(index.js|['privacy', 'Privacy', 'shield'], ['data', 'Data', 'db']]|['privacy', 'Privacy', 'shield'], ['analytics', 'Analytics', 'chart'], ['data', 'Data', 'db']])
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 17:14:12] OK   /replace(index.js|const P = { fx: '|const P = { chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', fx: ')
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 17:14:12] OK   /replace(index.js|const secs = () => {|const ANM = [['Profile', 'info', [['Profile views'], ['Unique visitors'], ['Followers gained'], ['Partners'], ['Contributions'], ['Profile completeness'], ['Cosmetics unlocked'], ['Frames and banners used'], ['Account age'], ['Last active'], ['Sign-in streak'], ['Signed-in devices'], ['Bio characters used'], ['Profile edits']]], ['World', 'tab', [['Worlds visited'], ['Visits per day'], ['Most visited World'], ['Favorites saved', 'favs'], ['Favorites added this week'], ['History entries', 'hist'], ['Searches made'], ['Top search terms'], ['Average session time'], ['Longest session'], ['Tabs opened'], ['Tabs restored'], ['Coordinates copied'], ['Encrypted sessions'], ['Uploads'], ['Downloads'], ['Transfers total', 'xfer'], ['Peak activity hour'], ['Active days this month']]], ['Qasdat', 'db', [['Device storage used', 'store'], ['Qasdat size used'], ['Space remaining'], ['Items stored'], ['Largest item'], ['Saves'], ['Last save'], ['Last sync'], ['Sync success rate'], ['Sync failures'], ['Syncs this week'], ['Synced devices'], ['Conflicts resolved'], ['Exports'], ['Imports'], ['Resets']]]]; const AN = (c) => { const pro = !!(window.QPLAN && window.QPLAN.pro()); const live = { hist: c.hist, favs: c.favs, xfer: c.xfer, store: usage() }; return ANM.map((g) => '<div class="qs-an' + (pro ? '' : ' lk') + '"' + (pro ? '' : ' aria-disabled="true"') + '><div class="qs-an-h"><i class="qs-ic">' + ic(g[1]) + '</i><b>' + g[0] + ' analytics</b>' + (pro ? '' : '<span class="qs-an-p">' + ic('lock') + 'Premium</span>') + '</div>' + g[2].map((m) => '<div class="qs-row qs-an-r"><div class="qs-tx"><b>' + m[0] + '</b></div><span class="qs-v">' + (pro ? (live[m[1]] != null ? live[m[1]] : '-') : '---') + '</span></div>').join('') + '</div>'); }; const secs = () => {)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 17:14:13] OK   /replace(index.js|data: [act('download', 'Export', 'export', 'JSON')|analytics: AN(c), data: [act('download', 'Export', 'export', 'JSON')
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 17:14:13] OK   /replace(index.js|window.addEventListener('qprof', () => { if (root) load(); });|window.addEventListener('qprof', () => { if (root) { load(); refresh(); } });)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 17:14:14] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261205_171414.css
+[2026-12-05 17:14:14] OK   /append(index.css|.qs-an{border-bottom:1px solid var(--line)}\n.qs-an:last-child{border-bottom:0}\n.qs-an-h{display:flex;align-items:center;gap:14px;padding:14px 16px;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--gray) 8%,transparent);color:var(--mono);font:700 14px/1.2 var(--font)}\n.qs-an-h b{flex:1;min-width:0}\n.qs-an-p{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--mono);font:700 12px/1 var(--font);letter-spacing:.02em}\n.qs-an-p svg{width:12px;height:12px}\n.qs-sec .qs-an-r{min-height:48px;padding:10px 16px}\n.qs-an.lk{pointer-events:none;-webkit-user-select:none;user-select:none}\n.qs-an.lk .qs-an-r,.qs-an.lk .qs-an-h>:not(.qs-an-p){opacity:.38}\n.qs-an.lk .qs-an-r .qs-v{filter:blur(2px)})
+    -> Appended to index.css
+[2026-12-05 17:14:14] OK   [auto] /backup(index.html)
+    -> Backup saved: Materials/Backups/HTML/index_20261205_171414.html
+[2026-12-05 17:14:14] OK   /replace(index.html|index.css?v=3|index.css?v=4)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-05 17:14:15] OK   /replace(index.html|index.js?v=4|index.js?v=5)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-05 17:14:15] DONE /auto(1)
+    -> 8/8 applied
