@@ -24,7 +24,7 @@ MEMORY = os.path.join(MANAGER, "memory.txt")
 PLANNER = os.path.join(MANAGER, "planner.md")
 MATERIALS = os.path.join(ROOT, "Materials")
 FOLDERS = {"backup": "Backups", "chunk": "Chunks", "proto": "Prototypes"}
-TYPES = {".html": "HTML", ".css": "CSS", ".js": "JS", ".ts": "TS"}
+TYPES = {".html": "HTML", ".css": "CSS", ".js": "JS", ".py": "PY"}
 SKIP_DIRS = {"Materials", "Manager", "Sources", ".git"}
 CHUNK_SIZE = 100
 MUTATING = {"replace", "append", "delete", "proto"}
@@ -413,7 +413,7 @@ Usage:  python Manager/operator.py "/command(data)"
         python Manager/operator.py            (interactive, q to quit)
 
 Commands
-  /find(text)               search every html/css/js file
+  /find(text)               search every html/css/js/py file
   /find(file|text)          search one file
   /replace(file|old|new)    replace every occurrence (\n \t work, \p is a pipe)
   /append(file|text)        add text at the end of a file
