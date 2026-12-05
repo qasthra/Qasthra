@@ -8250,3 +8250,45 @@
     -> Replaced 1 occurrence(s) in index.js
 [2026-12-04 21:10:13] DONE /auto(1)
     -> 9/9 applied
+[2026-12-05 08:42:13] RUN  /auto(1)
+    -> 3 planner command(s)
+[2026-12-05 08:42:13] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261205_084213.js
+[2026-12-05 08:42:14] OK   /replace(index.js|const hd = anchor.querySelector('.pfx-act'); if (hd) hd.after(box); else anchor.after(box);|const hd = anchor.querySelector('.pfx-who'); if (hd) hd.after(box); else anchor.after(box);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 08:42:15] OK   /replace(index.js|const H = 280, PX = 12|const H = 190, PX = 12)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 08:42:15] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261205_084215.css
+[2026-12-05 08:42:16] OK   /replace(index.css|.cg{position:relative;margin:16px -20px 0}|.cg{position:relative;margin:4px -20px 0})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-05 08:42:16] DONE /auto(1)
+    -> 3/3 applied
+[2026-12-05 08:44:33] RUN  /auto(1)
+    -> 6 planner command(s)
+[2026-12-05 08:44:33] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261205_084433.css
+[2026-12-05 08:44:34] OK   /replace(index.css|.qd-ls{display:flex;flex-direction:column;height:100%;overflow-y:auto;|.qd-ls{display:flex;flex-direction:column;gap:10px;height:100%;padding:16px var(--sbx,24px) 24px;overflow-y:auto;)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-05 08:44:34] OK   /replace(index.css|.qd-c{position:relative;flex:none;min-width:0;container-type:inline-size;color:var(--mono)} .qd-c+.qd-c{border-top:1px solid var(--line)}|.qd-c{position:relative;flex:none;min-width:0;container-type:inline-size;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--mono)})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-05 08:44:35] OK   /replace(index.css|.qd-sc{padding:28px var(--sbx,24px)}|.qd-sc{padding:14px 14px 0})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-05 08:44:35] OK   /replace(index.css|.qd-ft{display:none;align-items:center;justify-content:flex-end;padding:0 var(--sbx,24px) 20px}|.qd-ft{display:none;align-items:center;justify-content:flex-end;padding:0 14px 12px})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-05 08:44:36] OK   /replace(index.css|.qd-ct{margin:0;font:700 clamp(24px,6vw,32px)/1.15 var(--font);|.qd-ct{margin:0;font:700 clamp(17px,4.6vw,20px)/1.25 var(--font);)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-05 08:44:36] OK   /replace(index.css|align-self:center;display:flex;align-items:center;justify-content:center;width:calc(100% - 2 * var(--sbx,24px));max-width:728px;height:clamp(50px,9vh,90px);margin-top:10px;|align-self:stretch;display:flex;align-items:center;justify-content:center;width:auto;max-width:none;height:clamp(50px,9vh,90px);margin-top:0;)
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-05 08:44:36] DONE /auto(1)
+    -> 6/6 applied
+[2026-12-05 08:48:37] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-12-05 08:48:38] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261205_084838.js
+[2026-12-05 08:48:38] OK   /replace(index.js|const PEND = new WeakMap(); let N = 0;|const PEND = new WeakMap(); let N = 0; const bridge = (f, t) => { const MAX = 100000; let uid = null, to = 0, pend = null; const key = () => 'qs:wp:' + uid + ':' + t; const who = async () => { try { const r = await window.db.auth.getSession(); return r.data.session.user.id; } catch (e) { return 'guest'; } }; const rdL = () => { try { const x = JSON.parse(localStorage.getItem(key())); return x && typeof x.at === 'number' ? x : null; } catch (e) { return null; } }; const wrL = (x) => { try { localStorage.setItem(key(), JSON.stringify(x)); } catch (e) {} }; const rdR = async () => { if (uid === 'guest') return null; if (!window.db) return null; try { const r = await window.db.rpc('get_world_progress', { c: t }); const x = r && !r.error ? r.data : null; return x && x.at ? { d: x.d, at: Date.parse(x.at) } : null; } catch (e) { return null; } }; const up = async () => { clearTimeout(to); to = 0; if (pend && uid !== 'guest' && window.db) { const x = pend; pend = null; try { const r = await window.db.rpc('save_world_progress', { c: t, d: x.d, a: new Date(x.at).toISOString() }); if (r && r.error && !pend) pend = x; } catch (e) { if (!pend) pend = x; } } if (!f.isConnected) off(); }; const onMsg = async (ev) => { if (!f.isConnected) { up(); return; } if (ev.source !== f.contentWindow) return; const m = ev.data; if (!m) return; if (m.qw !== 1) return; if (!uid) uid = await who(); if (m.t === 'load') { const lo = rdL(); const re = await Promise.race([rdR(), new Promise((z) => setTimeout(() => z(null), 1500))]); const best = re ? (lo ? (re.at > lo.at ? re : lo) : re) : lo; if (best && best === re) wrL(re); if (f.isConnected && f.contentWindow) f.contentWindow.postMessage({ qw: 1, t: 'state', d: best ? best.d : null }, '*'); return; } if (m.t === 'save') { let s; try { s = JSON.stringify(m.d); } catch (e) { return; } if (typeof s !== 'string') return; if (s.length > MAX) return; const x = { d: JSON.parse(s), at: Date.now() }; wrL(x); pend = x; if (!to) to = setTimeout(up, 3000); } }; const vis = () => { if (document.visibilityState === 'hidden' && pend) up(); }; const hide = () => { if (pend) up(); }; const off = () => { window.removeEventListener('message', onMsg); document.removeEventListener('visibilitychange', vis); window.removeEventListener('pagehide', hide); }; window.addEventListener('message', onMsg); document.addEventListener('visibilitychange', vis); window.addEventListener('pagehide', hide); };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 08:48:40] OK   /replace(index.js|f.src = d.github; w.appendChild(f); b.appendChild(w);|f.src = d.github; w.appendChild(f); b.appendChild(w); bridge(f, t);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 08:48:40] DONE /auto(1)
+    -> 2/2 applied
