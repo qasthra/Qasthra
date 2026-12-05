@@ -8418,3 +8418,51 @@
     -> Appended to index.css
 [2026-12-05 17:42:01] DONE /auto(1)
     -> 8/8 applied
+[2026-12-05 18:02:06] RUN  /auto(1)
+    -> 20 planner command(s)
+[2026-12-05 18:02:06] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261205_180206.js
+[2026-12-05 18:02:06] OK   /replace(index.js|const c = el('article', 'qd-c'), sc = el('div', 'qd-sc'), pr = (x.properties && x.properties[0])|const c = el('article', 'sr-i sr-a sr-q'), sc = el('div', 'sr-tx'), pr = (x.properties && x.properties[0]))
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 18:02:07] OK   /replace(index.js|const h = el('div', 'qd-h'); h.appendChild(el('h3', 'qd-ct', x.title)); if (can) h.appendChild(mkVote());|const h = el('div', 'qq-k'); sc.appendChild(el('b', '', x.title)); if (can) h.appendChild(mkVote());)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 18:02:07] OK   /replace(index.js|h.appendChild(ib); sc.appendChild(h); { const au = el('p', 'qd-au', 'Author: ' + x.author); sc.appendChild(au);|h.appendChild(ib); { const au = el('span', '', 'Author: ' + x.author); sc.appendChild(au);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 18:02:08] OK   /replace(index.js|sc.appendChild(el('p', 'qd-ds', x.description));|if (x.description) sc.appendChild(el('p', 'sr-d', x.description));)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 18:02:08] OK   /replace(index.js|e.appendChild(document.createTextNode(': ' + s[1])); sc.appendChild(e); }); c.appendChild(sc); c.appendChild(pp); if (can) { const f = el('div', 'qd-ft'); f.appendChild(mkVote()); c.appendChild(f); } const place|e.appendChild(document.createTextNode(': ' + s[1])); pp.insertBefore(e, dv); }); c.appendChild(el('div', 'sr-cv sr-c0')); const rw = el('div', 'sr-r'); rw.appendChild(el('div', 'sr-av', String(x.title == null ? '?' : x.title).charAt(0).toUpperCase())); rw.appendChild(sc); c.appendChild(rw); c.appendChild(h); c.appendChild(pp); const place)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 18:02:09] OK   /replace(index.js|const lsr = c.closest('.qd-ls');|const lsr = c.closest('.sr-l');)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 18:02:09] OK   /replace(index.js|pp.hidden = false; place();|pp.hidden = false; c.classList.add('qq-up'); place();)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 18:02:10] OK   /replace(index.js|pp._t = setTimeout(() => { pp.hidden = true; }, 180);|pp._t = setTimeout(() => { pp.hidden = true; c.classList.remove('qq-up'); }, 180);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 18:02:10] OK   /replace(index.js|const ls = el('div', 'qd-ls'); ls.appendChild(ad());|const ls = el('div', 'sr-l sr-la'); ls.style.setProperty('--n', String(Math.max(1, Math.min(rows.filter((x) => x.status === 'published').length, 6)))); ls.appendChild(ad());)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 18:02:10] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261205_180210.css
+[2026-12-05 18:02:10] OK   /delete(index.css|.qd-ls)
+    -> Deleted 2 line(s) from index.css
+[2026-12-05 18:02:11] OK   /delete(index.css|.qd-c{position)
+    -> Deleted 1 line(s) from index.css
+[2026-12-05 18:02:11] OK   /delete(index.css|.qd-sc{)
+    -> Deleted 1 line(s) from index.css
+[2026-12-05 18:02:12] OK   /delete(index.css|.qd-h{display)
+    -> Deleted 1 line(s) from index.css
+[2026-12-05 18:02:12] OK   /delete(index.css|.qd-ct{)
+    -> Deleted 2 line(s) from index.css
+[2026-12-05 18:02:13] OK   /delete(index.css|.qd-au{)
+    -> Deleted 1 line(s) from index.css
+[2026-12-05 18:02:13] OK   /delete(index.css|.qd-ds{)
+    -> Deleted 1 line(s) from index.css
+[2026-12-05 18:02:14] OK   /delete(index.css|.qd-ft{display)
+    -> Deleted 2 line(s) from index.css
+[2026-12-05 18:02:14] OK   /delete(index.css|.qd-ft .qd-v{display:none)
+    -> Deleted 1 line(s) from index.css
+[2026-12-05 18:02:14] OK   /append(index.css|.sr-q{overflow:visible;cursor:default} .sr-q .sr-cv{border-radius:13px 13px 0 0} .sr-q.qq-up{z-index:6} .qq-k{position:absolute;top:6px;right:8px;z-index:2;display:flex;align-items:center;gap:2px})
+    -> Appended to index.css
+[2026-12-05 18:02:15] OK   /append(index.css|.sr-q .qd-pop{width:min(360px,calc(100% - 24px));max-height:min(60vh,420px);overflow-y:auto;text-align:center;scrollbar-width:none} .sr-q .qd-pop::-webkit-scrollbar{display:none})
+    -> Appended to index.css
+[2026-12-05 18:02:15] DONE /auto(1)
+    -> 20/20 applied
