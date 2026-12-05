@@ -8374,3 +8374,23 @@
     -> Replaced 1 occurrence(s) in index.js
 [2026-12-05 17:19:35] DONE /auto(1)
     -> 1/1 applied
+[2026-12-05 17:23:25] RUN  /auto(1)
+    -> 6 planner command(s)
+[2026-12-05 17:23:25] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261205_172325.js
+[2026-12-05 17:23:25] OK   /replace(index.js|const AN = (c) => { const pro = !!(window.QPLAN && window.QPLAN.pro()); const live = { hist: c.hist, favs: c.favs, xfer: c.xfer, store: usage() }; return ANM.map((g) => '<div class="qs-an' + (pro ? '' : ' lk') + '"' + (pro ? '' : ' aria-disabled="true"') + '><div class="qs-an-h"><i class="qs-ic">' + ic(g[1]) + '</i><b>' + g[0] + ' analytics</b>' + (pro ? '' : '<span class="qs-an-p">' + ic('lock') + 'Premium</span>') + '</div>' + g[2].map((m) => '<div class="qs-row qs-an-r"><div class="qs-tx"><b>' + m[0] + '</b></div><span class="qs-v">' + (pro ? (live[m[1]] != null ? live[m[1]] : '-') : '---') + '</span></div>').join('') + '</div>'); };|const AN = (c) => { const pro = !!(window.QPLAN && window.QPLAN.pro()); const live = { hist: c.hist, favs: c.favs, xfer: c.xfer, store: usage() }; return ['<div class="qs-an' + (pro ? '' : ' lk') + '"' + (pro ? '' : ' aria-disabled="true"') + '><div class="qs-an-h"><i class="qs-ic">' + ic('chart') + '</i><b>Analytics</b>' + (pro ? '' : '<span class="qs-an-p">' + ic('lock') + 'Premium</span>') + '</div>' + ANM.map((g) => '<div class="qs-an-g"><p class="qs-an-t">' + g[0] + '</p><div class="qs-an-m">' + g[1].map((m) => '<div class="qs-an-c"><span>' + m[0] + '</span><b>' + (pro ? (live[m[1]] != null ? live[m[1]] : '-') : '---') + '</b></div>').join('') + '</div></div>').join('') + '</div>']; };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 17:23:26] OK   /replace(index.js|['Profile', 'info', [|['Profile', [)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 17:23:26] OK   /replace(index.js|['World', 'tab', [|['World', [)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 17:23:27] OK   /replace(index.js|['Qasdat', 'db', [|['Qasdat', [)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-05 17:23:27] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261205_172327.css
+[2026-12-05 17:23:28] OK   /delete(index.css|.qs-an)
+    -> Deleted 10 line(s) from index.css
+[2026-12-05 17:23:28] OK   /append(index.css|.qs-an-h{display:flex;align-items:center;gap:12px;padding:12px 14px;border-bottom:1px solid var(--line);color:var(--mono);font:700 14px/1.2 var(--font)}\n.qs-an-h b{flex:1;min-width:0}\n.qs-an-p{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--mono);font:700 12px/1 var(--font);letter-spacing:.02em}\n.qs-an-p svg{width:12px;height:12px}\n.qs-an-g{padding:8px 12px 10px;border-bottom:1px solid var(--line)}\n.qs-an-g:last-child{border-bottom:0}\n.qs-an-t{margin:0 0 6px;color:var(--gray);font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase}\n.qs-an-m{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:4px}\n.qs-an-c{display:flex;flex-direction:column;gap:2px;min-width:0;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:color-mix(in srgb,var(--gray) 6%,transparent)}\n.qs-an-c span{color:var(--gray);font:500 10.5px/1.2 var(--font);overflow-wrap:anywhere}\n.qs-an-c b{min-width:0;color:var(--mono);font:700 12px/1.1 var(--font);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n.qs-an.lk{pointer-events:none;-webkit-user-select:none;user-select:none}\n.qs-an.lk .qs-an-g,.qs-an.lk .qs-an-h>:not(.qs-an-p){opacity:.38}\n.qs-an.lk .qs-an-c b{filter:blur(2px)})
+    -> Appended to index.css
+[2026-12-05 17:23:28] DONE /auto(1)
+    -> 6/6 applied
