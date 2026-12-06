@@ -8573,3 +8573,19 @@
     -> Replaced 1 occurrence(s) in index.css
 [2026-12-06 08:22:27] DONE /auto(1)
     -> 4/4 applied
+[2026-12-06 08:30:10] RUN  /auto(1)
+    -> 4 planner command(s)
+[2026-12-06 08:30:10] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261206_083010.js
+[2026-12-06 08:30:10] OK   /replace(index.js|h.appendChild(el('b', '', x.title)); if (can) h.appendChild(mkVote()); else if (x.votes != null) { const rp = el('span', 'qd-rp', pct(x)); rp.setAttribute('aria-label', 'Credibility'); h.appendChild(rp); } sc.appendChild(h);|if (can) h.appendChild(mkVote()); else if (x.votes != null) { const rp = el('span', 'qd-rp', pct(x)); rp.setAttribute('aria-label', 'Credibility'); h.appendChild(rp); } h.appendChild(el('b', '', x.title)); sc.appendChild(h);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 08:30:11] OK   /replace(index.js|v.innerHTML = '<button class="qd-vb" type="button" data-v="1" aria-label="Upvote">' + chev(true) + '</button><span class="qd-vp"></span><button class="qd-vb" type="button" data-v="-1" aria-label="Downvote">' + chev(false) + '</button>';|v.innerHTML = '<button class="qd-vb" type="button" data-v="-1" aria-label="Downvote">' + chev(false) + '</button><span class="qd-vp"></span><button class="qd-vb" type="button" data-v="1" aria-label="Upvote">' + chev(true) + '</button>';)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 08:30:11] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261206_083011.css
+[2026-12-06 08:30:12] OK   /replace(index.css|.qq-t{display:flex;align-items:center;justify-content:flex-start;gap:.5em;max-width:100%;min-width:0}|.qq-t{display:flex;flex-direction:column;align-items:flex-start;gap:.15em;max-width:100%;min-width:0})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-06 08:30:13] OK   /replace(index.css|@container sra (min-height:280px){.qq-t{justify-content:center}|@container sra (min-height:280px){.qq-t{align-items:center})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-06 08:30:13] DONE /auto(1)
+    -> 4/4 applied
