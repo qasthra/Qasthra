@@ -8671,3 +8671,30 @@
     -> Deleted 1 line(s) from index.css
 [2026-12-06 09:17:14] DONE /auto(1)
     -> 29/29 applied
+[2026-12-06 09:28:57] RUN  /auto(1)
+    -> 5 planner command(s)
+[2026-12-06 09:28:57] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261206_092857.js
+[2026-12-06 09:28:57] FAIL /replace(index.js|<p class="qs-ap-n">Base URL: https://hwffsxhonbymzwomhoyd.supabase.co/functions/v1/api</p>|)
+    -> The old text was not found in index.js.
+    -> fix: Run /find(file|part of the old text) and copy the exact text, or run /status because it may already be applied.
+[2026-12-06 09:28:57] ROLL /auto(1)
+    -> 0 file(s) restored, 1 helper file(s) removed
+[2026-12-06 09:28:57] STOP /auto(1)
+    -> stopped at step 1/5, nothing was applied
+[2026-12-06 09:29:31] RUN  /auto(1)
+    -> 4 planner command(s)
+[2026-12-06 09:29:31] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261206_092931.js
+[2026-12-06 09:29:32] OK   /replace(index.js|const APE = [[|const APC = 'curl -H "Authorization: Bearer qk_YOURKEY" "https://hwffsxhonbymzwomhoyd.supabase.co/functions/v1/api/v1/worlds?q=test"'; const APE = [[)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:29:32] OK   /replace(index.js|then the key.</p></div></div>']; }; const secs|then the key.</p></div><div class="qs-an-g"><p class="qs-an-t">Try it</p><p class="qs-ap-n">Replace qk_YOURKEY with your key. Add limit and offset to page through results. A 429 means slow down and try again shortly.</p><code class="qs-ap-c">' + esc(APC) + '</code><div class="qs-ap-a">' + apiBtn('apicurl', 'Copy command', 'btn-mono') + '</div></div></div>']; }; const secs)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:29:33] OK   /replace(index.js|apidone: () => { APN = ''; refresh(); },|apicurl: async () => { try { await navigator.clipboard.writeText(APC); toast('Command copied.'); } catch (e) { toast('Copy failed. Select the command and copy it.'); } }, apidone: () => { APN = ''; refresh(); },)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:29:33] OK   [auto] /backup(index.html)
+    -> Backup saved: Materials/Backups/HTML/index_20261206_092933.html
+[2026-12-06 09:29:34] OK   /replace(index.html|index.js?v=6|index.js?v=7)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-06 09:29:34] DONE /auto(1)
+    -> 4/4 applied
