@@ -8589,3 +8589,15 @@
     -> Replaced 1 occurrence(s) in index.css
 [2026-12-06 08:30:13] DONE /auto(1)
     -> 4/4 applied
+[2026-12-06 08:34:08] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-12-06 08:34:08] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261206_083408.js
+[2026-12-06 08:34:09] OK   /replace(index.js|const e = ent(cur()); const on = e.k !== 'universe' && document.activeElement !== i;|const e = ent(cur()); document.body.classList.toggle('qb-noorb', e.k === 'coord' ? true : e.k === 'search' && e.q.charAt(0) === '@'); const on = e.k !== 'universe' && document.activeElement !== i;)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 08:34:10] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261206_083410.css
+[2026-12-06 08:34:11] OK   /replace(index.css|.qb-orb{display:none}|.qb-orb{display:none}\n@media (max-width:560px){body.qb-noorb .qb-orb,body.qb-noorb .qb-orb.on{display:none!important}})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-06 08:34:11] DONE /auto(1)
+    -> 2/2 applied
