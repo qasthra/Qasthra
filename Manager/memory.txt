@@ -8557,3 +8557,19 @@
     -> Replaced 1 occurrence(s) in index.css
 [2026-12-06 08:13:15] DONE /auto(1)
     -> 10/10 applied
+[2026-12-06 08:22:24] RUN  /auto(1)
+    -> 4 planner command(s)
+[2026-12-06 08:22:24] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261206_082224.js
+[2026-12-06 08:22:24] OK   /replace(index.js|const apiLoad = async () => {|const APU = (k) => { const c = Number(k.cap); if (!(c > 0)) return '-'; return Number((Number(k.used > 0 ? k.used : 0) / c * 100).toFixed(1)) + '% Used'; }; const apiLoad = async () => {)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 08:22:25] OK   /replace(index.js|'<div class="qs-an-m">' + mk('Key'|'<div class="qs-an-m qs-ap-m">' + mk('Key')
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 08:22:26] OK   /replace(index.js|mk('Created', esc(ANF(APK.created_at, 't'))) + '</div>|mk('Created', esc(ANF(APK.created_at, 't'))) + mk('Usage', esc(APU(APK))) + '</div>)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 08:22:26] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261206_082226.css
+[2026-12-06 08:22:27] OK   /replace(index.css|.qs-ap-e{display:grid;gap:4px;margin-bottom:8px}|.qs-ap-m{grid-template-columns:repeat(3,minmax(0,1fr));align-items:center}\n.qs-ap-e{display:grid;gap:4px;margin-bottom:8px})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-06 08:22:27] DONE /auto(1)
+    -> 4/4 applied

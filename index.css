@@ -882,6 +882,7 @@ html[data-motion="reduce"] .qd-pop,html[data-motion="reduce"] .qd-ov{transition:
 .qs-ap-c{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:color-mix(in srgb,var(--gray) 6%,transparent);color:var(--mono);font:600 12px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere;-webkit-user-select:all;user-select:all}
 .qs-ap-a{display:flex;gap:8px;margin-top:8px}
 .qs-ap-bt{flex:1;min-height:36px;padding:8px 12px;font-size:13px}
+.qs-ap-m{grid-template-columns:repeat(3,minmax(0,1fr));align-items:center}
 .qs-ap-e{display:grid;gap:4px;margin-bottom:8px}
 .qs-ap-e .qs-an-c{flex-direction:row;align-items:center;justify-content:space-between;gap:8px}
 .qs-ap-e .qs-an-c b{flex:1}
