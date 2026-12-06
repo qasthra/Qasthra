@@ -8791,3 +8791,27 @@
     -> Appended to index.css
 [2026-12-06 09:59:39] DONE /auto(1)
     -> 3/3 applied
+[2026-12-06 10:03:21] RUN  /auto(1)
+    -> 6 planner command(s)
+[2026-12-06 10:03:22] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261206_100322.js
+[2026-12-06 10:03:22] OK   /replace(index.js|const prem = () => { if (window.QGUEST && window.QGUEST.on()) return ''; const pro = !!(window.QPLAN && window.QPLAN.pro()); let since = ''; try { if (pro && ANV && ANV.ps) since = ANF(ANV.ps, 't'); } catch (e) {} const P = ['Premium accent colors', 'Your accent on your public profile', 'Premium badge beside your name', 'Analytics dashboard', 'API key and endpoints', '500-character bio']; return '<div class="qs-pr' + (pro ? ' on' : '') + '"><div class="qs-pr-h"><i class="qs-pr-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg></i><div class="qs-pr-t"><b>Qasthra Premium</b><span>' + (pro ? (since && since !== '-' ? 'Since ' + since : 'Active') : '$4.99/mo') + '</span></div></div><ul class="qs-pr-l">' + P.map((x) => '<li>' + CHK + '<span>' + x + '</span></li>').join('') + '</ul><button class="btn btn-mono qs-pr-bt" type="button"' + (pro ? ' disabled' : '') + '>' + (pro ? 'Premium active' : 'Subscribe') + '</button></div>'; };|const prem = () => { if (window.QGUEST && window.QGUEST.on()) return ''; if (window.QPLAN && window.QPLAN.pro()) return ''; const P = ['Premium accent colors', 'Accent on your public profile', 'Premium badge beside your name', 'Analytics dashboard', 'API key and endpoints', '500-character bio']; return '<section class="qs-pr" aria-label="Qasthra Premium"><div class="qs-pr-h"><i class="qs-pr-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg></i><div class="qs-pr-t"><b>Qasthra Premium</b><span>Unlock everything</span></div><div class="qs-pr-pc"><b>$4.99</b><span>/mo</span></div></div><ul class="qs-pr-l">' + P.map((x) => '<li><i class="qs-pr-ck">' + CHK + '</i><span>' + x + '</span></li>').join('') + '</ul><button class="btn btn-mono qs-pr-bt" type="button">Subscribe</button></section>'; };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 10:03:22] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261206_100322.css
+[2026-12-06 10:03:22] OK   /delete(index.css|.qs-pr{margin:12px 0)
+    -> Deleted 1 line(s) from index.css
+[2026-12-06 10:03:23] OK   /append(index.css|.qs-pr{display:grid;gap:14px;margin:12px 0;padding:14px;border:1px solid var(--line);border-radius:16px;background:radial-gradient(120% 90% at 0 0,color-mix(in srgb,var(--mono) 9%,transparent),transparent 62%),color-mix(in srgb,var(--gray) 6%,transparent);text-align:left}\nhtml.qpro .qs-pr{display:none}\n.qs-pr-h{display:flex;align-items:center;gap:12px}\n.qs-pr-ic{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:12px;border:1px solid var(--line);background:var(--mono);color:var(--mono-ink)}\n.qs-pr-t{display:grid;gap:2px;min-width:0;flex:1}\n.qs-pr-t b{font-size:16px;font-weight:700;color:var(--mono)}\n.qs-pr-t span{font-size:13px;color:var(--gray)}\n.qs-pr-pc{display:flex;align-items:baseline;gap:2px;flex:none}\n.qs-pr-pc b{font-size:20px;font-weight:800;color:var(--mono)}\n.qs-pr-pc span{font-size:13px;color:var(--gray)}\n.qs-pr-l{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid var(--line);display:grid;gap:10px}\n.qs-pr-l li{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mono)}\n.qs-pr-ck{display:grid;place-items:center;flex:none;width:20px;height:20px;border-radius:50%;border:1px solid var(--line);color:var(--mono)}\n.qs-pr-ck svg{width:12px;height:12px}\n.qs-pr-bt{width:100%})
+    -> Appended to index.css
+[2026-12-06 10:03:23] OK   [auto] /backup(index.html)
+    -> Backup saved: Materials/Backups/HTML/index_20261206_100323.html
+[2026-12-06 10:03:24] OK   /replace(index.html|index.css?v=5|index.css?v=6)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-06 10:03:24] OK   /replace(index.html|index.js?v=8|index.js?v=9)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-06 10:03:24] OK   [auto] /backup(service.js)
+    -> Backup saved: Materials/Backups/JS/service_20261206_100324.js
+[2026-12-06 10:03:25] OK   /replace(service.js|qasthra-offline-v20|qasthra-offline-v21)
+    -> Replaced 1 occurrence(s) in service.js
+[2026-12-06 10:03:25] DONE /auto(1)
+    -> 6/6 applied
