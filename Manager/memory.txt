@@ -8601,3 +8601,73 @@
     -> Replaced 1 occurrence(s) in index.css
 [2026-12-06 08:34:11] DONE /auto(1)
     -> 2/2 applied
+[2026-12-06 09:17:00] RUN  /auto(1)
+    -> 29 planner command(s)
+[2026-12-06 09:17:01] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261206_091700.js
+[2026-12-06 09:17:01] OK   /replace(index.js|['all', 'Worlds'], ['accounts', 'Accounts']|['accounts', 'Accounts'], ['all', 'Worlds'])
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:01] OK   /replace(index.js|const ORD = { qastdat: 0, all: 1, accounts: 2 };|const ORD = { qastdat: 0, accounts: 1, all: 2 };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:02] OK   /replace(index.js|const pp = el('div', 'qd-pop'),|const pageOf = () => { const pp = el('div', 'qd-pg'),)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:02] OK   /replace(index.js|pp.hidden = true; if (tg.children.length|if (tg.children.length)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:03] OK   /replace(index.js|pp.insertBefore(e, dv); }); c.appendChild(el('div', 'sr-cv sr-c0'));|pp.insertBefore(e, dv); }); return pp; }; c._pg = pageOf; c.appendChild(el('div', 'sr-cv sr-c0'));)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:03] OK   /replace(index.js|const ov = el('div', 'qd-ov'); ov.appendChild(pp); const onKey = (e) => { if (e.key === 'Escape') shut(); }; const shut = () => { if (!ov.classList.contains('on')) return; document.removeEventListener('keydown', onKey); c.setAttribute('aria-expanded', 'false'); ov.classList.remove('on'); clearTimeout(ov._t); ov._t = setTimeout(() => { pp.hidden = true; ov.remove(); }, 180); }; const show = () => { clearTimeout(ov._t); document.body.appendChild(ov); pp.hidden = false; c.setAttribute('aria-expanded', 'true'); document.addEventListener('keydown', onKey); void ov.offsetWidth; ov.classList.add('on'); }; ov.addEventListener('click', (e) => { if (!e.target.closest('.qd-pop')) shut(); }); c.tabIndex = 0; c.setAttribute('aria-haspopup', 'dialog'); c.setAttribute('aria-expanded', 'false'); c.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('.qd-vb')) return; show(); });|const show = () => { if (window.QFIND && window.QFIND.qd) window.QFIND.qd(x, pageOf); }; c.tabIndex = 0; c.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('.qd-vb')) return; show(); });)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:03] OK   /replace(index.js|let on = false, outA = null;|let on = false, outA = null, RT = null;)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:04] OK   /replace(index.js|on = t === 'all' ? false : t;|on = t === 'all' ? false : t; document.body.classList.toggle('qb-noorbq', on === 'qastdat');)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:04] OK   /replace(index.js|const reset = () => { on = false;|const reset = () => { on = false; document.body.classList.remove('qb-noorbq');)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:05] OK   /replace(index.js|window.QDAT = { reset: reset, worlds: fillW,|window.QDAT = { reset: reset, worlds: fillW, page: (x) => card(x, false)._pg(), mem: () => { RT = { t: (window.QSEO && window.QSEO._k) || '', k: on || 'all' }; }, rest: (t) => { const q = RT; RT = null; if (!q || q.t !== t || q.k === 'all') return; mark(q.k); if (window.QREV && document.documentElement.classList.contains('qrev')) window.QREV.to(q.k); else set(q.k); },)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:05] OK   /replace(index.js|sc.appendChild(nav()); if (window.QREV) window.QREV.sync(); } } };|sc.appendChild(nav()); if (window.QREV) window.QREV.sync(); if (window.QDAT && window.QDAT.rest) window.QDAT.rest(t); } } };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:06] OK   /replace(index.js|const qOpen = (e) => { if (e.k === 'search' && e.q.charAt(0) === '@') { pOpen(e); return; }|const QDM = new Map(); const qdGo = (x, make) => { if (!x || !x.id || typeof make !== 'function') return; if (!okGo()) return; if (QDM.size > 40) QDM.delete(QDM.keys().next().value); QDM.set(x.id, { x: x, make: make }); if (window.QDAT && window.QDAT.mem) window.QDAT.mem(); const w = cur(), e = { k: 'search', q: QZ, qd: x.id, qt: String(x.title == null ? '' : x.title).slice(0, 120) }; w.tr = w.tr.slice(0, w.i + 1); w.tr.push(e); if (w.tr.length > 50) w.tr.shift(); w.i = w.tr.length - 1; keep(); draw(); }; const qdOpen = (e) => { const o = $('.qb-ov'); if (!o || !window.QCARD) return; const tok = ++qTok; qSeen = ''; window.QST = null; if (window.QSEO) window.QSEO._at = 0; const pv = window.QCARD.open(o, 1); const fail = () => { if (tok !== qTok) return; const w = cur(); if (!w || ent(w) !== e) return; if (!qfull(w)) { w.tr[w.i] = { k: 'universe', q: '' }; keep(); draw(); } else { const p = w.i; hop(-1); if (w.i === p) { const x = st.worlds.indexOf(w); st.worlds.splice(x, 1); st.active = st.worlds[Math.max(0, x - 1)].id; keep(); draw(); } } }; const put = (x, make) => { if (tok !== qTok || !pv.isConnected) return; const mk = (t, c, s) => { const n = document.createElement(t); n.className = c; if (s != null) n.textContent = s; return n; }; const pg = mk('article', 'qdp'); pg.appendChild(mk('h2', 'qdp-t', x.title)); const au = mk('p', 'qdp-a', 'Author: ' + x.author); pg.appendChild(au); if (window.QPLAN) window.QPLAN.mark(au, x.author); if (x.description) pg.appendChild(mk('p', 'qdp-d', x.description)); pg.appendChild(make()); pv.textContent = ''; pv.appendChild(pg); }; const hit = QDM.get(e.qd); if (hit) { put(hit.x, hit.make); return; } if (!window.db || !window.QDAT || !window.QDAT.page) { fail(); return; } const t = String(e.qt || '').toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 60); window.db.rpc('browse_qasdats', { p_query: t, p_limit: 20, p_offset: 0 }).then((r) => { const row = r && !r.error && Array.isArray(r.data) ? r.data.find((y) => y && y.id === e.qd && y.status === 'published') : null; if (!row) { fail(); return; } const make = () => window.QDAT.page(row); QDM.set(e.qd, { x: row, make: make }); put(row, make); }, () => fail()); }; const qOpen = (e) => { if (e.k === 'search' && e.qd) { qdOpen(e); return; } if (e.k === 'search' && e.q.charAt(0) === '@') { pOpen(e); return; })
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:06] OK   /replace(index.js|window.QFIND = { go: go };|window.QFIND = { go: go, qd: qdGo };)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:07] OK   /replace(index.js|'qb-noorb', e.k === 'coord' ? true : e.k === 'search' && e.q.charAt(0) === '@');|'qb-noorb', e.k === 'coord' ? true : e.k === 'search' && (e.q.charAt(0) === '@' || !!e.qd)); if (!$('.qd')) document.body.classList.remove('qb-noorbq');)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:07] OK   /replace(index.js|x.k === 'search' ? { k: 'search', q: String(x.q).slice(0, 200) } : null|x.k === 'search' && String(x.q) !== QZ ? { k: 'search', q: String(x.q).slice(0, 200) } : null)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:08] OK   /replace(index.js|return e.k === 'universe' ? null : st.saved.find(|return e.k === 'universe' || e.qd ? null : st.saved.find()
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:08] OK   /replace(index.js|const e = ent(w); if (e.k === 'universe') return; const f = starOf(w);|const e = ent(w); if (e.k === 'universe' || e.qd) return; const f = starOf(w);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:09] OK   /replace(index.js|if (e.k === 'universe') { say('Open a search or coordinate first.'); return; }|if (e.k === 'universe' || e.qd) { say('Open a search or coordinate first.'); return; })
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:17:09] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261206_091709.css
+[2026-12-06 09:17:09] OK   /replace(index.css|@media (max-width:560px){body.qb-noorb .qb-orb,body.qb-noorb .qb-orb.on{display:none!important}}|@media (max-width:560px){body .qb-orb{transition:width .4s cubic-bezier(.2,.8,.2,1),height .4s cubic-bezier(.2,.8,.2,1),box-shadow .3s ease,transform .46s cubic-bezier(.34,1.56,.64,1),opacity .24s ease,visibility 0s linear 0s}body.qb-noorb .qb-orb,body.qb-noorbq .qb-orb{transform:translate(-50%,-50%) scale(.15);opacity:0;visibility:hidden;pointer-events:none;transition:transform .26s cubic-bezier(.5,0,.8,.3),opacity .2s ease,visibility 0s linear .26s}html[data-motion="reduce"] body .qb-orb{transition:none}})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-06 09:17:10] OK   /replace(index.css|.qd-ov{position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.55);opacity:0;transition:opacity .18s ease}|.qdp{max-width:640px;margin:0 auto;padding:20px 16px 32px;text-align:center;color:var(--mono)}.qdp-t{margin:0 0 6px;font:700 22px/1.25 var(--font);overflow-wrap:anywhere}.qdp-a{margin:0 0 12px;color:var(--gray);font:500 14px/1.4 var(--font)}.qdp-d{margin:0 0 16px;color:var(--gray);font:500 14px/1.6 var(--font);overflow-wrap:anywhere}.qd-pg{margin-top:8px;text-align:center})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-06 09:17:10] OK   /replace(index.css|.cos-fr+.pfx-av,.pfx-eav:has(>.cos-fr),.sr-avw:has(>.cos-fr)>.sr-av{border-color:transparent}|.cos-fr+.pfx-av,.pfx-eav:has(>.cos-fr),.sr-avw:has(>.cos-fr)>.sr-av{border-color:transparent;border-radius:50%;aspect-ratio:1/1;background-origin:border-box})
+    -> Replaced 1 occurrence(s) in index.css
+[2026-12-06 09:17:10] OK   [auto] /backup(index.html)
+    -> Backup saved: Materials/Backups/HTML/index_20261206_091710.html
+[2026-12-06 09:17:10] OK   /replace(index.html|index.css?v=4|index.css?v=5)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-06 09:17:11] OK   /replace(index.html|index.js?v=5|index.js?v=6)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-06 09:17:11] OK   [auto] /backup(service.js)
+    -> Backup saved: Materials/Backups/JS/service_20261206_091711.js
+[2026-12-06 09:17:11] OK   /replace(service.js|qasthra-offline-v19|qasthra-offline-v20)
+    -> Replaced 1 occurrence(s) in service.js
+[2026-12-06 09:17:12] OK   /delete(index.css|.qd-ov.on{opacity:1})
+    -> Deleted 1 line(s) from index.css
+[2026-12-06 09:17:12] OK   /delete(index.css|.qd-pop{width:min(360px,100%))
+    -> Deleted 1 line(s) from index.css
+[2026-12-06 09:17:13] OK   /delete(index.css|.qd-pop::-webkit-scrollbar{display:none})
+    -> Deleted 1 line(s) from index.css
+[2026-12-06 09:17:13] OK   /delete(index.css|.qd-ov.on .qd-pop{transform:none})
+    -> Deleted 1 line(s) from index.css
+[2026-12-06 09:17:14] OK   /delete(index.css|html[data-motion="reduce"] .qd-pop,html[data-motion="reduce"] .qd-ov{transition:none})
+    -> Deleted 1 line(s) from index.css
+[2026-12-06 09:17:14] DONE /auto(1)
+    -> 29/29 applied
