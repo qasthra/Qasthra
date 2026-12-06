@@ -8698,3 +8698,15 @@
     -> Replaced 1 occurrence(s) in index.html
 [2026-12-06 09:29:34] DONE /auto(1)
     -> 4/4 applied
+[2026-12-06 09:32:20] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-12-06 09:32:21] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261206_093221.js
+[2026-12-06 09:32:22] OK   /replace(index.js|<p class="qs-an-t">Try it</p><p class="qs-ap-n">Replace qk_YOURKEY with your key. Add limit and offset to page through results. A 429 means slow down and try again shortly.</p>|)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:32:22] OK   [auto] /backup(index.html)
+    -> Backup saved: Materials/Backups/HTML/index_20261206_093222.html
+[2026-12-06 09:32:23] OK   /replace(index.html|index.js?v=7|index.js?v=8)
+    -> Replaced 1 occurrence(s) in index.html
+[2026-12-06 09:32:23] DONE /auto(1)
+    -> 2/2 applied
