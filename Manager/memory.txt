@@ -8764,3 +8764,30 @@
     -> Replaced 1 occurrence(s) in index.js
 [2026-12-06 09:45:21] DONE /auto(1)
     -> 5/5 applied
+[2026-12-06 09:59:00] RUN  /auto(1)
+    -> 3 planner command(s)
+[2026-12-06 09:59:01] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261206_095901.js
+[2026-12-06 09:59:01] OK   /replace(index.js|const card = () => '<div class="qs-card">|const prem = () => { if (window.QGUEST && window.QGUEST.on()) return ''; const pro = !!(window.QPLAN && window.QPLAN.pro()); let since = ''; try { if (pro && typeof ANV !== 'undefined' && ANV && ANV.ps) since = ANF(ANV.ps, 't'); } catch (e) {} const P = ['Premium accent colors', 'Your accent on your public profile', 'Premium badge beside your name', 'Analytics dashboard', 'API key and endpoints', '500-character bio']; return '<div class="qs-pr' + (pro ? ' on' : '') + '"><div class="qs-pr-h"><i class="qs-pr-ic">' + ic('<path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/>') + '</i><div class="qs-pr-t"><b>Qasthra Premium</b><span>' + (pro ? (since ? 'Since ' + since : 'Active') : '$4.99/mo') + '</span></div></div><ul class="qs-pr-l">' + P.map((x) => '<li>' + CHK + '<span>' + x + '</span></li>').join('') + '</ul><button class="btn btn-mono qs-pr-bt" type="button"' + (pro ? ' disabled' : '') + '>' + (pro ? 'Premium active' : 'Subscribe') + '</button></div>'; }; const card = () => '<div class="qs-card">)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:59:02] FAIL /replace(index.js|'<aside class="qs-side">' + card() + '|'<aside class="qs-side">' + card() + prem() + ')
+    -> The old text was not found in index.js.
+    -> fix: Run /find(file|part of the old text) and copy the exact text, or run /status because it may already be applied.
+[2026-12-06 09:59:02] ROLL /auto(1)
+    -> 1 file(s) restored, 1 helper file(s) removed
+[2026-12-06 09:59:02] STOP /auto(1)
+    -> stopped at step 2/3, nothing was applied
+[2026-12-06 09:59:36] RUN  /auto(1)
+    -> 3 planner command(s)
+[2026-12-06 09:59:37] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261206_095936.js
+[2026-12-06 09:59:37] OK   /replace(index.js|const card = () => '<div class="qs-card">|const prem = () => { if (window.QGUEST && window.QGUEST.on()) return ''; const pro = !!(window.QPLAN && window.QPLAN.pro()); let since = ''; try { if (pro && ANV && ANV.ps) since = ANF(ANV.ps, 't'); } catch (e) {} const P = ['Premium accent colors', 'Your accent on your public profile', 'Premium badge beside your name', 'Analytics dashboard', 'API key and endpoints', '500-character bio']; return '<div class="qs-pr' + (pro ? ' on' : '') + '"><div class="qs-pr-h"><i class="qs-pr-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg></i><div class="qs-pr-t"><b>Qasthra Premium</b><span>' + (pro ? (since && since !== '-' ? 'Since ' + since : 'Active') : '$4.99/mo') + '</span></div></div><ul class="qs-pr-l">' + P.map((x) => '<li>' + CHK + '<span>' + x + '</span></li>').join('') + '</ul><button class="btn btn-mono qs-pr-bt" type="button"' + (pro ? ' disabled' : '') + '>' + (pro ? 'Premium active' : 'Subscribe') + '</button></div>'; }; const card = () => '<div class="qs-card">)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:59:38] OK   /replace(index.js|<aside class="qs-side">' + card() + '<nav|<aside class="qs-side">' + card() + prem() + '<nav)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:59:38] OK   [auto] /backup(index.css)
+    -> Backup saved: Materials/Backups/CSS/index_20261206_095938.css
+[2026-12-06 09:59:39] OK   /append(index.css|.qs-pr{margin:12px 0;padding:14px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(155deg,color-mix(in srgb,var(--mono) 8%,transparent),transparent 65%);display:flex;flex-direction:column;gap:12px}.qs-pr-h{display:flex;align-items:center;gap:10px}.qs-pr-ic{width:34px;height:34px;border-radius:10px;border:1px solid var(--line);display:grid;place-items:center;color:var(--mono);flex:none}.qs-pr-t{display:flex;flex-direction:column;min-width:0}.qs-pr-t b{font-size:15px;color:var(--mono)}.qs-pr-t span{font-size:13px;color:var(--gray)}.qs-pr-l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}.qs-pr-l li{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--gray)}.qs-pr-l li svg{width:14px;height:14px;flex:none;color:var(--mono)}.qs-pr-bt{width:100%}.qs-pr-bt:disabled{opacity:.6})
+    -> Appended to index.css
+[2026-12-06 09:59:39] DONE /auto(1)
+    -> 3/3 applied
