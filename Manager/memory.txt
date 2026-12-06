@@ -8748,3 +8748,19 @@
     -> Appended to index.css
 [2026-12-06 09:42:56] DONE /auto(1)
     -> 15/15 applied
+[2026-12-06 09:45:18] RUN  /auto(1)
+    -> 5 planner command(s)
+[2026-12-06 09:45:18] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261206_094518.js
+[2026-12-06 09:45:19] OK   /replace(index.js|return qbSheet('History', r.length, '', '', r.length ?|return qbSheet('History', r.length, r.length ? '<button class="qb-sh-clr" type="button" data-a="clear">Clear</button>' : '', '', r.length ?)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:45:19] OK   /replace(index.js|return qbSheet('Favorites', st.saved.length, '', '', out);|return qbSheet('Favorites', st.saved.length, st.saved.length ? '<button class="qb-sh-clr" type="button" data-a="fclear">Clear</button>' : '', '', out);)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:45:20] OK   /replace(index.js|const xlog = (e) =>|const clearFavs = () => { const ids = st.saved.map((s) => s.id); st.saved = []; sv('saved', st.saved); ids.forEach((i) => drop('worlds_saved', 'id', i)); starDraw(); pop(); }; const xlog = (e) =>)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:45:20] OK   /replace(index.js|clearFavs: () => { const ids = st.saved.map((s) => s.id); st.saved = []; sv('saved', st.saved); ids.forEach((i) => drop('worlds_saved', 'id', i)); starDraw(); },|clearFavs: clearFavs,)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:45:21] OK   /replace(index.js|clear: clearHist, xclear: xclear, signout: signout,|clear: clearHist, fclear: clearFavs, xclear: xclear, signout: signout,)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 09:45:21] DONE /auto(1)
+    -> 5/5 applied
