@@ -8519,3 +8519,13 @@
     -> Replaced 1 occurrence(s) in index.js
 [2026-12-05 20:17:09] DONE /auto(1)
     -> 1/1 applied
+[2026-12-06 08:01:01] RUN  /auto(1)
+    -> 2 planner command(s)
+[2026-12-06 08:01:02] OK   [auto] /backup(index.js)
+    -> Backup saved: Materials/Backups/JS/index_20261206_080102.js
+[2026-12-06 08:01:02] OK   /replace(index.js|<a class="btn btn-second btn-icon btn-nav nav-soc" data-handle="Qasthra" href="https://www.linkedin.com/in/qasthra-undefined-544817452" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg class="soc-logo" viewBox="0 0 448 512" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg><span class="menu-label">LinkedIn</span></a>|)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 08:01:04] OK   /replace(index.js|<a class="btn btn-second btn-icon btn-nav nav-soc" data-handle="u/Qasthra" href="https://www.reddit.com/u/Qasthra/s/tyHDLZToZU" target="_blank" rel="noopener noreferrer" aria-label="Reddit" title="Reddit"><svg class="soc-logo" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286A.72.72 0 0 0 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0m4.388 3.199a1.999 1.999 0 1 1-1.947 2.46v.002a2.37 2.37 0 0 0-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363a2.802 2.802 0 1 1 2.908 4.753c-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87a2.8 2.8 0 0 1 1.189-5.34c.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01a3.23 3.23 0 0 1 2.88-3.207 2 2 0 0 1 1.959-1.595m-8.085 8.376c-.784 0-1.459.78-1.506 1.797s.64 1.429 1.426 1.429 1.371-.369 1.418-1.385-.553-1.841-1.338-1.841m7.406 0c-.786 0-1.385.824-1.338 1.841s.634 1.385 1.418 1.385c.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797m-3.703 4.013c-.974 0-1.907.048-2.77.135a.222.222 0 0 0-.183.305 3.2 3.2 0 0 0 2.953 1.964 3.2 3.2 0 0 0 2.953-1.964.222.222 0 0 0-.184-.305 28 28 0 0 0-2.769-.135"/></svg><span class="menu-label">Reddit</span></a>|)
+    -> Replaced 1 occurrence(s) in index.js
+[2026-12-06 08:01:04] DONE /auto(1)
+    -> 2/2 applied
