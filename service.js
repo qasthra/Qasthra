@@ -4,7 +4,7 @@
 // Network-first so updates always arrive, cache only as an offline fallback.
 /// <reference lib="webworker" />
 const sw = self;
-const CACHE = 'qasthra-offline-v24';
+const CACHE = 'qasthra-offline-v25';
 const SHELL = ['./', 'index.html', 'index.css', 'index.js', 'manifest.webmanifest',
     'Sources/Icons/Qasthra.svg', 'Sources/Icons/Qast.svg', 'Sources/Images/Qasthra-192.png', 'Sources/Images/Qasthra-512.png', 'Sources/Images/Qasthra-maskable-192.png', 'Sources/Images/Qasthra-maskable-512.png', 'Sources/Images/Qasthra.png'];
 sw.addEventListener('install', (e) => {
